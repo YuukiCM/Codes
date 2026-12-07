@@ -338,7 +338,75 @@
   .navidad .nv-snow i,.navidad .nv-fairy i,.navidad .nv-glints i { animation:none !important; }
 }
 
-/* Capas: la nieve queda detrás del texto; luces y destellos permanecen visibles. */
-.navidad .nv-effects { position:static; inset:auto; overflow:visible; }
-.navidad .nv-snow { z-index:1; }
-.navidad .nv-fairy, .navidad .nv-glints { z-index:3; }
+/* Corrección de capas: el contenedor debe ocupar toda la tablilla.
+   No usar contain:paint aquí: recortaba los efectos al alto cero del contenedor. */
+.navidad .nv-effects {
+  position:absolute;
+  inset:0;
+  z-index:1;
+  display:block;
+  width:100%;
+  height:100%;
+  overflow:hidden;
+  contain:none;
+  pointer-events:none;
+}
+.navidad .nv-snow {
+  position:absolute;
+  inset:0;
+  z-index:0;
+  overflow:hidden;
+}
+.navidad .nv-fairy,
+.navidad .nv-glints { z-index:3; }
+
+/* Mantener el contenido legible por encima de la nieve y los adornos. */
+.navidad h1,
+.navidad .nv-body,
+.navidad .nv-meta,
+.navidad .nv-kicker,
+.navidad .nv-rule,
+.navidad .nv-sign,
+.navidad .nv-evergreen-top,
+.navidad .nv-evergreen-line,
+.navidad .nv-evergreen-bottom,
+.navidad .nv-candy-label,
+.navidad .nv-candy-meta,
+.navidad .nv-candy-end,
+.navidad .nv-globe-icon,
+.navidad .nv-globe-over,
+.navidad .nv-globe-foot,
+.navidad .nv-postcard-head,
+.navidad .nv-postcard-stamp,
+.navidad .nv-postcard-bottom,
+.navidad .nv-holly-corner,
+.navidad .nv-holly-small,
+.navidad .nv-holly-sep,
+.navidad .nv-gift-tag,
+.navidad .nv-gift-heading,
+.navidad .nv-gift-end,
+.navidad .nv-frost-number,
+.navidad .nv-frost-grid,
+.navidad .nv-frost-bottom,
+.navidad .nv-midnight-top,
+.navidad .nv-midnight-mark,
+.navidad .nv-midnight-meta,
+.navidad .nv-north-top,
+.navidad .nv-north-star {
+  position:relative;
+  z-index:2;
+}
+
+/* La etiqueta del regalo conserva su posición absoluta original. */
+.navidad .nv-gift-tag { position:absolute; z-index:2; }
+
+/* La nieve recorre la altura completa de la tablilla. */
+.navidad .nv-snow i {
+  top:-28px;
+  animation-name:nv-fall-full;
+}
+@keyframes nv-fall-full {
+  0% { top:-28px; transform:translateX(0) rotate(0deg); }
+  50% { transform:translateX(16px) rotate(150deg); }
+  100% { top:calc(100% + 30px); transform:translateX(-10px) rotate(320deg); }
+}
