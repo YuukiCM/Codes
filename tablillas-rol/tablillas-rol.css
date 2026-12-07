@@ -998,3 +998,74 @@
 @keyframes yc-drop{0%{transform:translateY(-10px) rotate(0);opacity:0}12%{opacity:.65}88%{opacity:.5}100%{transform:translateY(540px) rotate(180deg);opacity:0}}
 @keyframes yc-border{0%,100%{opacity:.08}50%{opacity:.42}}
 @media(prefers-reduced-motion:reduce){.yk-creative *, .yk-creative *:before,.yk-creative *:after{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+
+/* ==========================================================
+   YK ALT LAYOUTS — diez estructuras tipográficas distintas
+   Sin marcos exteriores repetidos, imágenes ni objetos geométricos móviles
+   ========================================================== */
+.yk-alt{--ya:#a17db9;position:relative;width:min(100%,560px);margin:30px auto;padding:30px;color:inherit;background:transparent;font-family:Arial,sans-serif;box-sizing:border-box}
+.yk-alt *{box-sizing:border-box}
+.yk-alt .ya-title{margin:0;color:inherit;font-family:Georgia,serif;font-size:clamp(27px,6vw,43px);font-weight:400;line-height:1.04}
+.yk-alt .ya-label{display:block;color:var(--ya);font-size:9px;letter-spacing:3px;text-transform:uppercase}
+.yk-alt .ya-body{font-size:12px;line-height:1.95;text-align:justify}
+.yk-alt .ya-body p{margin:0 0 13px}
+.yk-alt .ya-meta{display:flex;justify-content:space-between;gap:12px;font-size:8px;letter-spacing:2px;text-transform:uppercase;color:var(--ya)}
+.yk-alt .ya-symbol{color:var(--ya);font-family:Georgia,serif}
+.yk-alt.ya-01{--ya:#a17db9;padding:34px 38px;border-top:5px solid var(--ya);border-bottom:1px solid var(--ya)}
+.yk-alt.ya-01 .ya-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:25px}
+.yk-alt.ya-01 .ya-title{max-width:75%;font-size:clamp(32px,7vw,48px)}
+.yk-alt.ya-01 .ya-label{writing-mode:vertical-rl}
+.yk-alt.ya-01 .ya-meta{margin-top:25px}
+.yk-alt.ya-02{--ya:#c18c58;padding:25px 30px 30px 85px;border-left:2px solid var(--ya)}
+.yk-alt.ya-02 .ya-side{position:absolute;left:0;top:26px;writing-mode:vertical-rl;transform:rotate(180deg);font-size:9px;letter-spacing:4px;color:var(--ya)}
+.yk-alt.ya-02 .ya-title{margin-bottom:24px;text-transform:uppercase;font-family:Arial,sans-serif;font-weight:800;letter-spacing:-1.5px}
+.yk-alt.ya-02 .ya-meta{margin-top:22px;justify-content:flex-start;gap:24px}
+.yk-alt.ya-03{--ya:#6eaaa4;padding:28px 34px;background:transparent}
+.yk-alt.ya-03 .ya-head{display:grid;grid-template-columns:78px 1fr;align-items:start;gap:20px;margin-bottom:25px}
+.yk-alt.ya-03 .ya-count{font-family:Georgia,serif;font-size:58px;line-height:.9;color:var(--ya);border-right:1px solid var(--ya);padding-right:14px}
+.yk-alt.ya-03 .ya-title{font-size:clamp(25px,5vw,37px)}
+.yk-alt.ya-03 .ya-meta{margin-top:24px;padding-top:12px;border-top:1px solid var(--ya)}
+.yk-alt.ya-04{--ya:#bd8199;padding:30px 34px}
+.yk-alt.ya-04 .ya-head{margin:0 0 24px 12%;padding:0 0 18px 20px;border-left:4px solid var(--ya)}
+.yk-alt.ya-04 .ya-title{font-style:italic}
+.yk-alt.ya-04 .ya-label{margin-bottom:10px}
+.yk-alt.ya-04 .ya-body{padding-left:12%}
+.yk-alt.ya-04 .ya-meta{margin:24px 0 0 12%;padding-top:12px;border-top:1px solid var(--ya)}
+.yk-alt.ya-05{--ya:#7896c5;padding:28px 34px 30px}
+.yk-alt.ya-05 .ya-label{display:inline-block;padding:7px 11px;background:var(--ya);color:#fff;margin-bottom:18px}
+.yk-alt.ya-05 .ya-title{font-family:Arial,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:-2px;font-size:clamp(31px,7vw,50px);max-width:90%;margin-bottom:24px}
+.yk-alt.ya-05 .ya-body{columns:2;column-gap:28px;column-rule:1px solid color-mix(in srgb,var(--ya) 45%,transparent)}
+.yk-alt.ya-05 .ya-body p{break-inside:avoid}
+.yk-alt.ya-05 .ya-meta{margin-top:22px;padding-top:12px;border-top:4px solid var(--ya)}
+.yk-alt.ya-06{--ya:#a18a64;padding:35px 32px 30px}
+.yk-alt.ya-06 .ya-head{display:flex;flex-direction:column-reverse;gap:10px;margin-bottom:24px}
+.yk-alt.ya-06 .ya-title{font-size:clamp(28px,6vw,42px);max-width:85%}
+.yk-alt.ya-06 .ya-label{align-self:flex-end;border-bottom:1px solid var(--ya);padding-bottom:7px}
+.yk-alt.ya-06 .ya-body{padding-top:18px;border-top:1px solid var(--ya)}
+.yk-alt.ya-06 .ya-meta{margin-top:25px;justify-content:flex-end}
+.yk-alt.ya-07{--ya:#a47ab5;padding:30px 36px 30px 105px}
+.yk-alt.ya-07 .ya-quote{position:absolute;left:25px;top:18px;font-family:Georgia,serif;font-size:116px;line-height:1;color:var(--ya);opacity:.55}
+.yk-alt.ya-07 .ya-title{margin-bottom:23px;font-style:italic}
+.yk-alt.ya-07 .ya-label{margin-bottom:12px}
+.yk-alt.ya-07 .ya-meta{margin-top:25px;padding-top:10px;border-top:1px solid var(--ya)}
+.yk-alt.ya-08{--ya:#6697ad;padding:25px 32px 30px;border-top:1px solid var(--ya)}
+.yk-alt.ya-08 .ya-head{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:26px}
+.yk-alt.ya-08 .ya-title{font-family:monospace;font-size:clamp(22px,5vw,34px);letter-spacing:-1px}
+.yk-alt.ya-08 .ya-stamp{padding:9px 8px;border:1px solid var(--ya);color:var(--ya);font-family:monospace;font-size:9px;transform:rotate(-7deg)}
+.yk-alt.ya-08 .ya-body{font-family:monospace;font-size:11px;line-height:2}
+.yk-alt.ya-08 .ya-meta{margin-top:24px;font-family:monospace}
+.yk-alt.ya-09{--ya:#b87960;padding:32px 34px}
+.yk-alt.ya-09 .ya-head{display:flex;align-items:baseline;gap:14px;margin-bottom:24px}
+.yk-alt.ya-09 .ya-title{order:2}
+.yk-alt.ya-09 .ya-index{order:1;color:var(--ya);font-size:10px;letter-spacing:2px;writing-mode:vertical-rl}
+.yk-alt.ya-09 .ya-body{padding:20px 0;border-top:1px solid var(--ya);border-bottom:1px solid var(--ya)}
+.yk-alt.ya-09 .ya-meta{margin-top:15px}
+.yk-alt.ya-10{--ya:#899d70;padding:28px 34px 30px}
+.yk-alt.ya-10 .ya-head{display:grid;grid-template-columns:1fr auto;align-items:end;gap:12px;margin-bottom:25px}
+.yk-alt.ya-10 .ya-title{grid-column:1;grid-row:1}
+.yk-alt.ya-10 .ya-label{grid-column:1;grid-row:2;margin-top:12px}
+.yk-alt.ya-10 .ya-stacked{grid-column:2;grid-row:1 / span 2;color:var(--ya);font-size:12px;line-height:1.4;writing-mode:vertical-rl;letter-spacing:3px}
+.yk-alt.ya-10 .ya-body{padding-left:22px;border-left:1px solid var(--ya)}
+.yk-alt.ya-10 .ya-meta{margin-top:24px;padding-left:22px}
+@media(max-width:480px){.yk-alt.ya-05 .ya-body{columns:1}.yk-alt.ya-02{padding-left:65px}.yk-alt.ya-07{padding-left:80px}.yk-alt.ya-07 .ya-quote{left:12px;font-size:90px}}
