@@ -1,0 +1,189 @@
+/* =========================================================
+   YUUKI CODES · CHRISTMAS COLLECTION
+   Transparente y adaptable a temas claros y oscuros.
+   ========================================================= */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+
+.navidad {
+  --nav-color: #a64b56;
+  --nav-title: 'Playfair Display';
+  width: min(500px, 94%);
+  margin: 35px auto;
+  padding: 44px 42px 32px;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  background: transparent !important;
+  color: inherit;
+  font: 12px/1.75 'Quicksand', sans-serif;
+  text-align: justify;
+  isolation: isolate;
+}
+.navidad * { box-sizing: border-box; }
+.navidad h1 {
+  margin: 8px 0 14px;
+  color: var(--nav-color);
+  font: 400 42px/1.1 var(--nav-title), Georgia, serif;
+  text-align: center;
+}
+.navidad .nv-body {
+  position: relative;
+  z-index: 2;
+  color: inherit;
+  font: 400 12px/1.85 'Quicksand', sans-serif;
+  text-align: justify;
+}
+.navidad .nv-meta {
+  color: var(--nav-color);
+  font: 700 8px/1.8 'Quicksand', sans-serif;
+  letter-spacing: 1.8px;
+  text-align: center;
+}
+.navidad .nv-lights {
+  position: absolute;
+  z-index: 4;
+  top: 12px;
+  left: 7%;
+  width: 86%;
+  height: 17px;
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid color-mix(in srgb, var(--nav-color) 55%, transparent);
+  pointer-events: none;
+}
+.navidad .nv-lights i {
+  width: 7px;
+  height: 10px;
+  margin-top: -1px;
+  border-radius: 45% 45% 50% 50%;
+  background: var(--bulb, #e6c66e);
+  box-shadow: 0 0 7px color-mix(in srgb, var(--bulb, #e6c66e) 75%, transparent);
+  animation: nv-glow 1.8s ease-in-out infinite alternate;
+}
+.navidad .nv-lights i:nth-child(2n) { --bulb:#d77b83; animation-delay:.5s; }
+.navidad .nv-lights i:nth-child(3n) { --bulb:#86a98c; animation-delay:1s; }
+.navidad .nv-lights i:nth-child(4n) { --bulb:#e6c66e; animation-delay:1.3s; }
+.navidad::after {
+  content: " ";
+  position: absolute;
+  z-index: 1;
+  inset: -90px 0 0;
+  pointer-events: none;
+  opacity: .52;
+  background-image:
+    radial-gradient(2px 2px at 18px 35px, currentColor 98%, transparent),
+    radial-gradient(2px 2px at 82px 125px, currentColor 98%, transparent),
+    radial-gradient(1.5px 1.5px at 145px 70px, currentColor 98%, transparent),
+    radial-gradient(2px 2px at 205px 165px, currentColor 98%, transparent),
+    radial-gradient(1.5px 1.5px at 275px 42px, currentColor 98%, transparent),
+    radial-gradient(2px 2px at 340px 115px, currentColor 98%, transparent),
+    radial-gradient(1.5px 1.5px at 410px 80px, currentColor 98%, transparent);
+  background-size: 460px 210px;
+  animation: nv-snow 13s linear infinite;
+}
+.navidad::before {
+  content: " ";
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 8px;
+  width: 20px;
+  height: 100%;
+  opacity: .55;
+  pointer-events: none;
+  background: radial-gradient(2px 2px at 5px 22px, currentColor 98%, transparent) 0 0/18px 95px repeat-y;
+  animation: nv-snow-side 9s linear infinite;
+}
+@keyframes nv-snow { from { transform: translateY(-20px); } to { transform: translateY(210px); } }
+@keyframes nv-snow-side { from { background-position: 0 -30px; } to { background-position: 0 160px; } }
+@keyframes nv-glow { from { opacity:.45; filter:brightness(.8); } to { opacity:1; filter:brightness(1.35); } }
+
+/* 01 · Carta */
+.nv-letter { border:1px solid color-mix(in srgb,var(--nav-color) 55%,transparent); outline:1px dashed color-mix(in srgb,var(--nav-color) 45%,transparent); outline-offset:6px; padding-top:52px; }
+.nv-letter .nv-kicker { text-align:center; color:var(--nav-color); font-size:8px; letter-spacing:3px; }
+.nv-letter h1 { font-size:52px; }
+.nv-letter .nv-rule { text-align:center; color:var(--nav-color); margin:20px 0; font-size:13px; }
+.nv-letter .nv-sign { margin-top:20px; text-align:right; color:var(--nav-color); font:italic 24px var(--nav-title),serif; }
+
+/* 02 · Evergreen */
+.nv-evergreen { border-top:1px solid var(--nav-color); border-bottom:1px solid var(--nav-color); padding-top:52px; }
+.nv-evergreen-top,.nv-north-top { display:flex; justify-content:space-between; color:var(--nav-color); font-size:8px; letter-spacing:2px; }
+.nv-evergreen-top strong { font-size:10px; }
+.nv-evergreen h1 { font-size:48px; }
+.nv-evergreen-line { width:75px; height:1px; margin:18px auto; background:var(--nav-color); }
+.nv-evergreen-bottom { margin-top:24px; color:var(--nav-color); font-size:8px; letter-spacing:2px; text-align:center; }
+
+/* 03 · Candy Cane */
+.nv-candy { border-left:8px solid color-mix(in srgb,var(--nav-color) 65%,transparent); border-right:1px solid color-mix(in srgb,var(--nav-color) 35%,transparent); padding-top:52px; }
+.nv-candy-label { display:table; margin:0 auto 12px; padding:3px 12px; border:1px solid var(--nav-color); color:var(--nav-color); font-size:8px; letter-spacing:2px; }
+.nv-candy h1 { font-size:39px; }
+.nv-candy-meta { display:flex; justify-content:space-around; margin:20px 0; padding:8px 0; border-top:1px dashed color-mix(in srgb,var(--nav-color) 55%,transparent); border-bottom:1px dashed color-mix(in srgb,var(--nav-color) 55%,transparent); color:var(--nav-color); font-size:8px; letter-spacing:1px; }
+.nv-candy-end { margin-top:20px; text-align:center; color:var(--nav-color); }
+
+/* 04 · Snow globe */
+.nv-globe { border:1px solid color-mix(in srgb,var(--nav-color) 50%,transparent); border-radius:180px 180px 12px 12px; padding:54px 45px 30px; }
+.nv-globe-icon { width:48px; height:48px; display:grid; place-items:center; margin:0 auto 12px; border:1px solid var(--nav-color); border-radius:50%; color:var(--nav-color); font-size:24px; }
+.nv-globe-over { color:var(--nav-color); font-size:8px; letter-spacing:2px; text-align:center; }
+.nv-globe h1 { font-size:44px; }
+.nv-globe .nv-meta { margin-bottom:20px; }
+.nv-globe-foot { margin-top:20px; color:var(--nav-color); text-align:center; }
+
+/* 05 · Postcard */
+.nv-postcard { border:1px solid color-mix(in srgb,var(--nav-color) 55%,transparent); padding-top:52px; }
+.nv-postcard-head { display:flex; justify-content:space-between; padding-bottom:8px; border-bottom:1px solid var(--nav-color); color:var(--nav-color); font-size:8px; letter-spacing:2px; }
+.nv-postcard h1 { max-width:330px; margin:22px auto 14px; font-size:38px; }
+.nv-postcard-stamp { float:right; width:48px; height:48px; margin:-4px 0 10px 12px; display:grid; place-content:center; border:1px dashed var(--nav-color); border-radius:3px; color:var(--nav-color); font-size:19px; text-align:center; }
+.nv-postcard-stamp small { display:block; font-size:6px; letter-spacing:1px; }
+.nv-postcard .nv-meta { text-align:left; clear:both; padding:10px 0; border-top:1px dotted color-mix(in srgb,var(--nav-color) 45%,transparent); }
+.nv-postcard-bottom { margin-top:22px; text-align:center; color:var(--nav-color); font-size:8px; letter-spacing:2px; }
+
+/* 06 · Holly */
+.nv-holly { border:1px solid color-mix(in srgb,var(--nav-color) 40%,transparent); padding-top:54px; }
+.nv-holly-corner { position:absolute; top:27px; right:24px; color:var(--nav-color); font-size:24px; }
+.nv-holly-small { text-align:center; color:var(--nav-color); font-size:8px; letter-spacing:2px; }
+.nv-holly h1 { font-size:54px; }
+.nv-holly-sep { text-align:center; color:var(--nav-color); margin:14px 0 20px; }
+.nv-holly .nv-meta { margin-top:22px; padding-top:12px; border-top:1px solid color-mix(in srgb,var(--nav-color) 45%,transparent); }
+
+/* 07 · Gift tag */
+.nv-gift { border:1px dashed color-mix(in srgb,var(--nav-color) 65%,transparent); padding-top:52px; }
+.nv-gift-tag { position:absolute; top:24px; left:24px; width:45px; height:52px; padding-top:7px; border:1px solid var(--nav-color); border-radius:4px 4px 12px 12px; color:var(--nav-color); text-align:center; }
+.nv-gift-tag span { display:block; font:20px Georgia,serif; }
+.nv-gift-tag small { font-size:6px; letter-spacing:1px; }
+.nv-gift-heading { text-align:center; color:var(--nav-color); font-size:8px; letter-spacing:3px; }
+.nv-gift h1 { font-size:43px; }
+.nv-gift .nv-meta { padding:9px 0; border-top:1px solid color-mix(in srgb,var(--nav-color) 45%,transparent); border-bottom:1px solid color-mix(in srgb,var(--nav-color) 45%,transparent); }
+.nv-gift-end { margin-top:20px; color:var(--nav-color); font-size:8px; letter-spacing:1.5px; text-align:center; }
+
+/* 08 · Frost */
+.nv-frost { border:3px double color-mix(in srgb,var(--nav-color) 65%,transparent); padding-top:52px; }
+.nv-frost-number { color:var(--nav-color); font-size:8px; letter-spacing:2px; text-align:center; }
+.nv-frost h1 { font-size:39px; }
+.nv-frost-grid { display:grid; grid-template-columns:repeat(3,1fr); margin:22px 0; border-top:1px solid var(--nav-color); border-bottom:1px solid var(--nav-color); }
+.nv-frost-grid span { padding:9px 3px; color:var(--nav-color); font-size:7px; letter-spacing:1px; text-align:center; }
+.nv-frost-grid span+span { border-left:1px solid color-mix(in srgb,var(--nav-color) 40%,transparent); }
+.nv-frost-grid strong { display:block; margin-top:4px; color:inherit; font-size:10px; letter-spacing:0; }
+.nv-frost-bottom { margin-top:20px; color:var(--nav-color); text-align:center; }
+
+/* 09 · Midnight */
+.nv-midnight { border-top:1px solid var(--nav-color); border-bottom:1px solid var(--nav-color); padding-top:52px; }
+.nv-midnight-top { color:var(--nav-color); font-size:8px; letter-spacing:2px; text-align:center; }
+.nv-midnight h1 { font-size:48px; }
+.nv-midnight-mark { width:34px; height:34px; display:grid; place-items:center; margin:0 auto 20px; border:1px solid var(--nav-color); border-radius:50%; color:var(--nav-color); }
+.nv-midnight-meta { margin-top:22px; color:var(--nav-color); font-size:8px; letter-spacing:2px; text-align:center; }
+
+/* 10 · North star */
+.nv-north { border-left:2px solid var(--nav-color); border-bottom:1px solid color-mix(in srgb,var(--nav-color) 55%,transparent); padding-top:52px; }
+.nv-north h1 { margin:20px 0; font-size:43px; text-align:left; }
+.nv-north-star { position:absolute; top:65px; right:42px; color:var(--nav-color); font-size:32px; }
+.nv-north .nv-body { padding-left:18px; border-left:1px solid color-mix(in srgb,var(--nav-color) 35%,transparent); }
+.nv-north .nv-meta { margin-top:22px; text-align:left; }
+
+/* Reduce motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .navidad::before,.navidad::after,.navidad .nv-lights i { animation:none !important; }
+}
+@media (max-width:540px) {
+  .navidad { padding-left:25px; padding-right:25px; }
+  .navidad h1 { font-size:36px; }
+}
