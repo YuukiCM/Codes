@@ -448,3 +448,68 @@
 .yk-mood-10 .yk-mood-portrait{grid-row:2/4}
 .yk-mood-10 .yk-mood-footer{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:15px;align-items:center}
 @media(max-width:420px){.yk-moodboard{padding:9px;gap:6px}.yk-mood-title{font-size:21px}.yk-mood-01{grid-template-rows:125px 90px auto}.yk-mood-03 .yk-mood-photo{height:125px}.yk-mood-05 .yk-mood-large,.yk-mood-05 .yk-mood-stack{height:195px}.yk-mood-06{grid-template-rows:160px 75px auto}.yk-mood-07{grid-template-rows:75px 75px 75px auto}.yk-mood-09{grid-template-rows:135px 90px auto}}
+
+/* SOCIAL MEDIA: INSTAGRAM, PHONES AND SENT MESSAGES */
+.yk-social{--social-accent:var(--grupo-color,#a78378);--social-bg:#fff;--social-ink:#262626;box-sizing:border-box;font-family:Arial,sans-serif;color:var(--social-ink);margin:18px auto}
+.yk-social *{box-sizing:border-box}
+.yk-social img{display:block;max-width:100%;object-fit:cover}
+.yk-ig-post{width:min(100%,390px);background:var(--social-bg);border:1px solid #ddd}
+.yk-ig-head{display:flex;align-items:center;gap:9px;padding:11px 12px;font-size:11px;font-weight:700}
+.yk-ig-avatar{width:29px;height:29px;border-radius:50%;padding:2px;border:1px solid var(--social-accent);object-fit:cover}
+.yk-ig-handle{flex:1}
+.yk-ig-dots{letter-spacing:2px}
+.yk-ig-post .yk-ig-photo{width:100%;height:390px;object-fit:cover}
+.yk-ig-actions{display:flex;align-items:center;gap:12px;padding:10px 12px;font-size:17px}
+.yk-ig-actions .yk-ig-save{margin-left:auto}
+.yk-ig-caption{padding:0 12px 12px;font-size:11px;line-height:1.5}
+.yk-ig-caption strong{margin-right:5px}
+.yk-ig-date{display:block;margin-top:6px;color:#999;font-size:8px;letter-spacing:.12em;text-transform:uppercase}
+.yk-ig-post-02{width:min(100%,390px);background:#f2eee9;border:0;padding:10px}
+.yk-ig-post-02 .yk-ig-head{padding:6px 2px 10px}
+.yk-ig-post-02 .yk-ig-grid{display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:145px 145px;gap:5px}
+.yk-ig-post-02 .yk-ig-grid img:first-child{grid-row:1/3;height:295px}
+.yk-ig-post-02 .yk-ig-grid img{width:100%;height:145px}
+.yk-ig-post-02 .yk-ig-caption{padding:10px 2px 4px}
+.yk-ig-story{width:min(100%,330px);aspect-ratio:9/16;position:relative;overflow:hidden;background:#292521;color:#fff}
+.yk-ig-story>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.yk-ig-story:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.32),transparent 28%,transparent 58%,rgba(0,0,0,.42))}
+.yk-story-top{position:absolute;z-index:2;top:12px;left:12px;right:12px;display:flex;align-items:center;gap:7px;font-size:9px;text-shadow:0 1px 3px #333}
+.yk-story-top img{width:27px;height:27px;border-radius:50%;border:1px solid #fff}
+.yk-story-top span:last-child{margin-left:auto}
+.yk-story-copy{position:absolute;z-index:2;left:18px;right:18px;bottom:35px;text-align:center}
+.yk-story-copy b{display:block;font:italic 28px Georgia,serif;line-height:1.05}
+.yk-story-copy small{display:block;margin-top:9px;font-size:8px;letter-spacing:.18em;text-transform:uppercase}
+.yk-ig-story-02{background:#e8dfd5;color:#342d29;padding:14px}
+.yk-ig-story-02>img{inset:14px;width:calc(100% - 28px);height:calc(100% - 28px)}
+.yk-ig-story-02:after{inset:14px;background:linear-gradient(180deg,rgba(0,0,0,.28),transparent 30%,transparent 65%,rgba(0,0,0,.3))}
+.yk-ig-story-02 .yk-story-copy{left:28px;right:28px;bottom:52px}
+.yk-ig-story-02 .yk-story-copy b{font-size:34px}
+.yk-phone{width:min(100%,300px);padding:10px;border:3px solid #222;border-radius:34px;background:#171717;box-shadow:0 8px 24px #0002}
+.yk-phone-screen{position:relative;overflow:hidden;min-height:500px;border-radius:25px;background:#f7f4f0}
+.yk-phone-notch{position:absolute;z-index:3;top:7px;left:50%;width:78px;height:17px;transform:translateX(-50%);border-radius:0 0 12px 12px;background:#171717}
+.yk-phone-status{display:flex;justify-content:space-between;padding:9px 16px 4px;font-size:8px;font-weight:700}
+.yk-phone-appbar{padding:17px 14px 12px;border-bottom:1px solid #e3ded8;font:italic 19px Georgia,serif}
+.yk-phone-content{padding:12px}
+.yk-phone-content img{width:100%;height:225px;object-fit:cover}
+.yk-phone-nav{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-around;padding:13px 8px;background:#fff;border-top:1px solid #e3ded8;font-size:12px}
+.yk-phone-02{padding:7px;border-radius:40px;background:#d5c8bd;border-color:#b6a79b}
+.yk-phone-02 .yk-phone-screen{min-height:535px;border-radius:31px;background:#eee8e2}
+.yk-phone-02 .yk-phone-appbar{text-align:center;font:700 10px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+.yk-phone-02 .yk-phone-content{padding:15px}
+.yk-phone-02 .yk-phone-content img{height:175px;border-radius:12px}
+.yk-phone-02 .yk-phone-nav{background:#e7ded5;border-radius:0 0 28px 28px}
+.yk-sent-chat{width:min(100%,380px);padding:14px;background:#f3f1ee;border:1px solid #ddd;border-radius:16px}
+.yk-chat-top{display:flex;align-items:center;gap:9px;padding-bottom:12px;border-bottom:1px solid #ddd}
+.yk-chat-top img{width:34px;height:34px;border-radius:50%}
+.yk-chat-top div{font-size:11px;font-weight:700}
+.yk-chat-top small{display:block;margin-top:3px;font-size:8px;font-weight:400;color:#888}
+.yk-chat-date{text-align:center;margin:13px 0;color:#999;font-size:8px;letter-spacing:.1em;text-transform:uppercase}
+.yk-chat-out{display:flex;justify-content:flex-end;margin:7px 0}
+.yk-chat-out span{max-width:82%;padding:9px 12px;border-radius:15px 15px 3px 15px;background:var(--social-accent);color:#fff;font-size:11px;line-height:1.5}
+.yk-chat-time{display:block;margin:3px 3px 0;text-align:right;color:#999;font-size:8px}
+.yk-sent-chat-02{background:#fff;border:0;border-radius:0;padding:14px 12px}
+.yk-sent-chat-02 .yk-chat-top{border:0}
+.yk-sent-chat-02 .yk-chat-out span{border-radius:17px 17px 4px 17px;background:#dce8f5;color:#263746}
+.yk-sent-chat-02 .yk-chat-out:nth-of-type(even) span{background:#eee5df;color:#493b34}
+.yk-chat-foot{margin-top:16px;padding-top:9px;border-top:1px solid #e5e1dc;text-align:right;color:#aaa;font-size:8px;letter-spacing:.1em;text-transform:uppercase}
+@media(max-width:420px){.yk-ig-post .yk-ig-photo{height:340px}.yk-ig-post-02 .yk-ig-grid{grid-template-rows:120px 120px}.yk-ig-post-02 .yk-ig-grid img:first-child{height:245px}.yk-ig-post-02 .yk-ig-grid img{height:120px}.yk-phone{width:min(100%,280px)}.yk-phone-screen{min-height:470px}}
