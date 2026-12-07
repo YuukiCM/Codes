@@ -12,7 +12,7 @@
 /* 15 LAB REPORT */
 .yk-15{padding:25px 28px 25px 45px;border-left:1px solid var(--accent);border-right:1px solid var(--accent)}.yk-15:before{content:'A B C D E F G H';position:absolute;left:8px;top:25px;bottom:25px;writing-mode:vertical-rl;letter-spacing:.45em;font:8px 'JetBrains Mono',monospace;color:var(--accent);opacity:.75}.yk-15 .yk-lab-head{display:flex;justify-content:space-between;gap:12px;align-items:start;border-bottom:3px double var(--accent);padding-bottom:13px}.yk-15 .yk-title{font:500 34px/1 'Josefin Sans',sans-serif;letter-spacing:.04em;text-transform:uppercase}.yk-15 .yk-body{padding:18px 0}.yk-15 .yk-lab-data{display:flex;gap:7px;flex-wrap:wrap}
 /* 16 RIBBON */
-.yk-16{padding:48px 30px 27px;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}.yk-16 .yk-ribbon{position:absolute;top:15px;left:-8px;padding:5px 18px;background:var(--accent);color:Canvas;font:600 8px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;transform:rotate(-3deg)}.yk-16 .yk-title{font-size:38px}.yk-16 .yk-body{margin:14px 0 0 24px;padding:12px 0 12px 17px;border-left:4px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+.yk-16{padding:48px 30px 27px;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}.yk-16 .yk-ribbon{position:absolute;top:15px;left:-8px;padding:5px 18px;background:var(--accent);color:#fff;font:600 8px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;transform:rotate(-3deg)}.yk-16 .yk-title{font-size:38px}.yk-16 .yk-body{margin:14px 0 0 24px;padding:12px 0 12px 17px;border-left:4px solid color-mix(in srgb,var(--accent) 35%,transparent)}
 /* 17 WINDOW */
 .yk-17{padding:0;border:1px solid var(--accent);box-shadow:8px 8px 0 color-mix(in srgb,var(--accent) 18%,transparent)}.yk-17 .yk-window-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}.yk-17 .yk-window-bar i{width:7px;height:7px;border:1px solid var(--accent);border-radius:50%}.yk-17 .yk-window-name{margin-left:auto;font:8px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase}.yk-17 .yk-window-content{padding:25px 30px}.yk-17 .yk-title{font-size:36px}
 /* 18 COLLAGE */
@@ -60,7 +60,7 @@
 .yk-24 .yk-body{padding:18px 4px}
 /* 25 · BRUTAL — bloque de color y marco contundente */
 .yk-25{padding:0;border:3px solid var(--accent);box-shadow:7px 7px 0 color-mix(in srgb,var(--accent) 25%,transparent)}
-.yk-25 .yk-brutal-top{padding:20px 25px;background:var(--accent);color:Canvas}
+.yk-25 .yk-brutal-top{padding:20px 25px;background:var(--accent);color:#fff}
 .yk-25 .yk-brutal-top .yk-sub{opacity:.85}
 .yk-25 .yk-title{color:inherit;font:400 40px/1 'Archivo Black',sans-serif;text-transform:uppercase;letter-spacing:-.04em}
 .yk-25 .yk-brutal-content{padding:5px 25px 23px}
@@ -107,7 +107,7 @@
 
 /* 31 · CHECKER FRAME — marco grueso a cuadros */
 .yk-31{padding:13px;border:8px solid var(--accent);outline:2px solid var(--accent);outline-offset:5px;background:repeating-conic-gradient(color-mix(in srgb,var(--accent) 22%,transparent) 0% 25%,transparent 0% 50%) 0 0/16px 16px}
-.yk-31 .yk-checker-inner{padding:23px 25px;background:Canvas}
+.yk-31 .yk-checker-inner{padding:23px 25px;background:transparent}
 .yk-31 .yk-title{font:500 39px/1.02 'Barlow Condensed',sans-serif;text-transform:uppercase}
 .yk-31 .yk-body{padding:17px 0}
 .yk-31 .yk-sign{border-top:4px double var(--accent)}
@@ -128,14 +128,14 @@
 
 /* 34 · STITCHED PATCH — borde cosido de gran grosor */
 .yk-34{padding:12px;border:2px dashed var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent);border-radius:18px}
-.yk-34 .yk-patch-inner{padding:24px 25px;border:7px solid var(--accent);border-radius:11px;background:Canvas;outline:1px dashed var(--accent);outline-offset:-13px}
+.yk-34 .yk-patch-inner{padding:24px 25px;border:7px solid var(--accent);border-radius:11px;background:transparent;outline:1px dashed var(--accent);outline-offset:-13px}
 .yk-34 .yk-title{font:400 38px/1.02 'Instrument Serif',serif}
 .yk-34 .yk-body{padding:18px 0}
 .yk-34 .yk-sign{border-top:2px dashed var(--accent)}
 
 /* 35 · WARNING STRIPES — franjas gruesas alrededor */
 .yk-35{padding:34px 30px;border:0;background:repeating-linear-gradient(135deg,var(--accent) 0 9px,transparent 9px 18px)}
-.yk-35 .yk-stripe-inner{padding:23px 25px;background:Canvas;border:2px solid var(--accent)}
+.yk-35 .yk-stripe-inner{padding:23px 25px;background:transparent;border:2px solid var(--accent)}
 .yk-35 .yk-title{font:400 37px/1.03 'Archivo Black',sans-serif;text-transform:uppercase}
 .yk-35 .yk-body{padding:17px 0}
 .yk-35 .yk-sign{border-top:5px double var(--accent)}
@@ -148,14 +148,14 @@
 .yk-36 .yk-body{padding:18px 0}
 
 /* 37 · ROUNDED STACK — capas redondeadas desplazadas */
-.yk-37{padding:31px 30px;border:5px solid var(--accent);border-radius:34px 8px 34px 8px;box-shadow:inset 0 0 0 5px Canvas,inset 0 0 0 7px var(--accent),8px 8px 0 color-mix(in srgb,var(--accent) 30%,transparent)}
+.yk-37{padding:31px 30px;border:5px solid var(--accent);border-radius:34px 8px 34px 8px;box-shadow:inset 0 0 0 5px transparent,inset 0 0 0 7px var(--accent),8px 8px 0 color-mix(in srgb,var(--accent) 30%,transparent)}
 .yk-37 .yk-title{font:400 39px/1.02 'Newsreader',serif}
 .yk-37 .yk-body{padding:18px 0}
 .yk-37 .yk-sign{border-top:5px double var(--accent)}
 
 /* 38 · LABEL SEAL — sello superior y marco pesado */
 .yk-38{padding:44px 31px 28px;border:6px solid var(--accent);border-radius:3px}
-.yk-38 .yk-seal{position:absolute;top:-2px;left:50%;transform:translateX(-50%);padding:7px 17px;background:var(--accent);color:Canvas;border:3px double Canvas;outline:2px solid var(--accent);font:8px 'JetBrains Mono',monospace;letter-spacing:.15em;text-transform:uppercase;white-space:nowrap}
+.yk-38 .yk-seal{position:absolute;top:-2px;left:50%;transform:translateX(-50%);padding:7px 17px;background:var(--accent);color:#fff;border:3px double Canvas;outline:2px solid var(--accent);font:8px 'JetBrains Mono',monospace;letter-spacing:.15em;text-transform:uppercase;white-space:nowrap}
 .yk-38 .yk-title{text-align:center;font-size:38px}
 .yk-38 .yk-meta{justify-content:center;flex-wrap:wrap}
 .yk-38 .yk-body{padding:18px 0}
@@ -163,14 +163,14 @@
 
 /* 39 · CUT GEOMETRY — marco poligonal y esquinas contrastadas */
 .yk-39{padding:34px 34px;border:9px solid var(--accent);clip-path:polygon(0 18px,18px 0,calc(100% - 42px) 0,100% 42px,100% calc(100% - 18px),calc(100% - 18px) 100%,42px 100%,0 calc(100% - 42px));background:color-mix(in srgb,var(--accent) 10%,transparent)}
-.yk-39 .yk-geometry-inner{padding:22px 24px;background:Canvas}
+.yk-39 .yk-geometry-inner{padding:22px 24px;background:transparent}
 .yk-39 .yk-title{font:500 38px/1 'Barlow Condensed',sans-serif;text-transform:uppercase}
 .yk-39 .yk-body{padding:17px 0}
 .yk-39 .yk-sign{border-top:4px solid var(--accent)}
 
 /* 40 · HEAVY UNDERLINE — base inferior maciza y doble contorno */
 .yk-40{padding:29px 32px 34px;border:3px solid var(--accent);border-bottom:14px solid var(--accent);outline:1px solid var(--accent);outline-offset:6px;margin-bottom:38px}
-.yk-40:before{content:'';position:absolute;left:0;right:0;bottom:7px;height:2px;background:Canvas}
+.yk-40:before{content:'';position:absolute;left:0;right:0;bottom:7px;height:2px;background:transparent}
 .yk-40 .yk-title{font:400 40px/1.02 'Gloock',serif}
 .yk-40 .yk-body{padding:18px 0}
 .yk-40 .yk-sign{border-top:3px double var(--accent)}
