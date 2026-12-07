@@ -1,102 +1,24 @@
-/* YUUKICM · 10 NUEVAS TABLILLAS
-   --group-color es opcional: si se omite, se utiliza el color heredado del foro.
-   --title-font permite cambiar la tipografía del título desde el HTML.
-*/
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Serif+Display&family=Fraunces:opsz,wght@9..144,400;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Unbounded:wght@400;500;600&display=swap');
-
-.yk-post{--accent:var(--group-color,currentColor);--title-font:Georgia,serif;box-sizing:border-box;position:relative;width:min(100%,570px);margin:30px auto;padding:28px 32px;color:inherit;font:400 12px/1.9 'Manrope',sans-serif;background:transparent;overflow:hidden;isolation:isolate}
-.yk-post *{box-sizing:border-box}
-.yk-post .yk-title{margin:0;color:var(--accent);font:400 clamp(27px,5vw,40px)/1.05 var(--title-font);letter-spacing:.01em}
-.yk-post .yk-sub{font:500 8px/1.6 'DM Mono',monospace;letter-spacing:.2em;text-transform:uppercase;opacity:.68}
-.yk-post .yk-body{padding:19px 0;text-align:justify;font:400 12px/1.95 'Manrope',sans-serif}
-.yk-post .yk-body p{margin:0 0 13px}
-.yk-post .yk-sign{display:flex;justify-content:flex-end;align-items:center;padding-top:10px;margin-top:8px;border-top:1px solid color-mix(in srgb,var(--accent) 45%,transparent);font:500 9px/1.5 'DM Mono',monospace;letter-spacing:.16em;text-transform:uppercase}
-.yk-post .yk-sign a{color:var(--accent);text-decoration:none}
-.yk-post .yk-sign a:hover{letter-spacing:.24em}
-.yk-post .yk-index{font:500 9px 'DM Mono',monospace;color:var(--accent)}
-.yk-post .yk-tag{display:inline-block;padding:4px 8px;border:1px solid var(--accent);color:var(--accent);font:500 8px 'DM Mono',monospace;letter-spacing:.14em;text-transform:uppercase}
-
-/* 01 · OFFSET: marco desplazado y numeración fantasma */
-.yk-01{padding:34px 38px;border-left:2px solid var(--accent);border-bottom:1px solid color-mix(in srgb,var(--accent) 45%,transparent)}
-.yk-01:before{content:'01';position:absolute;right:14px;top:-19px;font:600 112px/.9 'Fraunces',serif;color:var(--accent);opacity:.09;z-index:-1}
-.yk-01:after{content:'';position:absolute;right:0;top:0;width:44%;height:1px;background:var(--accent);opacity:.65}
-.yk-01 .yk-head{position:relative;padding:5px 0 17px}
-.yk-01 .yk-title{max-width:78%;font-style:italic}
-.yk-01 .yk-body{border-top:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
-
-/* 02 · CHROME: doble marco y esquinas redondeadas */
-.yk-02{padding:34px;border:1px solid var(--accent);border-radius:28px 3px 28px 3px}
-.yk-02:before{content:'';position:absolute;inset:8px;border:1px solid color-mix(in srgb,var(--accent) 40%,transparent);border-radius:22px 2px 22px 2px;pointer-events:none}
-.yk-02 .yk-inner{position:relative;padding:12px}
-.yk-02 .yk-head{text-align:center}
-.yk-02 .yk-tag{border-radius:30px}
-.yk-02 .yk-title{margin:12px 0;font-family:var(--title-font)}
-.yk-02 .yk-body{border-top:1px dotted var(--accent);border-bottom:1px dotted var(--accent);padding:20px 5px}
-.yk-02 .yk-sign{border:0;justify-content:center}
-
-/* 03 · TERMINAL: estética de pantalla y cursor */
-.yk-03{padding:25px 28px;background:color-mix(in srgb,var(--accent) 5%,transparent);border:1px solid color-mix(in srgb,var(--accent) 55%,transparent);font-family:'IBM Plex Mono',monospace}
-.yk-03:before{content:'●  ●  ●';display:block;margin:-5px 0 20px;padding-bottom:9px;border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent);color:var(--accent);font:10px 'DM Mono',monospace;letter-spacing:.35em}
-.yk-03 .yk-title{font-family:var(--title-font);font-size:32px}
-.yk-03 .yk-title:after{content:'_';font:inherit;color:var(--accent);animation:ykblink 1.1s steps(2,start) infinite}
-.yk-03 .yk-body{font:400 11px/2 'IBM Plex Mono',monospace}
-.yk-03 .yk-sign{font-family:'IBM Plex Mono',monospace}
-@keyframes ykblink{to{visibility:hidden}}
-
-/* 04 · ORBIT: anillos y órbita lateral */
-.yk-04{padding:35px 35px 30px 92px;border-top:1px solid var(--accent);border-bottom:1px solid var(--accent)}
-.yk-04:before{content:'';position:absolute;left:13px;top:43px;width:52px;height:52px;border:1px solid var(--accent);border-radius:50%;box-shadow:0 0 0 7px color-mix(in srgb,var(--accent) 10%,transparent),0 0 0 14px color-mix(in srgb,var(--accent) 6%,transparent)}
-.yk-04:after{content:'✳';position:absolute;left:29px;top:57px;color:var(--accent);font-size:22px}
-.yk-04 .yk-title{font-size:34px}
-.yk-04 .yk-body{border-left:1px solid var(--accent);padding:8px 0 8px 18px}
-
-/* 05 · CUTOUT: banda diagonal y tipografía grande */
-.yk-05{padding:34px 32px 27px;border:1px solid color-mix(in srgb,var(--accent) 55%,transparent)}
-.yk-05:before{content:'';position:absolute;right:-55px;top:32px;width:210px;height:34px;background:color-mix(in srgb,var(--accent) 14%,transparent);transform:rotate(35deg);z-index:-1}
-.yk-05 .yk-head{position:relative}
-.yk-05 .yk-quote{font:90px/.65 'DM Serif Display',serif;color:var(--accent);opacity:.7;margin:0 0 12px}
-.yk-05 .yk-title{font-size:37px;max-width:85%}
-.yk-05 .yk-body{padding:22px 0 12px}
-.yk-05 .yk-sign{border-top:3px double var(--accent)}
-
-/* 06 · BLUEPRINT: cuadrícula técnica */
-.yk-06{padding:31px 34px;border:1px solid var(--accent);background-image:linear-gradient(color-mix(in srgb,var(--accent) 9%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--accent) 9%,transparent) 1px,transparent 1px);background-size:18px 18px}
-.yk-06 .yk-head{padding:12px;background:color-mix(in srgb,var(--accent) 7%,transparent);border-left:4px solid var(--accent)}
-.yk-06 .yk-title{font-size:33px}
-.yk-06 .yk-body{padding:18px 12px}
-.yk-06 .yk-sign{border-top:1px dashed var(--accent)}
-
-/* 07 · SPLIT: cabecera dividida y texto en dos columnas */
-.yk-07{padding:0 0 20px;border-top:5px solid var(--accent);border-bottom:1px solid var(--accent)}
-.yk-07 .yk-head{display:grid;grid-template-columns:1fr auto;align-items:end;gap:12px;padding:23px 27px 18px;background:color-mix(in srgb,var(--accent) 7%,transparent)}
-.yk-07 .yk-title{font-size:31px}
-.yk-07 .yk-body{padding:20px 27px;column-count:2;column-gap:25px;column-rule:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
-.yk-07 .yk-body p{break-inside:avoid}
-.yk-07 .yk-sign{margin:0 27px}
-
-/* 08 · GLITCH: sombras desplazadas y líneas de interferencia */
-.yk-08{padding:32px 35px;border:1px solid var(--accent);background:color-mix(in srgb,var(--accent) 3%,transparent)}
-.yk-08:before{content:'';position:absolute;left:0;right:0;top:22px;height:1px;background:var(--accent);opacity:.55;box-shadow:0 5px 0 color-mix(in srgb,var(--accent) 35%,transparent),0 10px 0 color-mix(in srgb,var(--accent) 20%,transparent)}
-.yk-08 .yk-title{text-shadow:2px 0 color-mix(in srgb,var(--accent) 45%,transparent),-2px 0 color-mix(in srgb,currentColor 20%,transparent);font-size:36px}
-.yk-08 .yk-head{padding-top:17px}
-.yk-08 .yk-body{border-left:3px double var(--accent);padding-left:17px}
-.yk-08 .yk-sign{border-top:1px dashed var(--accent)}
-
-/* 09 · ARCHIVE: ficha perforada y sello */
-.yk-09{padding:30px 32px 27px 48px;border:1px solid color-mix(in srgb,var(--accent) 60%,transparent);background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 10%,transparent) 0 27px,transparent 27px)}
-.yk-09:before{content:'• • • • • • • •';position:absolute;left:7px;top:0;bottom:0;writing-mode:vertical-rl;letter-spacing:.55em;color:var(--accent);font-size:10px;opacity:.75}
-.yk-09 .yk-seal{position:absolute;right:25px;top:20px;width:48px;height:48px;display:grid;place-items:center;border:1px dashed var(--accent);border-radius:50%;color:var(--accent);font:20px 'DM Serif Display',serif;transform:rotate(12deg)}
-.yk-09 .yk-title{max-width:75%;font-size:33px}
-.yk-09 .yk-body{border-top:1px solid var(--accent);border-bottom:1px solid var(--accent);margin-top:18px}
-
-/* 10 · LIQUID: ondas, gradiente y título expandido */
-.yk-10{padding:36px 34px 27px;border-radius:48px 4px 48px 4px;border:1px solid var(--accent);background:radial-gradient(ellipse at 100% 0%,color-mix(in srgb,var(--accent) 16%,transparent),transparent 48%)}
-.yk-10:before,.yk-10:after{content:'';position:absolute;left:-10%;width:120%;height:22px;border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);border-color:var(--accent) transparent transparent;border-radius:50%;transform:rotate(-5deg);pointer-events:none}
-.yk-10:before{top:12px}
-.yk-10:after{bottom:12px;transform:rotate(5deg)}
-.yk-10 .yk-mast{display:flex;justify-content:space-between;gap:12px;padding-bottom:10px;margin-bottom:18px;border-bottom:1px solid var(--accent);font:500 8px 'DM Mono',monospace;letter-spacing:.16em;text-transform:uppercase}
-.yk-10 .yk-title{font-size:36px;letter-spacing:-.03em}
-.yk-10 .yk-body{padding:17px 0}
-.yk-10 .yk-sign{border-top:3px double var(--accent)}
-
-@media(max-width:480px){.yk-post{width:100%;padding-left:20px;padding-right:20px}.yk-04{padding-left:78px}.yk-07 .yk-body{column-count:1}.yk-09{padding-left:42px}.yk-10{border-radius:25px 3px 25px 3px}}
+/* YUUKICM · COLECCIÓN 02 — DIEZ DISEÑOS NUEVOS. --group-color opcional: hereda currentColor si se omite. --title-font configurable desde HTML. */
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Barlow+Condensed:wght@400;500;600;700&family=Gloock&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Josefin+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Outfit:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
+.yk-post{--accent:var(--group-color,currentColor);--title-font:Georgia,serif;box-sizing:border-box;position:relative;width:min(100%,570px);margin:30px auto;padding:28px 32px;color:inherit;background:transparent;font:400 12px/1.9 'Outfit',sans-serif;overflow:hidden}.yk-post *{box-sizing:border-box}.yk-post .yk-title{margin:0;color:var(--accent);font:400 clamp(28px,5vw,41px)/1.04 var(--title-font)}.yk-post .yk-sub{font:500 8px/1.7 'JetBrains Mono',monospace;letter-spacing:.18em;text-transform:uppercase;opacity:.68}.yk-post .yk-body{padding:19px 0;text-align:justify;font:400 12px/1.95 'Outfit',sans-serif}.yk-post .yk-body p{margin:0 0 13px}.yk-post .yk-sign{display:flex;justify-content:flex-end;align-items:center;margin-top:9px;padding-top:9px;border-top:1px solid color-mix(in srgb,var(--accent) 42%,transparent);font:500 9px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase}.yk-post .yk-sign a{color:var(--accent);text-decoration:none}.yk-post .yk-sign a:hover{opacity:.65}.yk-post .yk-chip{display:inline-block;padding:4px 8px;border:1px solid var(--accent);font:500 8px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}.yk-post .yk-meta{display:flex;justify-content:space-between;gap:12px;align-items:center;font:500 8px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+/* 11 CONTACT SHEET */
+.yk-11{padding:18px;border:1px solid color-mix(in srgb,var(--accent) 55%,transparent)}.yk-11 .yk-contact{display:grid;grid-template-columns:1fr 68px;gap:16px;align-items:stretch}.yk-11 .yk-photo-frame{min-height:86px;border:1px solid var(--accent);position:relative;background:repeating-linear-gradient(135deg,transparent 0 7px,color-mix(in srgb,var(--accent) 12%,transparent) 7px 8px)}.yk-11 .yk-photo-frame:after{content:'CONTACT SHEET / 01';position:absolute;left:9px;bottom:8px;font:8px 'JetBrains Mono',monospace;letter-spacing:.12em;color:var(--accent)}.yk-11 .yk-frame-no{display:grid;place-items:center;border-left:1px solid var(--accent);font:30px 'Barlow Condensed',sans-serif;color:var(--accent)}.yk-11 .yk-title{font-size:37px;margin-top:15px}.yk-11 .yk-body{padding:16px 0}
+/* 12 TICKET */
+.yk-12{padding:25px 30px;border:1px dashed var(--accent);border-radius:4px}.yk-12:before,.yk-12:after{content:'';position:absolute;top:50%;width:22px;height:22px;margin-top:-11px;border-radius:50%;background:var(--forum-bg,transparent);border:1px dashed var(--accent)}.yk-12:before{left:-12px}.yk-12:after{right:-12px}.yk-12 .yk-ticket-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:12px;border-bottom:1px dashed var(--accent)}.yk-12 .yk-title{font:500 35px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.04em;margin:16px 0 5px}.yk-12 .yk-ticket-code{font:500 10px 'JetBrains Mono',monospace;color:var(--accent);writing-mode:vertical-rl}.yk-12 .yk-body{padding:10px 0 14px}
+/* 13 TYPE SPECIMEN */
+.yk-13{padding:30px 25px;border-top:1px solid var(--accent);border-bottom:1px solid var(--accent)}.yk-13 .yk-giant{font:400 clamp(65px,15vw,112px)/.78 'Archivo Black',sans-serif;letter-spacing:-.09em;color:color-mix(in srgb,var(--accent) 20%,transparent);white-space:nowrap;overflow:hidden}.yk-13 .yk-title{font-size:34px;max-width:78%;margin-top:-8px;position:relative}.yk-13 .yk-body{margin-left:17%;border-left:1px solid var(--accent);padding:10px 0 10px 17px}
+/* 14 POSTAGE */
+.yk-14{padding:32px;border:1px solid color-mix(in srgb,var(--accent) 50%,transparent)}.yk-14 .yk-postmark{position:absolute;right:25px;top:23px;width:64px;height:64px;border:2px solid var(--accent);border-radius:50%;display:grid;place-items:center;text-align:center;font:8px/1.3 'JetBrains Mono',monospace;color:var(--accent);transform:rotate(13deg);opacity:.8}.yk-14 .yk-postmark:after{content:'';position:absolute;left:60px;top:24px;width:65px;border-top:2px dashed var(--accent)}.yk-14 .yk-title{max-width:75%;font-style:italic}.yk-14 .yk-body{border-top:1px solid var(--accent);margin-top:18px}
+/* 15 LAB REPORT */
+.yk-15{padding:25px 28px 25px 45px;border-left:1px solid var(--accent);border-right:1px solid var(--accent)}.yk-15:before{content:'A B C D E F G H';position:absolute;left:8px;top:25px;bottom:25px;writing-mode:vertical-rl;letter-spacing:.45em;font:8px 'JetBrains Mono',monospace;color:var(--accent);opacity:.75}.yk-15 .yk-lab-head{display:flex;justify-content:space-between;gap:12px;align-items:start;border-bottom:3px double var(--accent);padding-bottom:13px}.yk-15 .yk-title{font:500 34px/1 'Josefin Sans',sans-serif;letter-spacing:.04em;text-transform:uppercase}.yk-15 .yk-body{padding:18px 0}.yk-15 .yk-lab-data{display:flex;gap:7px;flex-wrap:wrap}
+/* 16 RIBBON */
+.yk-16{padding:48px 30px 27px;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}.yk-16 .yk-ribbon{position:absolute;top:15px;left:-8px;padding:5px 18px;background:var(--accent);color:Canvas;font:600 8px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;transform:rotate(-3deg)}.yk-16 .yk-title{font-size:38px}.yk-16 .yk-body{margin:14px 0 0 24px;padding:12px 0 12px 17px;border-left:4px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+/* 17 WINDOW */
+.yk-17{padding:0;border:1px solid var(--accent);box-shadow:8px 8px 0 color-mix(in srgb,var(--accent) 18%,transparent)}.yk-17 .yk-window-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}.yk-17 .yk-window-bar i{width:7px;height:7px;border:1px solid var(--accent);border-radius:50%}.yk-17 .yk-window-name{margin-left:auto;font:8px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase}.yk-17 .yk-window-content{padding:25px 30px}.yk-17 .yk-title{font-size:36px}
+/* 18 COLLAGE */
+.yk-18{padding:30px 32px;border:1px solid var(--accent)}.yk-18 .yk-collage{display:grid;grid-template-columns:1fr 42px 1fr;gap:5px;height:46px;margin-bottom:20px}.yk-18 .yk-collage span:nth-child(1){background:color-mix(in srgb,var(--accent) 22%,transparent)}.yk-18 .yk-collage span:nth-child(2){border:1px solid var(--accent);transform:translateY(8px)}.yk-18 .yk-collage span:nth-child(3){background:color-mix(in srgb,var(--accent) 9%,transparent);border-bottom:4px solid var(--accent)}.yk-18 .yk-title{font:400 38px/1 'Newsreader',serif}.yk-18 .yk-body{padding:16px 0}
+/* 19 STAIRCASE */
+.yk-19{padding:27px 32px;border-bottom:1px solid var(--accent)}.yk-19 .yk-step-label{display:flex;gap:6px;align-items:center;margin-bottom:18px}.yk-19 .yk-step-label span{height:3px;flex:1;background:var(--accent);opacity:.18}.yk-19 .yk-step-label span:nth-child(2){flex:2;opacity:.45}.yk-19 .yk-step-label span:nth-child(3){flex:3;opacity:.8}.yk-19 .yk-title{margin-left:12%;font-size:39px}.yk-19 .yk-body{margin-left:12%;padding:16px 0 12px 17px;border-left:1px solid var(--accent)}
+/* 20 HALFTONE */
+.yk-20{padding:34px 31px;border:1px solid var(--accent);border-radius:2px 35px 2px 35px}.yk-20:before{content:'';position:absolute;right:17px;top:17px;width:78px;height:78px;background:radial-gradient(var(--accent) 1px,transparent 1.7px);background-size:7px 7px;opacity:.35}.yk-20 .yk-title{position:relative;max-width:83%;font:400 39px/1.02 'Instrument Serif',serif}.yk-20 .yk-body{position:relative;margin-top:17px;padding:17px 19px;border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);border-radius:18px 2px 18px 2px}.yk-20 .yk-sign{border:0}
+@media(max-width:480px){.yk-post{width:100%;padding-left:20px;padding-right:20px}.yk-11 .yk-contact{grid-template-columns:1fr 48px}.yk-13 .yk-giant{font-size:64px}.yk-15{padding-left:35px}.yk-17 .yk-window-content{padding:20px}.yk-19 .yk-title,.yk-19 .yk-body{margin-left:5%}}
