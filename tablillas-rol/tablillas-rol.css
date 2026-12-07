@@ -897,3 +897,53 @@
 @keyframes ym-bars{to{height:22px}}
 @keyframes ym-dash{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.yk-motion *, .yk-motion *:before,.yk-motion *:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
+
+/* ==========================================================
+   YK SOLID FRAME — Tablillas con borde grueso y efectos de luz
+   Sin imágenes ni figuras geométricas animadas
+   ========================================================== */
+.yk-solid{--ys-color:#9d83c9;--ys-glow:rgba(157,131,201,.25);position:relative;isolation:isolate;overflow:hidden;width:min(100%,520px);margin:24px auto;padding:34px 34px 28px;color:inherit;background:transparent;border:9px solid var(--ys-color);font-family:Arial,sans-serif;box-sizing:border-box}
+.yk-solid *{box-sizing:border-box}
+.yk-solid .ys-title{position:relative;z-index:2;margin:0 0 18px;font-family:Georgia,serif;font-size:clamp(25px,6vw,39px);font-weight:400;line-height:1.08;letter-spacing:.5px}
+.yk-solid .ys-kicker{position:relative;z-index:2;display:block;margin-bottom:12px;color:var(--ys-color);font-size:9px;letter-spacing:3px;text-transform:uppercase}
+.yk-solid .ys-copy{position:relative;z-index:2;font-size:12px;line-height:1.9;text-align:justify}
+.yk-solid .ys-copy p{margin:0 0 12px}
+.yk-solid .ys-foot{position:relative;z-index:2;display:flex;justify-content:space-between;gap:12px;margin-top:22px;padding-top:11px;border-top:1px solid color-mix(in srgb,var(--ys-color) 45%,transparent);font-size:8px;letter-spacing:2px;text-transform:uppercase;opacity:.8}
+.yk-solid .ys-light{position:absolute;z-index:1;inset:-80% -35%;pointer-events:none;background:linear-gradient(110deg,transparent 42%,var(--ys-glow) 49%,rgba(255,255,255,.24) 50%,var(--ys-glow) 51%,transparent 58%);transform:translateX(-65%);animation:ys-shine 8s ease-in-out infinite}
+.yk-solid .ys-halo{position:absolute;z-index:0;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 0%,var(--ys-glow),transparent 62%);animation:ys-halo 5s ease-in-out infinite alternate}
+.yk-solid .ys-topline{position:absolute;z-index:3;top:-9px;left:0;width:100%;height:5px;background:rgba(255,255,255,.72);box-shadow:0 0 10px 2px var(--ys-color);transform:scaleX(.2);transform-origin:left;animation:ys-topline 5s ease-in-out infinite}
+.yk-solid .ys-glint{position:absolute;z-index:3;inset:0;pointer-events:none}
+.yk-solid .ys-glint:before,.yk-solid .ys-glint:after{content:"✦";position:absolute;color:var(--ys-color);font-size:13px;text-shadow:0 0 8px var(--ys-color);animation:ys-twinkle 3s ease-in-out infinite}
+.yk-solid .ys-glint:before{top:13px;right:15px}
+.yk-solid .ys-glint:after{bottom:13px;left:15px;animation-delay:1.4s}
+.yk-solid .ys-fall{position:absolute;z-index:1;inset:0;pointer-events:none}
+.yk-solid .ys-fall i{position:absolute;top:-22px;color:var(--ys-color);font-style:normal;font-size:12px;opacity:.7;animation:ys-fall 9s linear infinite}
+.yk-solid .ys-fall i:nth-child(1){left:12%;animation-delay:-1s}.yk-solid .ys-fall i:nth-child(2){left:34%;animation-delay:-5s}.yk-solid .ys-fall i:nth-child(3){left:59%;animation-delay:-3s}.yk-solid .ys-fall i:nth-child(4){left:82%;animation-delay:-7s}
+.yk-solid .ys-underline{position:relative;display:block;width:86px;height:3px;margin:0 0 20px;background:var(--ys-color);overflow:hidden}
+.yk-solid .ys-underline:after{content:"";position:absolute;inset:0;background:rgba(255,255,255,.8);transform:translateX(-110%);animation:ys-underline 3.8s ease-in-out infinite}
+.yk-solid .ys-corner{position:absolute;z-index:3;top:0;right:0;width:62px;height:62px;border-top:5px solid rgba(255,255,255,.55);border-right:5px solid rgba(255,255,255,.55);pointer-events:none}
+.yk-solid.ys-01{--ys-color:#9275bd;--ys-glow:rgba(146,117,189,.24);border-style:solid;border-width:10px;border-radius:2px}
+.yk-solid.ys-02{--ys-color:#c18c56;--ys-glow:rgba(193,140,86,.2);border-width:12px 4px 12px 4px}
+.yk-solid.ys-03{--ys-color:#6daaa4;--ys-glow:rgba(109,170,164,.22);border-width:7px;border-radius:22px}
+.yk-solid.ys-04{--ys-color:#c17f9b;--ys-glow:rgba(193,127,155,.2);border-width:14px 14px 4px 4px;border-radius:0 30px 0 30px}
+.yk-solid.ys-05{--ys-color:#7897c6;--ys-glow:rgba(120,151,198,.22);border-width:8px;border-style:solid}
+.yk-solid.ys-06{--ys-color:#a28a62;--ys-glow:rgba(162,138,98,.2);border-width:5px 5px 15px;border-radius:0}
+.yk-solid.ys-07{--ys-color:#a77db7;--ys-glow:rgba(167,125,183,.22);border-width:11px;border-radius:36px 3px 36px 3px}
+.yk-solid.ys-08{--ys-color:#6599ad;--ys-glow:rgba(101,153,173,.22);border-width:9px 2px 9px 2px}
+.yk-solid.ys-09{--ys-color:#b8795f;--ys-glow:rgba(184,121,95,.2);border-width:13px;border-radius:3px 3px 28px 3px}
+.yk-solid.ys-10{--ys-color:#8a9d70;--ys-glow:rgba(138,157,112,.22);border-width:6px 12px;border-radius:14px}
+.yk-solid.ys-02 .ys-title,.yk-solid.ys-06 .ys-title{letter-spacing:2px;text-transform:uppercase;font-family:Arial,sans-serif;font-weight:700}
+.yk-solid.ys-03 .ys-title,.yk-solid.ys-07 .ys-title{font-style:italic}
+.yk-solid.ys-04 .ys-foot{border-top:0;border-bottom:1px solid color-mix(in srgb,var(--ys-color) 45%,transparent);padding-bottom:10px}
+.yk-solid.ys-05 .ys-kicker{letter-spacing:5px}
+.yk-solid.ys-08 .ys-title{max-width:80%}
+.yk-solid.ys-09 .ys-copy{padding-left:12px;border-left:2px solid var(--ys-color)}
+.yk-solid.ys-10 .ys-underline{width:100%;height:1px}
+@keyframes ys-shine{0%,15%{transform:translateX(-65%);opacity:0}35%{opacity:1}70%,100%{transform:translateX(65%);opacity:0}}
+@keyframes ys-halo{from{opacity:.35}to{opacity:.9}}
+@keyframes ys-topline{0%,100%{transform:scaleX(.12);opacity:.35}50%{transform:scaleX(1);opacity:1}}
+@keyframes ys-twinkle{0%,100%{opacity:.15;transform:scale(.7) rotate(0)}50%{opacity:1;transform:scale(1.2) rotate(18deg)}}
+@keyframes ys-fall{0%{transform:translate3d(0,-20px,0) rotate(0);opacity:0}12%{opacity:.65}88%{opacity:.5}100%{transform:translate3d(32px,560px,0) rotate(240deg);opacity:0}}
+@keyframes ys-underline{0%,20%{transform:translateX(-110%)}65%,100%{transform:translateX(110%)}}
+@media(prefers-reduced-motion:reduce){.yk-solid *, .yk-solid *:before,.yk-solid *:after{animation-duration:.01ms!important;animation-iteration-count:1!important}}
