@@ -835,3 +835,65 @@
 .yk-ny-03 .yk-f-head i{font-size:30px;color:var(--fest)}
 .yk-ny-03 .yk-f-image{height:190px;width:82%;margin:14px auto 0;border-radius:3px 3px 60px 3px}
 @media(max-width:430px){.yk-fest{padding:16px}.yk-fest .yk-f-title{font-size:24px}.yk-val-02,.yk-xm-02{grid-template-columns:90px 1fr;gap:11px}.yk-val-02 .yk-f-image,.yk-xm-02 .yk-f-image{height:220px}.yk-hw-02{grid-template-columns:1fr 105px;gap:10px}.yk-fest .yk-f-text{font-size:11px}}
+
+
+/* ==========================================================
+   YK MOTION — Tablillas sin imágenes con efectos animados
+   ========================================================== */
+.yk-motion{--ym-color:#b58bce;--ym-soft:rgba(181,139,206,.22);position:relative;isolation:isolate;overflow:hidden;width:min(100%,520px);margin:24px auto;padding:34px 38px 28px;color:inherit;background:transparent;border:1px solid color-mix(in srgb,var(--ym-color) 42%,transparent);font-family:Arial,sans-serif;box-sizing:border-box}
+.yk-motion *{box-sizing:border-box}
+.yk-motion .ym-kicker{display:block;margin-bottom:12px;color:var(--ym-color);font-size:9px;letter-spacing:4px;text-transform:uppercase}
+.yk-motion .ym-title{position:relative;z-index:2;margin:0 0 18px;font-family:Georgia,serif;font-size:clamp(25px,6vw,39px);font-weight:400;line-height:1.05;letter-spacing:1px}
+.yk-motion .ym-copy{position:relative;z-index:2;font-size:12px;line-height:1.9;text-align:justify}
+.yk-motion .ym-copy p{margin:0 0 12px}
+.yk-motion .ym-foot{position:relative;z-index:2;display:flex;justify-content:space-between;gap:12px;margin-top:22px;padding-top:10px;border-top:1px solid color-mix(in srgb,var(--ym-color) 35%,transparent);font-size:8px;letter-spacing:2px;text-transform:uppercase;opacity:.75}
+.yk-motion .ym-fx{position:absolute;z-index:1;pointer-events:none}
+.yk-motion .ym-fx i{position:absolute;display:block;font-style:normal}
+.yk-motion .ym-glow{inset:-35%;background:radial-gradient(ellipse at 50% 0%,var(--ym-soft),transparent 48%);animation:ym-glow 7s ease-in-out infinite alternate}
+.yk-motion .ym-sparkles{inset:0}
+.yk-motion .ym-sparkles i{width:3px;height:3px;border-radius:50%;background:var(--ym-color);box-shadow:0 0 8px 2px var(--ym-soft);animation:ym-twinkle 2.4s ease-in-out infinite}
+.yk-motion .ym-sparkles i:nth-child(1){top:15%;left:12%}.yk-motion .ym-sparkles i:nth-child(2){top:28%;right:15%;animation-delay:.7s}.yk-motion .ym-sparkles i:nth-child(3){bottom:20%;left:22%;animation-delay:1.2s}.yk-motion .ym-sparkles i:nth-child(4){bottom:34%;right:9%;animation-delay:1.7s}.yk-motion .ym-sparkles i:nth-child(5){top:58%;left:6%;animation-delay:.4s}
+.yk-motion .ym-fall{inset:0}
+.yk-motion .ym-fall i{top:-16px;width:5px;height:5px;border-radius:50%;background:var(--ym-color);opacity:.65;animation:ym-fall 8s linear infinite}
+.yk-motion .ym-fall i:nth-child(1){left:8%;animation-delay:-1s}.yk-motion .ym-fall i:nth-child(2){left:25%;animation-delay:-5s}.yk-motion .ym-fall i:nth-child(3){left:47%;animation-delay:-3s}.yk-motion .ym-fall i:nth-child(4){left:69%;animation-delay:-7s}.yk-motion .ym-fall i:nth-child(5){left:88%;animation-delay:-2s}
+.yk-motion .ym-orbit{width:150px;height:150px;right:-38px;top:-48px;border:1px solid color-mix(in srgb,var(--ym-color) 32%,transparent);border-radius:50%;animation:ym-spin 14s linear infinite}
+.yk-motion .ym-orbit:before,.yk-motion .ym-orbit:after{content:"";position:absolute;border:1px solid color-mix(in srgb,var(--ym-color) 22%,transparent);border-radius:50%;inset:17px}
+.yk-motion .ym-orbit:after{inset:36px}
+.yk-motion .ym-orbit i{width:7px;height:7px;top:18px;left:24px;border-radius:50%;background:var(--ym-color);box-shadow:0 0 12px var(--ym-color)}
+.yk-motion .ym-sweep{top:0;bottom:0;left:-35%;width:24%;background:linear-gradient(90deg,transparent,var(--ym-soft),transparent);transform:skewX(-18deg);animation:ym-sweep 6s ease-in-out infinite}
+.yk-motion .ym-bubbles{inset:0}
+.yk-motion .ym-bubbles i{bottom:-14px;width:8px;height:8px;border:1px solid var(--ym-color);border-radius:50%;opacity:0;animation:ym-rise 7s linear infinite}
+.yk-motion .ym-bubbles i:nth-child(1){left:12%;animation-delay:0s}.yk-motion .ym-bubbles i:nth-child(2){left:38%;width:5px;height:5px;animation-delay:2s}.yk-motion .ym-bubbles i:nth-child(3){left:63%;width:11px;height:11px;animation-delay:4s}.yk-motion .ym-bubbles i:nth-child(4){left:85%;animation-delay:1s}
+.yk-motion .ym-petals{inset:0}
+.yk-motion .ym-petals i{top:-20px;width:9px;height:13px;border-radius:90% 0 90% 0;background:var(--ym-color);opacity:.48;animation:ym-petal 9s linear infinite}
+.yk-motion .ym-petals i:nth-child(1){left:12%;animation-delay:-2s}.yk-motion .ym-petals i:nth-child(2){left:36%;animation-delay:-6s}.yk-motion .ym-petals i:nth-child(3){left:58%;animation-delay:-4s}.yk-motion .ym-petals i:nth-child(4){left:83%;animation-delay:-1s}
+.yk-motion .ym-rings{width:170px;height:170px;right:-50px;bottom:-65px}
+.yk-motion .ym-rings i{inset:0;border:1px solid var(--ym-color);border-radius:50%;opacity:0;animation:ym-ring 4s ease-out infinite}
+.yk-motion .ym-rings i:nth-child(2){animation-delay:1.3s}.yk-motion .ym-rings i:nth-child(3){animation-delay:2.6s}
+.yk-motion .ym-line{left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,transparent,var(--ym-color),transparent);box-shadow:0 0 12px var(--ym-color);animation:ym-line 5s ease-in-out infinite}
+.yk-motion .ym-bars{right:18px;top:18px;display:flex;align-items:end;gap:3px;height:22px}
+.yk-motion .ym-bars i{position:static;width:2px;height:8px;background:var(--ym-color);animation:ym-bars .9s ease-in-out infinite alternate}
+.yk-motion .ym-bars i:nth-child(2){animation-delay:.2s}.yk-motion .ym-bars i:nth-child(3){animation-delay:.4s}.yk-motion .ym-bars i:nth-child(4){animation-delay:.6s}
+.yk-motion .ym-dashes{inset:12px;border:1px dashed color-mix(in srgb,var(--ym-color) 50%,transparent);animation:ym-dash 24s linear infinite}
+.yk-motion.ym-m01{--ym-color:#a88bd5;--ym-soft:rgba(168,139,213,.22);border-radius:2px 34px 2px 34px}
+.yk-motion.ym-m02{--ym-color:#d6a45d;--ym-soft:rgba(214,164,93,.2);border-width:0 0 1px;border-radius:0;padding-top:46px}
+.yk-motion.ym-m03{--ym-color:#75b9b4;--ym-soft:rgba(117,185,180,.2);border-radius:18px}
+.yk-motion.ym-m04{--ym-color:#d18ca8;--ym-soft:rgba(209,140,168,.2);border:1px solid color-mix(in srgb,var(--ym-color) 35%,transparent);border-radius:50px 2px 50px 2px}
+.yk-motion.ym-m05{--ym-color:#9ab5df;--ym-soft:rgba(154,181,223,.2);border-style:dotted;border-width:2px}
+.yk-motion.ym-m06{--ym-color:#c2a36d;--ym-soft:rgba(194,163,109,.2);border-radius:0 0 0 38px;border-width:1px 1px 1px 4px}
+.yk-motion.ym-m07{--ym-color:#bd8fd0;--ym-soft:rgba(189,143,208,.2);border-radius:3px;border-style:double;border-width:3px}
+.yk-motion.ym-m08{--ym-color:#83b8d0;--ym-soft:rgba(131,184,208,.2);border-radius:28px 28px 3px 3px}
+.yk-motion.ym-m09{--ym-color:#d39a7a;--ym-soft:rgba(211,154,122,.2);border-width:1px 0;border-radius:0}
+.yk-motion.ym-m10{--ym-color:#a4b88a;--ym-soft:rgba(164,184,138,.2);border-radius:4px 24px 4px 24px;border-style:dashed}
+@keyframes ym-glow{from{transform:translateX(-5%) scale(.9);opacity:.55}to{transform:translateX(5%) scale(1.12);opacity:1}}
+@keyframes ym-twinkle{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:1;transform:scale(1.5)}}
+@keyframes ym-fall{0%{transform:translate3d(0,-20px,0);opacity:0}10%{opacity:.7}90%{opacity:.6}100%{transform:translate3d(28px,560px,0);opacity:0}}
+@keyframes ym-spin{to{transform:rotate(360deg)}}
+@keyframes ym-sweep{0%,15%{left:-35%;opacity:0}35%{opacity:1}70%,100%{left:115%;opacity:0}}
+@keyframes ym-rise{0%{transform:translateY(0) translateX(0) scale(.5);opacity:0}15%{opacity:.55}85%{opacity:.4}100%{transform:translateY(-560px) translateX(18px) scale(1.3);opacity:0}}
+@keyframes ym-petal{0%{transform:translate(0,-20px) rotate(0deg);opacity:0}12%{opacity:.5}100%{transform:translate(55px,560px) rotate(480deg);opacity:0}}
+@keyframes ym-ring{0%{transform:scale(.25);opacity:.65}100%{transform:scale(1.4);opacity:0}}
+@keyframes ym-line{0%,100%{transform:translateY(0);opacity:.35}50%{transform:translateY(160px);opacity:1}}
+@keyframes ym-bars{to{height:22px}}
+@keyframes ym-dash{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.yk-motion *, .yk-motion *:before,.yk-motion *:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
