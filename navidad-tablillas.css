@@ -187,3 +187,75 @@
   .navidad { padding-left:25px; padding-right:25px; }
   .navidad h1 { font-size:36px; }
 }
+
+
+/* =========================================================
+   DECORACIÓN INDIVIDUAL · cada diseño tiene un motivo propio
+   Se elimina la nieve de puntos y la guirnalda compartida.
+   ========================================================= */
+.navidad .nv-lights { display:none !important; }
+.navidad::before, .navidad::after { content:none !important; }
+
+/* 01 · Winter Letter: esquinas de papel y sello delicado */
+.nv-letter { background-image:linear-gradient(135deg, color-mix(in srgb,var(--nav-color) 20%,transparent) 0 1px,transparent 1px 100%); background-size:100% 100%; }
+.nv-letter .nv-kicker::before { content:"❦  "; color:var(--nav-color); font-size:13px; }
+.nv-letter .nv-kicker::after { content:"  ❦"; color:var(--nav-color); font-size:13px; }
+
+/* 02 · Evergreen: rama de abeto en la esquina */
+.nv-evergreen::before {
+  content:"❧" !important; display:block; position:absolute; inset:18px 18px auto auto;
+  width:auto; height:auto; background:none; opacity:.75; color:var(--nav-color);
+  font:42px Georgia,serif; transform:rotate(35deg); pointer-events:none;
+}
+.nv-evergreen::after {
+  content:"✦" !important; position:absolute; inset:auto auto 16px 18px;
+  width:auto; height:auto; background:none; opacity:.65; color:var(--nav-color);
+  font-size:20px; pointer-events:none;
+}
+
+/* 03 · Sweet December: bastón de caramelo en la banda lateral */
+.nv-candy { border-left:10px solid transparent; border-image:repeating-linear-gradient(135deg,var(--nav-color) 0 7px,transparent 7px 14px) 10; }
+.nv-candy::before { content:"♡" !important; position:absolute; inset:17px 18px auto auto; width:auto; height:auto; background:none; opacity:.7; color:var(--nav-color); font-size:24px; }
+
+/* 04 · Snow Globe: copos grandes animados, solo en esta tablilla */
+.nv-globe::before {
+  content:"❄" !important; position:absolute; display:block; inset:-12px auto auto 12%;
+  width:auto; height:auto; background:none; color:var(--nav-color); opacity:.55;
+  font-size:22px; animation:nv-flake-one 8s linear infinite; pointer-events:none;
+}
+.nv-globe::after {
+  content:"❅" !important; position:absolute; display:block; inset:-20px 14% auto auto;
+  width:auto; height:auto; background:none; color:var(--nav-color); opacity:.45;
+  font-size:17px; animation:nv-flake-two 10s linear infinite; pointer-events:none;
+}
+@keyframes nv-flake-one { to { transform:translate(18px,260px) rotate(180deg); } }
+@keyframes nv-flake-two { to { transform:translate(-14px,280px) rotate(-160deg); } }
+
+/* 05 · Postcard: matasellos y líneas de correspondencia */
+.nv-postcard { background-image:repeating-linear-gradient(0deg,transparent 0 31px,color-mix(in srgb,var(--nav-color) 12%,transparent) 31px 32px); }
+.nv-postcard::before { content:"✉" !important; position:absolute; inset:auto 18px 12px auto; width:auto; height:auto; background:none; color:var(--nav-color); opacity:.5; font-size:26px; }
+
+/* 06 · Holly Days: hojas y bayas en la parte superior izquierda */
+.nv-holly::before { content:"❧" !important; position:absolute; inset:15px auto auto 17px; width:auto; height:auto; background:none; color:var(--nav-color); font-size:37px; opacity:.8; transform:rotate(-35deg); }
+.nv-holly::after { content:"● ● ●" !important; position:absolute; inset:25px auto auto 30px; width:auto; height:auto; background:none; color:#b94c56; font-size:9px; letter-spacing:1px; transform:rotate(-25deg); }
+
+/* 07 · Under the Tree: adornos colgantes de distintos tamaños */
+.nv-gift::before { content:" " !important; position:absolute; top:0; right:54px; width:1px; height:38px; background:var(--nav-color); opacity:.65; }
+.nv-gift::after { content:" " !important; position:absolute; top:34px; right:46px; width:17px; height:17px; border:1px solid var(--nav-color); border-radius:50%; background:transparent; box-shadow:0 0 0 4px color-mix(in srgb,var(--nav-color) 12%,transparent); }
+
+/* 08 · Frosted Windows: cristales grandes en las esquinas */
+.nv-frost::before { content:"❄" !important; position:absolute; inset:12px auto auto 13px; width:auto; height:auto; background:none; color:var(--nav-color); opacity:.55; font-size:25px; }
+.nv-frost::after { content:"❅" !important; position:absolute; inset:auto 13px 10px auto; width:auto; height:auto; background:none; color:var(--nav-color); opacity:.55; font-size:29px; }
+
+/* 09 · Midnight Bells: campanitas en el borde superior */
+.nv-midnight::before { content:"♬" !important; position:absolute; inset:13px 22px auto auto; width:auto; height:auto; background:none; color:var(--nav-color); font-size:25px; opacity:.7; }
+.nv-midnight::after { content:"♩" !important; position:absolute; inset:22px auto auto 23px; width:auto; height:auto; background:none; color:var(--nav-color); font-size:20px; opacity:.55; }
+
+/* 10 · December Wishes: estrellas con destello alternado */
+.nv-north::before { content:"✦" !important; position:absolute; inset:16px 18px auto auto; width:auto; height:auto; background:none; color:var(--nav-color); font-size:17px; animation:nv-twinkle 2.2s ease-in-out infinite alternate; }
+.nv-north::after { content:"✧" !important; position:absolute; inset:auto 25px 12px auto; width:auto; height:auto; background:none; color:var(--nav-color); font-size:23px; animation:nv-twinkle 1.7s ease-in-out infinite alternate-reverse; }
+@keyframes nv-twinkle { from { opacity:.35; transform:scale(.8) rotate(0); } to { opacity:1; transform:scale(1.2) rotate(22deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .nv-globe::before,.nv-globe::after,.nv-north::before,.nv-north::after { animation:none !important; }
+}
