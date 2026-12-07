@@ -337,3 +337,8 @@
 @media (prefers-reduced-motion: reduce) {
   .navidad .nv-snow i,.navidad .nv-fairy i,.navidad .nv-glints i { animation:none !important; }
 }
+
+/* Capas: la nieve queda detrás del texto; luces y destellos permanecen visibles. */
+.navidad .nv-effects { position:static; inset:auto; overflow:visible; }
+.navidad .nv-snow { z-index:1; }
+.navidad .nv-fairy, .navidad .nv-glints { z-index:3; }
