@@ -2,7 +2,7 @@
    Fondo transparente y colores heredados del foro.
    Personalización por tablilla: --accent y --title-font en el style del HTML.
 */
-@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;500&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600&family=DM+Serif+Display&family=Libre+Baskerville:wght@400;700&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@400;500;600&family=Quicksand:wght@400;500;600;700&display=swap');
 
 .yk-post{--accent:#b58b9d;--title-font:Georgia,serif;--ink:inherit;box-sizing:border-box;position:relative;width:min(100%,560px);margin:28px auto;padding:0;color:var(--ink);font-family:'Quicksand',sans-serif;font-size:12px;line-height:1.85;background:transparent;overflow:hidden}
 .yk-post *{box-sizing:border-box}
