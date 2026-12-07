@@ -259,3 +259,81 @@
 @media (prefers-reduced-motion: reduce) {
   .nv-globe::before,.nv-globe::after,.nv-north::before,.nv-north::after { animation:none !important; }
 }
+
+
+/* =========================================================
+   EFECTOS GENERALES · nieve, luces y destellos en las diez
+   Cada tablilla conserva una distribución propia.
+   ========================================================= */
+.navidad { position:relative; }
+.navidad .nv-effects {
+  position:absolute; inset:0; z-index:3; overflow:hidden;
+  pointer-events:none; contain:paint;
+}
+.navidad .nv-snow { position:absolute; inset:0; overflow:hidden; }
+.navidad .nv-snow i {
+  position:absolute; top:-28px; left:var(--x); color:var(--flake,#fff);
+  opacity:.72; font:16px/1 Georgia,serif; font-style:normal;
+  text-shadow:0 0 5px color-mix(in srgb,var(--nav-color) 45%,white);
+  animation:nv-fall var(--fall) linear var(--delay) infinite;
+}
+.navidad .nv-snow i:nth-child(3n) { font-size:11px; opacity:.55; }
+.navidad .nv-snow i:nth-child(3n + 1) { font-size:20px; opacity:.48; }
+@keyframes nv-fall {
+  0% { transform:translate3d(0,-20px,0) rotate(0deg); }
+  50% { transform:translate3d(17px,50%,0) rotate(150deg); }
+  100% { transform:translate3d(-9px,calc(100% + 35px),0) rotate(320deg); }
+}
+.navidad .nv-fairy {
+  position:absolute; display:flex; justify-content:space-around; align-items:flex-start;
+  width:145px; height:22px; border-top:1px solid color-mix(in srgb,var(--nav-color) 65%,transparent);
+  opacity:.95; transform-origin:left top;
+}
+.navidad .nv-fairy i {
+  display:block; width:7px; height:10px; margin-top:-1px; border-radius:45% 45% 50% 50%;
+  background:#f2d47a; box-shadow:0 0 5px 2px #f2d47a99,0 0 12px #f2d47a66;
+  animation:nv-bulb 1.7s ease-in-out infinite alternate;
+}
+.navidad .nv-fairy i:nth-child(2n) { background:#e88c9b; box-shadow:0 0 6px 2px #e88c9b99; animation-delay:.45s; }
+.navidad .nv-fairy i:nth-child(3n) { background:#9bc6a2; box-shadow:0 0 6px 2px #9bc6a299; animation-delay:.9s; }
+.navidad .nv-fairy i:nth-child(4n) { animation-delay:1.2s; }
+@keyframes nv-bulb { from { opacity:.45; filter:brightness(.8); } to { opacity:1; filter:brightness(1.5); } }
+.navidad .nv-glints { position:absolute; inset:0; }
+.navidad .nv-glints i {
+  position:absolute; color:var(--nav-color); font-style:normal; font-size:14px;
+  text-shadow:0 0 7px color-mix(in srgb,var(--nav-color) 45%,white);
+  animation:nv-glint 2.2s ease-in-out infinite alternate;
+}
+.navidad .nv-glints i:nth-child(1) { left:13%; top:19%; }
+.navidad .nv-glints i:nth-child(2) { left:78%; top:32%; animation-delay:.5s; }
+.navidad .nv-glints i:nth-child(3) { left:25%; top:70%; animation-delay:1s; }
+.navidad .nv-glints i:nth-child(4) { left:88%; top:77%; animation-delay:.8s; }
+.navidad .nv-glints i:nth-child(5) { left:56%; top:12%; animation-delay:1.3s; }
+.navidad .nv-glints i:nth-child(6) { left:66%; top:88%; animation-delay:.3s; }
+@keyframes nv-glint { from { opacity:.2; transform:scale(.65) rotate(0); } to { opacity:.95; transform:scale(1.2) rotate(28deg); } }
+
+/* Luces en posiciones distintas para cada composición */
+.nv-effects-01 .nv-fairy { top:13px; left:12%; transform:rotate(2deg); }
+.nv-effects-02 .nv-fairy { top:18px; right:8%; transform:rotate(8deg); }
+.nv-effects-03 .nv-fairy { top:35%; right:8px; transform:rotate(90deg); }
+.nv-effects-04 .nv-fairy { top:17px; left:calc(50% - 72px); }
+.nv-effects-05 .nv-fairy { bottom:25px; left:9%; transform:rotate(-4deg); }
+.nv-effects-06 .nv-fairy { top:48%; left:-5px; transform:rotate(90deg); }
+.nv-effects-07 .nv-fairy { top:10px; right:14%; transform:rotate(4deg); }
+.nv-effects-08 .nv-fairy { bottom:12px; right:7%; transform:rotate(-8deg); }
+.nv-effects-09 .nv-fairy { top:14px; left:8%; transform:rotate(-3deg); }
+.nv-effects-10 .nv-fairy { top:45%; right:-8px; transform:rotate(90deg); }
+
+/* Variaciones de ubicación y tono de los destellos */
+.nv-effects-02 .nv-glints i:nth-child(odd), .nv-effects-06 .nv-glints i:nth-child(even) { color:#d6b76d; }
+.nv-effects-03 .nv-glints i { font-size:17px; }
+.nv-effects-04 .nv-glints i:nth-child(2n) { color:#fff; }
+.nv-effects-05 .nv-glints i { color:#d7b77b; }
+.nv-effects-07 .nv-glints i:nth-child(odd) { color:#e5a0ae; }
+.nv-effects-08 .nv-glints i { font-size:18px; }
+.nv-effects-09 .nv-glints i:nth-child(3n) { color:#e5c47b; }
+.nv-effects-10 .nv-glints i { color:#f0d18a; }
+
+@media (prefers-reduced-motion: reduce) {
+  .navidad .nv-snow i,.navidad .nv-fairy i,.navidad .nv-glints i { animation:none !important; }
+}
