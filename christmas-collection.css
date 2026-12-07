@@ -92,3 +92,14 @@
 
 @media(max-width:560px){.xmas{padding-left:22px;padding-right:22px}.xmas h2{font-size:30px}}
 @media(prefers-reduced-motion:reduce){.x-snow i,.x-lights i{animation:none!important}}
+
+/* Posición y acabado de luces: una distribución distinta por composición. */
+.xmas-mistletoe .x-lights { top:22px; left:auto; right:6%; width:118px; transform:rotate(18deg); }
+.xmas-candy .x-lights { top:34%; left:-47px; width:120px; transform:rotate(90deg); }
+.xmas-window .x-lights { top:18px; left:calc(50% - 72px); width:144px; }
+.xmas-ornament .x-lights { top:117px; left:calc(50% - 72px); width:144px; transform:rotate(180deg); }
+.xmas-starlight .x-lights { top:auto; bottom:15px; left:12%; width:76%; opacity:.8; }
+.xmas-gift .x-lights { top:18px; left:auto; right:9%; width:105px; transform:rotate(12deg); }
+.xmas-garland .x-lights { top:27px; left:10%; width:80%; transform:rotate(2deg); }
+.xmas-crystal .x-lights { top:auto; bottom:16px; left:calc(50% - 70px); width:140px; }
+.xmas-postmark .x-lights { top:25px; left:8%; width:115px; transform:rotate(-7deg); }
