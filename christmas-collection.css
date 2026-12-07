@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Bodoni+Moda:wght@400;500;600&family=DM+Serif+Display&family=Italiana&family=Cinzel:wght@400;500;600&family=Gloock&family=Special+Elite&display=swap');
+
+.xmas {
+ --grupo-color:#b78b55; --titulo-font:'Cormorant Garamond';
+ width:520px; max-width:94%; margin:28px auto; padding:38px 36px 26px;
+ position:relative; isolation:isolate; overflow:hidden; box-sizing:border-box;
+ background:transparent!important; color:inherit; font:400 12px/1.85 'Quicksand',sans-serif;
+ text-align:justify;
+}
+.xmas *,.xmas *:before,.xmas *:after {box-sizing:border-box}
+.xmas h2 {margin:8px 0 13px;color:var(--grupo-color)!important;font:400 36px/1.15 var(--titulo-font),serif;text-align:center;text-transform:none}
+.x-copy {position:relative;z-index:2;color:inherit;font:400 12px/1.85 'Quicksand',sans-serif;text-align:justify}
+.xmas b,.xmas strong {color:var(--grupo-color)}
+.x-snow {position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;color:var(--grupo-color);opacity:.7}
+.x-snow i {position:absolute;top:-25px;left:8%;font:normal 12px Georgia,serif;animation:xmas-fall 12s linear infinite}
+.x-snow i:nth-child(2){left:26%;font-size:9px;animation-duration:15s;animation-delay:-5s}
+.x-snow i:nth-child(3){left:47%;font-size:15px;animation-duration:13s;animation-delay:-8s}
+.x-snow i:nth-child(4){left:68%;font-size:10px;animation-duration:16s;animation-delay:-3s}
+.x-snow i:nth-child(5){left:84%;font-size:13px;animation-duration:14s;animation-delay:-10s}
+.x-snow i:nth-child(6){left:94%;font-size:9px;animation-duration:17s;animation-delay:-6s}
+@keyframes xmas-fall {0%{transform:translate(0,-20px) rotate(0);opacity:0}12%{opacity:.8}100%{transform:translate(16px,580px) rotate(240deg);opacity:0}}
+.x-lights {position:absolute;z-index:3;top:12px;left:8%;width:84%;height:19px;display:flex;justify-content:space-around;border-top:1px solid color-mix(in srgb,var(--grupo-color) 55%,transparent);pointer-events:none}
+.x-lights i {width:7px;height:10px;margin-top:-1px;border-radius:45% 45% 50% 50%;background:#e9cb7c;box-shadow:0 0 6px 2px #e9cb7c99;animation:xmas-glow 1.8s ease-in-out infinite alternate}
+.x-lights i:nth-child(2n){background:#d98b99;box-shadow:0 0 6px 2px #d98b9999;animation-delay:.5s}
+.x-lights i:nth-child(3n){background:#91b49a;box-shadow:0 0 6px 2px #91b49a99;animation-delay:1s}
+@keyframes xmas-glow {from{opacity:.45;filter:brightness(.8)}to{opacity:1;filter:brightness(1.4)}}
+
+/* 01 · Postal de invierno */
+.xmas-postcard{border:1px solid color-mix(in srgb,var(--grupo-color) 60%,transparent);outline:1px solid color-mix(in srgb,var(--grupo-color) 25%,transparent);outline-offset:6px;padding-top:45px}
+.xp-stamp{position:absolute;top:24px;right:20px;border:1px dashed var(--grupo-color);color:var(--grupo-color);padding:5px 8px;font-size:7px;letter-spacing:1.4px;transform:rotate(7deg)}
+.xp-top,.xp-bottom{text-align:center;color:var(--grupo-color);font-size:8px;letter-spacing:3px}
+.xp-top{margin:9px 0 15px}.xp-rule{display:flex;align-items:center;gap:10px;margin:15px 0;color:var(--grupo-color)}
+.xp-rule:before,.xp-rule:after{content:'';height:1px;flex:1;background:color-mix(in srgb,var(--grupo-color) 50%,transparent)}
+.xp-meta{text-align:center;font-size:8px;letter-spacing:1.5px;margin:0 0 20px;opacity:.85}.xp-meta b{margin:0 7px}.xp-bottom{margin-top:22px}
+
+/* 02 · Muérdago */
+.xmas-mistletoe{padding-top:48px;border-top:1px solid var(--grupo-color);border-bottom:1px solid var(--grupo-color)}
+.xm-branch{position:absolute;color:var(--grupo-color);opacity:.75;font-size:54px;line-height:1}
+.xm-branch-a{top:0;left:0;transform:rotate(-35deg)}.xm-branch-b{bottom:0;right:0;transform:rotate(145deg)}
+.xm-kicker,.xm-meta,.xm-foot{text-align:center;color:var(--grupo-color)}
+.xm-kicker{font-size:8px;letter-spacing:3px}.xm-meta{font-size:8px;letter-spacing:1.3px;margin:15px 0 22px}.xm-meta span{margin:0 6px}.xm-foot{margin-top:22px;font-size:18px}
+
+/* 03 · Bastón de caramelo */
+.xmas-candy{padding-left:49px;border-left:8px solid transparent;border-image:repeating-linear-gradient(135deg,var(--grupo-color) 0 7px,transparent 7px 14px) 8;border-right:1px solid color-mix(in srgb,var(--grupo-color) 45%,transparent)}
+.xc-stripes{position:absolute;left:13px;top:0;bottom:0;width:9px;opacity:.5;background:repeating-linear-gradient(135deg,transparent 0 7px,var(--grupo-color) 7px 9px,transparent 9px 16px)}
+.xc-label,.xc-meta,.xc-end{text-align:center;color:var(--grupo-color);font-size:8px;letter-spacing:2px}
+.xc-label{margin-bottom:12px}.xc-candy{text-align:center;color:var(--grupo-color);font-size:22px;letter-spacing:7px;margin:0 0 8px}.xc-meta{margin:10px 0 20px}.xc-meta b{margin:0 5px}.xc-end{border-top:1px dashed color-mix(in srgb,var(--grupo-color) 45%,transparent);padding-top:12px;margin-top:20px}
+
+/* 04 · Ventana escarchada */
+.xmas-window{border:1px solid color-mix(in srgb,var(--grupo-color) 55%,transparent);padding-top:43px}
+.xw-corner{position:absolute;width:34px;height:34px;border-color:var(--grupo-color);border-style:solid;opacity:.75}
+.xw-one{top:10px;left:10px;border-width:1px 0 0 1px}.xw-two{right:10px;bottom:10px;border-width:0 1px 1px 0}
+.xw-eyebrow,.xw-meta,.xw-footer{text-align:center;color:var(--grupo-color);font-size:8px;letter-spacing:2.5px}
+.xw-windowline{display:flex;justify-content:center;align-items:center;margin:14px 0;color:var(--grupo-color)}
+.xw-windowline:before,.xw-windowline:after{content:'';width:32%;height:1px;background:var(--grupo-color);opacity:.4}
+.xw-windowline span{margin:0 12px}.xw-meta{margin-bottom:20px}.xw-meta i{margin:0 7px;font-style:normal}.xw-footer{margin-top:20px}
+
+/* 05 · Esfera navideña */
+.xmas-ornament{padding-top:145px;border-bottom:1px solid color-mix(in srgb,var(--grupo-color) 50%,transparent)}
+.xo-hanger{position:absolute;top:0;left:50%;height:34px;width:1px;background:var(--grupo-color)}
+.xo-ball{position:absolute;top:27px;left:50%;transform:translateX(-50%);width:94px;height:94px;border:1px solid var(--grupo-color);border-radius:50%;display:grid;place-items:center;color:var(--grupo-color);box-shadow:inset 0 0 0 7px color-mix(in srgb,var(--grupo-color) 9%,transparent),0 0 18px color-mix(in srgb,var(--grupo-color) 20%,transparent)}
+.xo-ball:before{content:'';position:absolute;top:-8px;width:17px;height:9px;border:1px solid var(--grupo-color);border-bottom:0}.xo-ball span{font-size:26px}
+.xo-caption,.xo-meta,.xo-sign{text-align:center;color:var(--grupo-color);font-size:8px;letter-spacing:2px}.xo-meta{margin:16px 0 20px}.xo-sign{margin-top:22px}
+
+/* 06 · Cielo estrellado */
+.xmas-starlight{border-top:1px solid var(--grupo-color);border-bottom:1px solid var(--grupo-color);padding-top:46px}
+.xs-constellation{text-align:center;color:var(--grupo-color);font-size:17px;letter-spacing:4px;margin-bottom:12px;text-shadow:0 0 9px color-mix(in srgb,var(--grupo-color) 45%,transparent)}
+.xs-small,.xs-meta,.xs-footer{text-align:center;color:var(--grupo-color);font-size:8px;letter-spacing:2px}.xs-divider{text-align:center;color:var(--grupo-color);margin:13px 0;font-size:10px;opacity:.7}.xs-meta span{margin:0 8px}.xs-footer{margin-top:22px}
+
+/* 07 · Etiqueta de regalo */
+.xmas-gift{border:1px dashed color-mix(in srgb,var(--grupo-color) 70%,transparent);padding-top:31px}
+.xg-ribbon{position:absolute;top:0;left:50%;height:100%;width:17px;transform:translateX(-50%);border-left:1px solid color-mix(in srgb,var(--grupo-color) 22%,transparent);border-right:1px solid color-mix(in srgb,var(--grupo-color) 22%,transparent);pointer-events:none}
+.xg-tag{position:relative;z-index:2;width:78%;margin:0 auto 20px;padding:17px 18px 12px;border:1px solid var(--grupo-color);text-align:center;background:transparent}
+.xg-tag:before{content:'';position:absolute;top:-7px;left:calc(50% - 6px);width:12px;height:12px;border:1px solid var(--grupo-color);border-radius:50%}
+.xg-tag small{color:var(--grupo-color);font-size:7px;letter-spacing:2px}.xg-tag h2{font-size:30px;margin:8px 0}.xg-tag span{color:var(--grupo-color)}
+.xg-meta,.xg-footer{text-align:center;color:var(--grupo-color);font-size:8px;letter-spacing:1.7px}.xg-footer{margin-top:20px}
+
+/* 08 · Guirnalda de acebo */
+.xmas-garland{padding-top:52px;border-bottom:1px solid color-mix(in srgb,var(--grupo-color) 45%,transparent)}
+.xga-garland{position:absolute;top:0;left:0;width:100%;text-align:center;color:var(--grupo-color);font-size:21px;letter-spacing:2px;opacity:.85;text-shadow:0 0 7px color-mix(in srgb,var(--grupo-color) 30%,transparent)}
+.xga-overline,.xga-meta,.xga-foot{text-align:center;color:var(--grupo-color);font-size:8px;letter-spacing:2px}.xga-meta{margin:15px 0}.xga-divider{text-align:center;color:var(--grupo-color);font-size:14px;margin:15px 0}.xga-foot{margin-top:20px}
+
+/* 09 · Cristal de hielo */
+.xmas-crystal{border:1px solid color-mix(in srgb,var(--grupo-color) 55%,transparent);outline:1px solid color-mix(in srgb,var(--grupo-color) 25%,transparent);outline-offset:-7px;padding-top:42px}
+.xcr-top,.xcr-meta,.xcr-bottom{text-align:center;color:var(--grupo-color);font-size:8px;letter-spacing:2px}.xcr-top{margin-bottom:15px}.xcr-crystal{text-align:center;font-size:26px;color:var(--grupo-color);margin:5px 0 10px;text-shadow:0 0 10px color-mix(in srgb,var(--grupo-color) 40%,transparent)}.xcr-meta{margin-bottom:20px}.xcr-meta span{margin:0 6px}.xcr-bottom{margin-top:20px}
+
+/* 10 · Sello postal */
+.xmas-postmark{padding-top:44px;border-top:1px dashed var(--grupo-color);border-bottom:1px dashed var(--grupo-color)}
+.xpm-postmark{position:absolute;top:23px;right:20px;width:54px;height:54px;border:1px dashed var(--grupo-color);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--grupo-color);transform:rotate(9deg);line-height:1.1}
+.xpm-postmark span{font-size:9px}.xpm-postmark small{font-size:7px;letter-spacing:2px}.xpm-postmark b{font-size:16px}
+.xpm-kicker,.xpm-meta,.xpm-footer{text-align:center;color:var(--grupo-color);font-size:8px;letter-spacing:2px}.xpm-kicker{margin-bottom:12px}.xpm-meta{margin:16px 0}.xpm-divider{text-align:center;color:var(--grupo-color);margin:10px 0 16px}.xpm-footer{margin-top:20px}
+
+@media(max-width:560px){.xmas{padding-left:22px;padding-right:22px}.xmas h2{font-size:30px}}
+@media(prefers-reduced-motion:reduce){.x-snow i,.x-lights i{animation:none!important}}
