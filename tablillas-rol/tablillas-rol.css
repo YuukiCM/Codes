@@ -1,0 +1,93 @@
+/* YUUKICM · COLECCIÓN DE TABLILLAS DE ROL
+   Fondo transparente y colores heredados del foro.
+   Personalización por tablilla: --accent y --title-font en el style del HTML.
+*/
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+
+.yk-post{--accent:#b58b9d;--title-font:Georgia,serif;--ink:inherit;box-sizing:border-box;position:relative;width:min(100%,560px);margin:28px auto;padding:0;color:var(--ink);font-family:'Quicksand',sans-serif;font-size:12px;line-height:1.85;background:transparent;overflow:hidden}
+.yk-post *{box-sizing:border-box}
+.yk-post .yk-title{font-family:var(--title-font);font-weight:400;color:var(--accent);font-size:clamp(25px,5vw,38px);line-height:1.05;letter-spacing:.02em;margin:0}
+.yk-post .yk-sub{font-size:9px;letter-spacing:.22em;text-transform:uppercase;opacity:.65}
+.yk-post .yk-body{font:400 12px/1.95 'Quicksand',sans-serif;text-align:justify;padding:18px 0}
+.yk-post .yk-body p{margin:0 0 13px}
+.yk-post .yk-sign{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;margin-top:8px;border-top:1px solid color-mix(in srgb,currentColor 28%,transparent);font-size:8px;letter-spacing:.18em;text-transform:uppercase;opacity:.7}
+.yk-post .yk-sign b{font-weight:700;color:var(--accent)}
+.yk-post .yk-mark{color:var(--accent);font-family:var(--title-font)}
+.yk-post .yk-rule{height:1px;background:color-mix(in srgb,var(--accent) 65%,transparent);border:0;margin:14px 0}
+.yk-post .yk-num{font-size:10px;letter-spacing:.18em;color:var(--accent);font-weight:700}
+.yk-post .yk-tag{display:inline-block;padding:3px 9px;border:1px solid color-mix(in srgb,var(--accent) 60%,transparent);color:var(--accent);font-size:8px;letter-spacing:.15em;text-transform:uppercase}
+
+/* 01 — editorial / portada */
+.yk-01{padding:30px 34px 24px;border-left:5px solid var(--accent);border-top:1px solid color-mix(in srgb,currentColor 24%,transparent)}
+.yk-01:before{content:'01';position:absolute;right:22px;top:12px;font:italic 64px/1 var(--title-font);color:color-mix(in srgb,var(--accent) 16%,transparent)}
+.yk-01 .yk-head{position:relative;z-index:1;padding:8px 0 16px}
+.yk-01 .yk-title{max-width:82%}
+.yk-01 .yk-body{border-top:1px solid color-mix(in srgb,currentColor 20%,transparent)}
+
+/* 02 — marco grueso */
+.yk-02{padding:28px;border:7px solid var(--accent);outline:1px solid color-mix(in srgb,var(--accent) 45%,transparent);outline-offset:5px}
+.yk-02 .yk-inner{border:1px solid color-mix(in srgb,currentColor 25%,transparent);padding:22px}
+.yk-02 .yk-head{text-align:center}
+.yk-02 .yk-title{font-size:34px;margin:9px 0}
+.yk-02 .yk-body{padding:22px 0 10px}
+
+/* 03 — minimal de líneas */
+.yk-03{padding:24px 4px}
+.yk-03 .yk-head{display:flex;align-items:flex-end;justify-content:space-between;gap:15px;border-bottom:1px solid currentColor;padding-bottom:13px}
+.yk-03 .yk-title{font-size:32px}
+.yk-03 .yk-body{padding:20px 0}
+.yk-03 .yk-sign{border-top:0;border-bottom:1px solid currentColor;padding:10px 0}
+
+/* 04 — índice lateral */
+.yk-04{padding:25px 28px 24px 78px;border-top:1px solid color-mix(in srgb,currentColor 35%,transparent);border-bottom:1px solid color-mix(in srgb,currentColor 35%,transparent)}
+.yk-04:before{content:'✳';position:absolute;left:17px;top:24px;color:var(--accent);font-size:28px}
+.yk-04:after{content:'04 / ROLE';position:absolute;left:19px;top:68px;writing-mode:vertical-rl;transform:rotate(180deg);font-size:8px;letter-spacing:.2em;color:var(--accent)}
+.yk-04 .yk-title{font-size:31px}
+.yk-04 .yk-body{border-left:2px solid var(--accent);padding:8px 0 8px 18px;margin-top:18px}
+
+/* 05 — bloque de cita */
+.yk-05{padding:28px 32px 24px;background:color-mix(in srgb,var(--accent) 7%,transparent);border-radius:2px}
+.yk-05 .yk-head{text-align:center}
+.yk-05 .yk-quote{font:64px/.7 Georgia,serif;color:var(--accent);text-align:center;margin:18px 0 0}
+.yk-05 .yk-body{padding:10px 0 15px}
+.yk-05 .yk-sign{justify-content:center}
+
+/* 06 — esquinas desplazadas */
+.yk-06{padding:30px 32px}
+.yk-06:before,.yk-06:after{content:'';position:absolute;width:54px;height:54px;pointer-events:none}
+.yk-06:before{top:0;left:0;border-top:3px solid var(--accent);border-left:3px solid var(--accent)}
+.yk-06:after{right:0;bottom:0;border-right:3px solid var(--accent);border-bottom:3px solid var(--accent)}
+.yk-06 .yk-head{padding-left:22px}
+.yk-06 .yk-title{font-size:36px}
+.yk-06 .yk-body{padding:22px 22px 10px}
+
+/* 07 — doble columna / riel */
+.yk-07{padding:24px 28px;border-left:1px solid var(--accent);border-right:1px solid var(--accent)}
+.yk-07 .yk-head{display:grid;grid-template-columns:1fr auto;align-items:end;gap:12px}
+.yk-07 .yk-title{font-size:30px}
+.yk-07 .yk-body{column-count:1;padding:18px 0}
+.yk-07 .yk-sign{border-top:3px double var(--accent)}
+
+/* 08 — luz difusa */
+.yk-08{padding:30px 34px;border:1px solid color-mix(in srgb,var(--accent) 55%,transparent);box-shadow:0 0 22px color-mix(in srgb,var(--accent) 18%,transparent),inset 0 0 25px color-mix(in srgb,var(--accent) 8%,transparent)}
+.yk-08:before{content:'';position:absolute;width:170px;height:170px;right:-75px;top:-85px;border-radius:50%;background:var(--accent);opacity:.10;filter:blur(24px);pointer-events:none}
+.yk-08 .yk-head{position:relative}
+.yk-08 .yk-title{text-shadow:0 0 18px color-mix(in srgb,var(--accent) 40%,transparent)}
+.yk-08 .yk-body{position:relative}
+
+/* 09 — sello circular */
+.yk-09{padding:28px 35px 24px;text-align:center}
+.yk-09 .yk-seal{width:72px;height:72px;margin:0 auto 15px;border:1px solid var(--accent);border-radius:50%;display:grid;place-items:center;color:var(--accent);font:25px var(--title-font);outline:1px dashed color-mix(in srgb,var(--accent) 60%,transparent);outline-offset:4px}
+.yk-09 .yk-title{font-size:34px}
+.yk-09 .yk-body{text-align:justify;border-top:1px solid color-mix(in srgb,currentColor 22%,transparent);border-bottom:1px solid color-mix(in srgb,currentColor 22%,transparent);margin:18px 0 12px}
+.yk-09 .yk-sign{justify-content:center}
+
+/* 10 — periódico / ficha */
+.yk-10{padding:22px 26px;border-top:4px solid var(--accent);border-bottom:1px solid color-mix(in srgb,currentColor 35%,transparent)}
+.yk-10 .yk-mast{display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px solid currentColor;padding-bottom:8px;margin-bottom:16px;font-size:8px;letter-spacing:.17em;text-transform:uppercase}
+.yk-10 .yk-title{font-size:33px}
+.yk-10 .yk-body{padding:14px 0}
+.yk-10 .yk-body p:first-child:first-letter{float:left;font:46px/.85 var(--title-font);color:var(--accent);padding:5px 8px 0 0}
+.yk-10 .yk-sign{border-top:3px double color-mix(in srgb,var(--accent) 70%,transparent)}
+
+@media(max-width:480px){.yk-post{width:100%;}.yk-01,.yk-02,.yk-05,.yk-06,.yk-08,.yk-10{padding-left:20px;padding-right:20px}.yk-04{padding-left:64px;padding-right:18px}.yk-07{padding-left:18px;padding-right:18px}}
