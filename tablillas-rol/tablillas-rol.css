@@ -1099,3 +1099,33 @@
 .yk-xmas-postcard .xpc-corner.xpc-bl{bottom:5px;left:5px;border-width:0 0 1px 1px}
 .yk-xmas-postcard .xpc-corner.xpc-br{bottom:5px;right:5px;border-width:0 1px 1px 0}
 @media(max-width:420px){.yk-xmas-postcard .xpc-photo{height:175px}.yk-xmas-postcard .xpc-text{padding-right:12px;padding-left:12px}.yk-xmas-postcard .xpc-footer{font-size:7px;letter-spacing:1px}}
+
+
+/* ==========================================================
+   YK CHRISTMAS LETTER — delicada, sin fotografía
+   ========================================================== */
+.yk-xmas-letter{--xcl-green:#526b56;--xcl-wine:#8c4651;--xcl-gold:#b49a68;--xcl-cream:#d8cbb2;position:relative;isolation:isolate;overflow:hidden;width:min(100%,520px);margin:28px auto;padding:32px 38px 26px;color:inherit;background:transparent;border-top:1px solid var(--xcl-gold);border-bottom:1px solid var(--xcl-gold);font-family:Georgia,serif;box-sizing:border-box}
+.yk-xmas-letter *{box-sizing:border-box}
+.yk-xmas-letter .xcl-top{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:18px;color:var(--xcl-green);font-size:13px;letter-spacing:5px}
+.yk-xmas-letter .xcl-top:before,.yk-xmas-letter .xcl-top:after{content:"";width:42px;height:1px;background:var(--xcl-gold)}
+.yk-xmas-letter .xcl-heading{text-align:center;margin-bottom:22px}
+.yk-xmas-letter .xcl-eyebrow{display:block;margin-bottom:9px;color:var(--xcl-green);font-family:Arial,sans-serif;font-size:8px;letter-spacing:3px;text-transform:uppercase}
+.yk-xmas-letter .xcl-title{margin:0;color:var(--xcl-wine);font-family:Georgia,serif;font-size:clamp(30px,7vw,42px);font-weight:400;line-height:1.08}
+.yk-xmas-letter .xcl-subtitle{display:block;margin-top:9px;color:var(--xcl-green);font-size:12px;font-style:italic;letter-spacing:.5px}
+.yk-xmas-letter .xcl-ornament{display:flex;align-items:center;justify-content:center;gap:9px;margin:0 auto 21px;color:var(--xcl-gold);font-size:11px}
+.yk-xmas-letter .xcl-ornament:before,.yk-xmas-letter .xcl-ornament:after{content:"";width:54px;height:1px;background:color-mix(in srgb,var(--xcl-gold) 65%,transparent)}
+.yk-xmas-letter .xcl-copy{font-family:Arial,sans-serif;font-size:12px;line-height:1.95;text-align:justify}
+.yk-xmas-letter .xcl-copy p{margin:0 0 13px}
+.yk-xmas-letter .xcl-signoff{margin-top:22px;text-align:center;color:var(--xcl-wine);font-family:Georgia,serif;font-size:17px;font-style:italic}
+.yk-xmas-letter .xcl-footer{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 16px;margin-top:22px;padding-top:13px;border-top:1px solid color-mix(in srgb,var(--xcl-gold) 65%,transparent);color:var(--xcl-green);font-family:Arial,sans-serif;font-size:8px;letter-spacing:1.8px;text-transform:uppercase}
+.yk-xmas-letter .xcl-leaf{position:absolute;color:var(--xcl-green);font-size:17px;opacity:.7;pointer-events:none}
+.yk-xmas-letter .xcl-leaf.xcl-left{left:5px;top:8px;transform:rotate(-28deg)}
+.yk-xmas-letter .xcl-leaf.xcl-right{right:5px;top:8px;transform:rotate(28deg) scaleX(-1)}
+.yk-xmas-letter .xcl-bottommark{display:block;margin:19px auto 0;color:var(--xcl-wine);text-align:center;font-size:12px;letter-spacing:5px}
+.yk-xmas-letter.xcl-rose{--xcl-green:#66735d;--xcl-wine:#9b6267;--xcl-gold:#c2a98a;border-top:0;border-bottom:0}
+.yk-xmas-letter.xcl-rose:before,.yk-xmas-letter.xcl-rose:after{content:"";position:absolute;left:50%;width:68px;height:1px;background:var(--xcl-gold);transform:translateX(-50%)}
+.yk-xmas-letter.xcl-rose:before{top:0}.yk-xmas-letter.xcl-rose:after{bottom:0}
+.yk-xmas-letter.xcl-green{--xcl-green:#405d4a;--xcl-wine:#843e48;--xcl-gold:#a98d58;padding-left:48px;padding-right:48px}
+.yk-xmas-letter.xcl-green .xcl-heading{padding:0 0 18px;border-bottom:1px solid color-mix(in srgb,var(--xcl-gold) 55%,transparent)}
+.yk-xmas-letter.xcl-classic{--xcl-green:#596a54;--xcl-wine:#914b52;--xcl-gold:#b39a6d;border:1px solid color-mix(in srgb,var(--xcl-gold) 70%,transparent);outline:1px solid color-mix(in srgb,var(--xcl-gold) 40%,transparent);outline-offset:5px;padding-top:35px}
+@media(max-width:420px){.yk-xmas-letter{padding:28px 22px 23px}.yk-xmas-letter.xcl-green{padding-left:28px;padding-right:28px}}
