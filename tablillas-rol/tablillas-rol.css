@@ -1069,3 +1069,33 @@
 .yk-alt.ya-10 .ya-body{padding-left:22px;border-left:1px solid var(--ya)}
 .yk-alt.ya-10 .ya-meta{margin-top:24px;padding-left:22px}
 @media(max-width:480px){.yk-alt.ya-05 .ya-body{columns:1}.yk-alt.ya-02{padding-left:65px}.yk-alt.ya-07{padding-left:80px}.yk-alt.ya-07 .ya-quote{left:12px;font-size:90px}}
+
+
+/* ==========================================================
+   YK CHRISTMAS POSTCARD — A Very L.A. Xmas
+   Postal vintage navideña, adaptable para Foroactivo
+   ========================================================== */
+.yk-xmas-postcard{--grupo-color:#7b2938;--xpc-green:#294b3b;--xpc-cream:#e9ddc4;--xpc-gold:#b89a5b;position:relative;isolation:isolate;overflow:hidden;width:min(100%,540px);margin:25px auto;padding:12px;color:inherit;background:transparent;border:1px solid var(--xpc-gold);box-sizing:border-box;font-family:Georgia,serif}
+.yk-xmas-postcard *{box-sizing:border-box}
+.yk-xmas-postcard .xpc-inner{position:relative;border:1px solid color-mix(in srgb,var(--xpc-gold) 70%,transparent);padding:10px}
+.yk-xmas-postcard .xpc-photo{position:relative;display:block;width:100%;height:220px;overflow:hidden}
+.yk-xmas-postcard .xpc-photo img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.78) sepia(.13)}
+.yk-xmas-postcard .xpc-photo:after{content:"";position:absolute;inset:0;border:1px solid rgba(255,255,255,.35);pointer-events:none}
+.yk-xmas-postcard .xpc-stamp{position:absolute;z-index:2;top:20px;right:20px;width:65px;height:65px;display:flex;align-items:center;justify-content:center;border:1px dashed var(--xpc-cream);outline:1px solid var(--xpc-cream);outline-offset:4px;background:var(--xpc-green);color:var(--xpc-cream);font-size:8px;letter-spacing:1.5px;text-align:center;text-transform:uppercase;transform:rotate(7deg)}
+.yk-xmas-postcard .xpc-heading{text-align:center;padding:25px 18px 18px}
+.yk-xmas-postcard .xpc-overline{display:block;margin-bottom:11px;color:var(--xpc-green);font-family:Arial,sans-serif;font-size:8px;letter-spacing:4px;text-transform:uppercase}
+.yk-xmas-postcard .xpc-title{margin:0;color:var(--grupo-color);font-family:Georgia,serif;font-size:clamp(30px,7vw,43px);font-weight:400;line-height:1.05}
+.yk-xmas-postcard .xpc-subtitle{display:block;margin-top:10px;color:var(--xpc-green);font-size:12px;font-style:italic;letter-spacing:.7px}
+.yk-xmas-postcard .xpc-divider{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 auto 20px;color:var(--xpc-gold);font-size:12px}
+.yk-xmas-postcard .xpc-divider:before,.yk-xmas-postcard .xpc-divider:after{content:"";width:58px;height:1px;background:var(--xpc-gold)}
+.yk-xmas-postcard .xpc-text{padding:0 24px 20px;font-family:Arial,sans-serif;font-size:12px;line-height:1.9;text-align:justify}
+.yk-xmas-postcard .xpc-text p{margin:0 0 13px}
+.yk-xmas-postcard .xpc-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 18px 9px;border-top:1px solid color-mix(in srgb,var(--xpc-gold) 75%,transparent);color:var(--xpc-green);font-family:Arial,sans-serif;font-size:8px;letter-spacing:1.5px;text-transform:uppercase}
+.yk-xmas-postcard .xpc-footer span:last-child{color:var(--grupo-color);text-align:right}
+.yk-xmas-postcard .xpc-holly{position:absolute;bottom:13px;right:18px;color:var(--xpc-green);font-size:17px;opacity:.8}
+.yk-xmas-postcard .xpc-corner{position:absolute;width:18px;height:18px;border-color:var(--xpc-gold);border-style:solid;pointer-events:none}
+.yk-xmas-postcard .xpc-corner.xpc-tl{top:5px;left:5px;border-width:1px 0 0 1px}
+.yk-xmas-postcard .xpc-corner.xpc-tr{top:5px;right:5px;border-width:1px 1px 0 0}
+.yk-xmas-postcard .xpc-corner.xpc-bl{bottom:5px;left:5px;border-width:0 0 1px 1px}
+.yk-xmas-postcard .xpc-corner.xpc-br{bottom:5px;right:5px;border-width:0 1px 1px 0}
+@media(max-width:420px){.yk-xmas-postcard .xpc-photo{height:175px}.yk-xmas-postcard .xpc-text{padding-right:12px;padding-left:12px}.yk-xmas-postcard .xpc-footer{font-size:7px;letter-spacing:1px}}
