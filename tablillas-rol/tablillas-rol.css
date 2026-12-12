@@ -1158,3 +1158,39 @@
 .yk-romantic-xmas.yr-soft .yr-ornament{border:0;font-size:26px}
 .yk-romantic-xmas.yr-classic{--yr-wine:#793d49;--yr-pine:#405c49;--yr-gold:#ad925f;--yr-blush:#bd8e94;border:5px double var(--yr-gold);padding:30px 34px 24px}
 @media(max-width:430px){.yk-romantic-xmas{padding:27px 23px 23px}.yk-romantic-xmas .yr-ornament{right:17px;top:66px;width:38px;height:38px}.yk-romantic-xmas .yr-title{max-width:82%}.yk-romantic-xmas .yr-footer{font-size:7px;letter-spacing:1px}}
+
+
+/* ==========================================================
+   YK SNOWBOUND LOVE — borde sólido, copos cayendo y nieve abajo
+   Sin fotografías, sin barridos de luz ni formas geométricas móviles
+   ========================================================== */
+.yk-snowbound{--ysb-border:#365747;--ysb-accent:#8a4653;--ysb-gold:#b99b69;--ysb-snow:#e7edf0;position:relative;isolation:isolate;overflow:hidden;width:min(100%,530px);margin:28px auto;padding:30px 34px 48px;color:inherit;background:transparent;border:13px solid var(--ysb-border);box-sizing:border-box;font-family:Georgia,serif}
+.yk-snowbound *{box-sizing:border-box}
+.yk-snowbound .ysb-inner{position:relative;z-index:2}
+.yk-snowbound .ysb-flakes{position:absolute;z-index:1;inset:0;overflow:hidden;pointer-events:none;color:var(--ysb-snow)}
+.yk-snowbound .ysb-flakes i{position:absolute;top:-28px;font-style:normal;font-size:13px;opacity:.8;animation:ysb-snowfall 10s linear infinite}
+.yk-snowbound .ysb-flakes i:nth-child(1){left:8%;animation-delay:-1s;font-size:10px}
+.yk-snowbound .ysb-flakes i:nth-child(2){left:22%;animation-delay:-6s;font-size:15px}
+.yk-snowbound .ysb-flakes i:nth-child(3){left:39%;animation-delay:-3s;font-size:11px}
+.yk-snowbound .ysb-flakes i:nth-child(4){left:57%;animation-delay:-8s;font-size:16px}
+.yk-snowbound .ysb-flakes i:nth-child(5){left:74%;animation-delay:-4s;font-size:10px}
+.yk-snowbound .ysb-flakes i:nth-child(6){left:91%;animation-delay:-7s;font-size:14px}
+.yk-snowbound .ysb-heading{text-align:center;padding:7px 10px 23px}
+.yk-snowbound .ysb-kicker{display:block;margin-bottom:11px;color:var(--ysb-border);font-family:Arial,sans-serif;font-size:8px;letter-spacing:3px;text-transform:uppercase}
+.yk-snowbound .ysb-title{margin:0;color:var(--ysb-accent);font-family:Georgia,serif;font-size:clamp(30px,7vw,43px);font-weight:400;line-height:1.05}
+.yk-snowbound .ysb-subtitle{display:block;margin-top:10px;color:var(--ysb-border);font-size:12px;font-style:italic}
+.yk-snowbound .ysb-ornament{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 auto 20px;color:var(--ysb-accent);font-size:13px}
+.yk-snowbound .ysb-ornament:before,.yk-snowbound .ysb-ornament:after{content:"";width:48px;height:1px;background:var(--ysb-gold)}
+.yk-snowbound .ysb-copy{font-family:Arial,sans-serif;font-size:12px;line-height:1.95;text-align:justify}
+.yk-snowbound .ysb-copy p{margin:0 0 13px}
+.yk-snowbound .ysb-quote{margin:19px 12px 20px;padding-left:14px;border-left:2px solid var(--ysb-accent);color:var(--ysb-accent);font-size:14px;font-style:italic;line-height:1.65}
+.yk-snowbound .ysb-sign{margin-top:19px;color:var(--ysb-accent);font-size:17px;font-style:italic;text-align:right}
+.yk-snowbound .ysb-footer{display:flex;justify-content:space-between;gap:12px;margin-top:18px;padding-top:12px;border-top:1px solid color-mix(in srgb,var(--ysb-gold) 70%,transparent);color:var(--ysb-border);font-family:Arial,sans-serif;font-size:8px;letter-spacing:1.5px;text-transform:uppercase}
+.yk-snowbound .ysb-snowbank{position:absolute;z-index:2;bottom:0;left:0;width:100%;height:23px;pointer-events:none;background:var(--ysb-snow);clip-path:polygon(0 48%,7% 35%,14% 50%,21% 26%,29% 43%,37% 19%,45% 42%,54% 25%,63% 45%,71% 23%,80% 43%,88% 27%,95% 45%,100% 34%,100% 100%,0 100%)}
+.yk-snowbound .ysb-snowbank:after{content:"✧　❄　✧　❄　✧";position:absolute;right:12px;bottom:2px;color:#91a6ad;font-size:9px;letter-spacing:3px}
+.yk-snowbound.ysb-wine{--ysb-border:#743c49;--ysb-accent:#9b5864;--ysb-gold:#c0a77a}
+.yk-snowbound.ysb-pine{--ysb-border:#315441;--ysb-accent:#8b4b56;--ysb-gold:#b99b69}
+.yk-snowbound.ysb-midnight{--ysb-border:#43566b;--ysb-accent:#8d5362;--ysb-gold:#b4a17d;--ysb-snow:#e6ecef}
+@keyframes ysb-snowfall{0%{transform:translate3d(0,-20px,0) rotate(0deg);opacity:0}12%{opacity:.8}85%{opacity:.75}100%{transform:translate3d(22px,520px,0) rotate(120deg);opacity:0}}
+@media(max-width:430px){.yk-snowbound{padding:25px 22px 45px;border-width:10px}.yk-snowbound .ysb-footer{font-size:7px;letter-spacing:1px}}
+@media(prefers-reduced-motion:reduce){.yk-snowbound .ysb-flakes i{animation:none;top:22%;opacity:.45}}
