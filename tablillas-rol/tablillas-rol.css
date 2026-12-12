@@ -1129,3 +1129,32 @@
 .yk-xmas-letter.xcl-green .xcl-heading{padding:0 0 18px;border-bottom:1px solid color-mix(in srgb,var(--xcl-gold) 55%,transparent)}
 .yk-xmas-letter.xcl-classic{--xcl-green:#596a54;--xcl-wine:#914b52;--xcl-gold:#b39a6d;border:1px solid color-mix(in srgb,var(--xcl-gold) 70%,transparent);outline:1px solid color-mix(in srgb,var(--xcl-gold) 40%,transparent);outline-offset:5px;padding-top:35px}
 @media(max-width:420px){.yk-xmas-letter{padding:28px 22px 23px}.yk-xmas-letter.xcl-green{padding-left:28px;padding-right:28px}}
+
+
+/* ==========================================================
+   YK ROMANTIC CHRISTMAS — tablilla romántica sin fotografía
+   ========================================================== */
+.yk-romantic-xmas{--yr-wine:#874653;--yr-pine:#536b59;--yr-gold:#b69b70;--yr-blush:#c99a9d;position:relative;isolation:isolate;overflow:hidden;width:min(100%,530px);margin:28px auto;padding:34px 38px 26px;color:inherit;background:transparent;border:1px solid color-mix(in srgb,var(--yr-gold) 75%,transparent);font-family:Georgia,serif;box-sizing:border-box}
+.yk-romantic-xmas *{box-sizing:border-box}
+.yk-romantic-xmas .yr-topline{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:28px;padding-bottom:12px;border-bottom:1px solid color-mix(in srgb,var(--yr-gold) 65%,transparent)}
+.yk-romantic-xmas .yr-season{color:var(--yr-pine);font-family:Arial,sans-serif;font-size:8px;letter-spacing:3px;text-transform:uppercase}
+.yk-romantic-xmas .yr-date{color:var(--yr-wine);font-size:10px;font-style:italic}
+.yk-romantic-xmas .yr-heading{position:relative;padding:0 0 24px 24px;border-left:2px solid var(--yr-wine)}
+.yk-romantic-xmas .yr-kicker{display:block;margin-bottom:10px;color:var(--yr-pine);font-family:Arial,sans-serif;font-size:8px;letter-spacing:3px;text-transform:uppercase}
+.yk-romantic-xmas .yr-title{max-width:420px;margin:0;color:var(--yr-wine);font-size:clamp(31px,7vw,46px);font-weight:400;line-height:1.02}
+.yk-romantic-xmas .yr-subtitle{display:block;margin-top:11px;color:var(--yr-pine);font-size:12px;font-style:italic}
+.yk-romantic-xmas .yr-heartline{display:flex;align-items:center;gap:10px;margin:0 0 20px 24px;color:var(--yr-blush);font-size:12px}
+.yk-romantic-xmas .yr-heartline:before,.yk-romantic-xmas .yr-heartline:after{content:"";width:38px;height:1px;background:var(--yr-gold)}
+.yk-romantic-xmas .yr-copy{font-family:Arial,sans-serif;font-size:12px;line-height:1.95;text-align:justify}
+.yk-romantic-xmas .yr-copy p{margin:0 0 14px}
+.yk-romantic-xmas .yr-quote{margin:20px 0 22px;padding:12px 18px;border-left:1px solid var(--yr-blush);color:var(--yr-wine);font-size:14px;font-style:italic;line-height:1.65}
+.yk-romantic-xmas .yr-sign{display:flex;align-items:center;justify-content:flex-end;gap:9px;margin-top:22px;color:var(--yr-wine);font-size:17px;font-style:italic}
+.yk-romantic-xmas .yr-sign:before{content:"";width:35px;height:1px;background:var(--yr-gold)}
+.yk-romantic-xmas .yr-footer{display:flex;justify-content:space-between;gap:12px;margin-top:20px;padding-top:12px;border-top:1px solid color-mix(in srgb,var(--yr-gold) 65%,transparent);color:var(--yr-pine);font-family:Arial,sans-serif;font-size:8px;letter-spacing:1.6px;text-transform:uppercase}
+.yk-romantic-xmas .yr-ornament{position:absolute;top:72px;right:28px;width:48px;height:48px;display:flex;align-items:center;justify-content:center;border:1px solid var(--yr-gold);border-radius:50%;color:var(--yr-wine);font-size:18px}
+.yk-romantic-xmas .yr-ornament:before{content:"";position:absolute;top:-14px;left:50%;width:1px;height:14px;background:var(--yr-gold)}
+.yk-romantic-xmas .yr-snow{position:absolute;right:22px;bottom:56px;color:var(--yr-pine);font-size:12px;opacity:.65;letter-spacing:8px;pointer-events:none}
+.yk-romantic-xmas.yr-soft{--yr-wine:#96616b;--yr-pine:#71806b;--yr-gold:#c6ad91;--yr-blush:#d4aeb0;border:0;border-top:1px solid var(--yr-gold);border-bottom:1px solid var(--yr-gold)}
+.yk-romantic-xmas.yr-soft .yr-ornament{border:0;font-size:26px}
+.yk-romantic-xmas.yr-classic{--yr-wine:#793d49;--yr-pine:#405c49;--yr-gold:#ad925f;--yr-blush:#bd8e94;border:5px double var(--yr-gold);padding:30px 34px 24px}
+@media(max-width:430px){.yk-romantic-xmas{padding:27px 23px 23px}.yk-romantic-xmas .yr-ornament{right:17px;top:66px;width:38px;height:38px}.yk-romantic-xmas .yr-title{max-width:82%}.yk-romantic-xmas .yr-footer{font-size:7px;letter-spacing:1px}}
