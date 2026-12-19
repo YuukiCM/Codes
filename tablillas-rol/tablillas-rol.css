@@ -1370,3 +1370,28 @@
 .yk-fold-xmas.xfc-single .xfc-panel{background:transparent}
 .yk-fold-xmas.xfc-single .xfc-message{color:#4b4840}
 .yk-fold-xmas.xfc-single.xfc-polaroid .xfc-polaroid-caption{color:var(--xfc-color)}
+
+
+/* YK Fold-out Christmas Card - portrait photographic cover and translucent inside */
+.yk-fold-xmas.xfc-single{width:min(100%,310px);padding:18px 8px 24px}
+.yk-fold-xmas.xfc-single .xfc-card{width:100%;max-width:250px;height:340px}
+.yk-fold-xmas.xfc-single .xfc-inside{background:transparent;border:2px solid var(--xfc-color)}
+.yk-fold-xmas.xfc-single .xfc-panel{background:color-mix(in srgb,var(--xfc-color),transparent 87%);backdrop-filter:blur(2px);padding:25px 22px}
+.yk-fold-xmas.xfc-single .xfc-cover-front{overflow:hidden;background:var(--xfc-color);border:5px solid var(--xfc-color);padding:0}
+.yk-fold-xmas.xfc-single .xfc-cover-front:before{content:"";position:absolute;inset:9px;border:1px solid rgba(255,255,255,.75);z-index:2;pointer-events:none}
+.yk-fold-xmas.xfc-single .xfc-cover-front:after{content:"";display:block;position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.42));z-index:1}
+.yk-fold-xmas.xfc-single .xfc-cover-front .xfc-cover-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;z-index:0}
+.yk-fold-xmas.xfc-single .xfc-cover-front .xfc-cover-stars{z-index:3;top:23px;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.45)}
+.yk-fold-xmas.xfc-single .xfc-cover-front .xfc-cover-decoration{z-index:3;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.45)}
+.yk-fold-xmas.xfc-single .xfc-cover-front span:not(.xfc-cover-decoration){z-index:3;color:#fff;text-shadow:0 1px 5px rgba(0,0,0,.6)}
+.yk-fold-xmas.xfc-single .xfc-cover-front small{z-index:3;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.5)}
+.yk-fold-xmas.xfc-single .xfc-cover-back{background:color-mix(in srgb,var(--xfc-color),transparent 86%);border:5px solid var(--xfc-color)}
+.yk-fold-xmas.xfc-single .xfc-cover-back:before{content:"";position:absolute;inset:9px;border:1px solid color-mix(in srgb,var(--xfc-color),transparent 35%)}
+.yk-fold-xmas.xfc-single .xfc-cover-back span{position:relative;z-index:2}
+.yk-fold-xmas.xfc-single .xfc-message{max-width:100%;font-size:11px;line-height:1.8}
+.yk-fold-xmas.xfc-single.xfc-polaroid .xfc-panel{gap:10px}
+.yk-fold-xmas.xfc-single.xfc-polaroid .xfc-panel img{width:135px;height:165px;max-height:none;object-fit:cover;padding:6px 6px 22px}
+.yk-fold-xmas.xfc-single.xfc-polaroid .xfc-message{font-size:10px;line-height:1.55}
+.yk-fold-xmas.xfc-single.xfc-polaroid .xfc-polaroid-caption{margin-top:0}
+.yk-fold-xmas.xfc-single .xfc-hint{margin-top:12px}
+@media(max-width:560px){.yk-fold-xmas.xfc-single{width:min(100%,285px)}.yk-fold-xmas.xfc-single .xfc-card{height:310px}.yk-fold-xmas.xfc-single .xfc-panel{padding:19px 16px}.yk-fold-xmas.xfc-single.xfc-polaroid .xfc-panel img{width:115px;height:140px;padding:5px 5px 19px}}
