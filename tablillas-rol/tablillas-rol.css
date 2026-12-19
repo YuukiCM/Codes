@@ -1337,3 +1337,19 @@
 .yk-fold-xmas.xfc-single.xfc-polaroid .xfc-polaroid-caption{font:italic 11px/1.5 Georgia,serif;color:var(--xfc-muted);text-align:center}
 .yk-fold-xmas.xfc-single.xfc-polaroid .xfc-message{max-width:390px;text-align:center;font-size:12px;line-height:1.6}
 @media(max-width:560px){.yk-fold-xmas.xfc-single .xfc-panel{padding:20px 18px}.yk-fold-xmas.xfc-single .xfc-message{font-size:11px;line-height:1.65}.yk-fold-xmas.xfc-single.xfc-polaroid .xfc-panel img{width:115px;height:140px;padding-bottom:19px}}
+
+
+/* YK Fold-out Christmas Card - compact closed-card proportions */
+.yk-fold-xmas.xfc-single{width:min(100%,390px);padding:18px 8px 24px}
+.yk-fold-xmas.xfc-single .xfc-card{width:100%;max-width:340px;height:220px}
+.yk-fold-xmas.xfc-single .xfc-panel{padding:20px 24px}
+.yk-fold-xmas.xfc-single .xfc-message{max-width:290px;font-size:11px;line-height:1.7}
+.yk-fold-xmas.xfc-single .xfc-message p{margin-bottom:9px}
+.yk-fold-xmas.xfc-single .xfc-cover-front span{font-size:23px}
+.yk-fold-xmas.xfc-single .xfc-cover-front small{font-size:8px;letter-spacing:2px}
+.yk-fold-xmas.xfc-single .xfc-hint{font-size:8px;margin-top:10px}
+.yk-fold-xmas.xfc-single.xfc-polaroid .xfc-panel{gap:7px}
+.yk-fold-xmas.xfc-single.xfc-polaroid .xfc-panel img{width:105px;height:125px;padding:5px 5px 18px}
+.yk-fold-xmas.xfc-single.xfc-polaroid .xfc-polaroid-caption{font-size:9px}
+.yk-fold-xmas.xfc-single.xfc-polaroid .xfc-message{font-size:10px;line-height:1.5}
+@media(max-width:560px){.yk-fold-xmas.xfc-single{width:min(100%,350px)}.yk-fold-xmas.xfc-single .xfc-card{height:205px}.yk-fold-xmas.xfc-single .xfc-panel{padding:15px 17px}}
