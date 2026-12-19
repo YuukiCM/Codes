@@ -1255,3 +1255,38 @@
 .yk-xmas-giftframe.xgf-postal .xgf-copy p:last-child,.yk-xmas-giftframe.xgf-portrait .xgf-copy p:last-child{margin-bottom:0}
 .yk-xmas-giftframe.xgf-portrait .xgf-inner{padding:9px}
 .yk-xmas-giftframe.xgf-portrait .xgf-image{margin-bottom:13px}
+
+
+/* YK Fold-out Christmas Card */
+.yk-fold-xmas{--xfc-color:#315b49;--xfc-paper:#f7f3e9;--xfc-ink:#35443b;--xfc-muted:#718276;position:relative;width:min(100%,620px);margin:35px auto;padding:24px 12px 30px;perspective:1400px;box-sizing:border-box;color:var(--xfc-ink);font-family:Georgia,serif}
+.yk-fold-xmas *{box-sizing:border-box}
+.yk-fold-xmas.xfc-wine{--xfc-color:#963d4b;--xfc-ink:#50383c;--xfc-muted:#96777b}
+.yk-fold-xmas.xfc-blue{--xfc-color:#496b89;--xfc-ink:#35495b;--xfc-muted:#7d91a4}
+.yk-fold-xmas.xfc-gold{--xfc-color:#aa8747;--xfc-ink:#51452f;--xfc-muted:#958363}
+.yk-fold-xmas .xfc-snow{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:5}
+.yk-fold-xmas .xfc-snow i{position:absolute;top:-20px;color:var(--xfc-color);font-style:normal;opacity:.7;animation:xfc-fall 9s linear infinite}
+.yk-fold-xmas .xfc-snow i:nth-child(1){left:6%;animation-delay:-1s}.yk-fold-xmas .xfc-snow i:nth-child(2){left:18%;animation-delay:-5s;animation-duration:11s}.yk-fold-xmas .xfc-snow i:nth-child(3){left:35%;animation-delay:-3s}.yk-fold-xmas .xfc-snow i:nth-child(4){left:53%;animation-delay:-7s;animation-duration:12s}.yk-fold-xmas .xfc-snow i:nth-child(5){left:71%;animation-delay:-2s}.yk-fold-xmas .xfc-snow i:nth-child(6){left:88%;animation-delay:-6s;animation-duration:10s}
+@keyframes xfc-fall{0%{transform:translateY(-15px) rotate(0);opacity:0}12%{opacity:.75}88%{opacity:.7}100%{transform:translate(15px,310px) rotate(220deg);opacity:0}}
+.yk-fold-xmas .xfc-card{position:relative;width:100%;max-width:520px;height:300px;margin:auto;transform-style:preserve-3d;filter:drop-shadow(0 12px 15px rgba(0,0,0,.16));transition:transform .9s ease}
+.yk-fold-xmas:hover .xfc-card,.yk-fold-xmas:focus-within .xfc-card{transform:translateX(25%)}
+.yk-fold-xmas .xfc-inside{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;background:var(--xfc-paper);border:2px solid var(--xfc-color);overflow:hidden}
+.yk-fold-xmas .xfc-panel{padding:24px 20px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.yk-fold-xmas .xfc-left{border-right:1px dashed color-mix(in srgb,var(--xfc-color),transparent 45%);align-items:center;text-align:center}
+.yk-fold-xmas .xfc-left img{display:block;width:100%;max-height:215px;object-fit:cover;border:5px solid var(--xfc-color)}
+.yk-fold-xmas .xfc-right{font-size:13px;line-height:1.75;text-align:justify}
+.yk-fold-xmas .xfc-right p{margin:0 0 10px}
+.yk-fold-xmas .xfc-right p:last-child{margin-bottom:0}
+.yk-fold-xmas .xfc-small{margin-top:12px;text-align:center;font:9px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--xfc-muted)}
+.yk-fold-xmas .xfc-cover{position:absolute;inset:0 0 0 50%;z-index:3;transform-origin:left center;transform-style:preserve-3d;transition:transform .9s ease}
+.yk-fold-xmas:hover .xfc-cover,.yk-fold-xmas:focus-within .xfc-cover{transform:rotateY(-180deg)}
+.yk-fold-xmas .xfc-cover-front,.yk-fold-xmas .xfc-cover-back{position:absolute;inset:0;backface-visibility:hidden;border:2px solid var(--xfc-color);background:var(--xfc-color);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center}
+.yk-fold-xmas .xfc-cover-front{overflow:hidden}
+.yk-fold-xmas .xfc-cover-front img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.42}
+.yk-fold-xmas .xfc-cover-front:after{content:"";position:absolute;inset:0;background:linear-gradient(145deg,rgba(0,0,0,.08),rgba(0,0,0,.48))}
+.yk-fold-xmas .xfc-cover-front span{position:relative;z-index:1;font:normal 27px/1.2 Georgia,serif;text-shadow:0 1px 5px rgba(0,0,0,.3)}
+.yk-fold-xmas .xfc-cover-front small{position:relative;z-index:1;margin-top:10px;font:9px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
+.yk-fold-xmas .xfc-cover-back{transform:rotateY(180deg);background:var(--xfc-paper);color:var(--xfc-color);border-left:1px dashed color-mix(in srgb,var(--xfc-color),transparent 40%)}
+.yk-fold-xmas .xfc-cover-back span{font-size:32px}
+.yk-fold-xmas .xfc-hint{margin:13px 0 0;text-align:center;font:9px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--xfc-muted)}
+@media(max-width:560px){.yk-fold-xmas .xfc-card{height:260px}.yk-fold-xmas .xfc-panel{padding:13px 10px}.yk-fold-xmas .xfc-left img{max-height:170px}.yk-fold-xmas .xfc-right{font-size:11px;line-height:1.55}.yk-fold-xmas .xfc-cover-front span{font-size:21px}.yk-fold-xmas:hover .xfc-card,.yk-fold-xmas:focus-within .xfc-card{transform:translateX(16%)}}
+@media(prefers-reduced-motion:reduce){.yk-fold-xmas .xfc-card,.yk-fold-xmas .xfc-cover{transition:none}.yk-fold-xmas .xfc-snow i{animation:none;display:none}}
