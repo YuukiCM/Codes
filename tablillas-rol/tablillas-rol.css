@@ -1353,3 +1353,20 @@
 .yk-fold-xmas.xfc-single.xfc-polaroid .xfc-polaroid-caption{font-size:9px}
 .yk-fold-xmas.xfc-single.xfc-polaroid .xfc-message{font-size:10px;line-height:1.5}
 @media(max-width:560px){.yk-fold-xmas.xfc-single{width:min(100%,350px)}.yk-fold-xmas.xfc-single .xfc-card{height:205px}.yk-fold-xmas.xfc-single .xfc-panel{padding:15px 17px}}
+
+
+/* YK Fold-out Christmas Card - illustrated holiday cover */
+.yk-fold-xmas.xfc-single .xfc-cover-front{background:#f3eee2;color:var(--xfc-color);border:5px solid var(--xfc-color);outline:1px solid rgba(255,255,255,.55);outline-offset:-10px}
+.yk-fold-xmas.xfc-single .xfc-cover-front:before{content:"";position:absolute;inset:14px;border:1px solid color-mix(in srgb,var(--xfc-color),transparent 48%);pointer-events:none}
+.yk-fold-xmas.xfc-single .xfc-cover-front:after{display:none}
+.yk-fold-xmas.xfc-single .xfc-cover-front .xfc-cover-decoration{position:relative;z-index:1;display:block;margin-bottom:8px;font-size:39px;line-height:1;color:var(--xfc-color);letter-spacing:4px}
+.yk-fold-xmas.xfc-single .xfc-cover-front span{position:relative;z-index:1;color:var(--xfc-color);font:normal 24px/1.08 Georgia,serif;text-shadow:none}
+.yk-fold-xmas.xfc-single .xfc-cover-front small{position:relative;z-index:1;margin-top:10px;color:var(--xfc-color);font-size:8px;letter-spacing:2.5px}
+.yk-fold-xmas.xfc-single .xfc-cover-front .xfc-cover-stars{position:absolute;top:22px;left:0;right:0;display:flex;justify-content:space-around;font-size:10px;color:var(--xfc-color);opacity:.8}
+.yk-fold-xmas.xfc-single .xfc-cover-back{background:#f3eee2;border:5px solid var(--xfc-color)}
+.yk-fold-xmas.xfc-single .xfc-cover-back:before{content:"";position:absolute;inset:14px;border:1px solid color-mix(in srgb,var(--xfc-color),transparent 48%)}
+.yk-fold-xmas.xfc-single .xfc-cover-back span{position:relative;z-index:1;color:var(--xfc-color)}
+.yk-fold-xmas.xfc-single .xfc-inside{background:#f8f5ed}
+.yk-fold-xmas.xfc-single .xfc-panel{background:transparent}
+.yk-fold-xmas.xfc-single .xfc-message{color:#4b4840}
+.yk-fold-xmas.xfc-single.xfc-polaroid .xfc-polaroid-caption{color:var(--xfc-color)}
