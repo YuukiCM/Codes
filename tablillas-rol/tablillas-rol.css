@@ -1218,3 +1218,28 @@
 .yk-gift-note .ygn-sign{margin:18px 8px 4px;text-align:right;font:italic 18px Georgia,serif;color:var(--gift-color)}
 .yk-gift-note .ygn-bottom{display:flex;justify-content:space-between;gap:12px;margin-top:22px;padding-top:12px;border-top:1px solid color-mix(in srgb,var(--gift-color),transparent 60%);font:9px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--gift-muted)}
 @media(max-width:480px){.yk-gift-note .ygn-paper{padding:25px 18px 20px}.yk-gift-note .ygn-title{font-size:29px}.yk-gift-note .ygn-fields{grid-template-columns:1fr}.yk-gift-note .ygn-bottom{flex-direction:column}}
+
+
+/* YK Christmas Gift Frame */
+.yk-xmas-giftframe{--xgf-color:#315b49;--xgf-ink:#35443b;--xgf-muted:#78877d;position:relative;max-width:650px;margin:28px auto;padding:13px;border:9px solid var(--xgf-color);outline:1px solid color-mix(in srgb,var(--xgf-color),transparent 35%);outline-offset:4px;color:var(--xgf-ink);font-family:Georgia,serif;overflow:hidden;box-sizing:border-box}
+.yk-xmas-giftframe *{box-sizing:border-box}
+.yk-xmas-giftframe.xgf-wine{--xgf-color:#963d4b;--xgf-ink:#51373b;--xgf-muted:#96777b}
+.yk-xmas-giftframe.xgf-blue{--xgf-color:#496b89;--xgf-ink:#35495b;--xgf-muted:#7d91a4}
+.yk-xmas-giftframe .xgf-inner{position:relative;z-index:2;padding:26px 28px 24px;border:1px solid color-mix(in srgb,var(--xgf-color),transparent 55%);background:transparent}
+.yk-xmas-giftframe .xgf-snow{position:absolute;inset:0;z-index:3;overflow:hidden;pointer-events:none}
+.yk-xmas-giftframe .xgf-snow i{position:absolute;top:-25px;color:var(--xgf-color);font-style:normal;font-size:15px;opacity:.68;animation:xgf-fall 9s linear infinite}
+.yk-xmas-giftframe .xgf-snow i:nth-child(1){left:7%;animation-delay:-1s}.yk-xmas-giftframe .xgf-snow i:nth-child(2){left:19%;font-size:10px;animation-delay:-5s;animation-duration:11s}.yk-xmas-giftframe .xgf-snow i:nth-child(3){left:34%;animation-delay:-3s;animation-duration:8s}.yk-xmas-giftframe .xgf-snow i:nth-child(4){left:51%;font-size:11px;animation-delay:-7s;animation-duration:12s}.yk-xmas-giftframe .xgf-snow i:nth-child(5){left:68%;animation-delay:-2s;animation-duration:10s}.yk-xmas-giftframe .xgf-snow i:nth-child(6){left:83%;font-size:10px;animation-delay:-6s;animation-duration:8s}.yk-xmas-giftframe .xgf-snow i:nth-child(7){left:94%;animation-delay:-4s;animation-duration:11s}
+@keyframes xgf-fall{0%{transform:translate3d(0,-20px,0) rotate(0deg);opacity:0}12%{opacity:.7}85%{opacity:.65}100%{transform:translate3d(18px,520px,0) rotate(240deg);opacity:0}}
+.yk-xmas-giftframe .xgf-heading{text-align:center;margin:0 0 18px}
+.yk-xmas-giftframe .xgf-kicker{font:9px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--xgf-muted)}
+.yk-xmas-giftframe .xgf-title{margin:7px 0 4px;font:normal 34px/1.15 Georgia,serif;color:var(--xgf-color)}
+.yk-xmas-giftframe .xgf-subtitle{font:italic 13px Georgia,serif;color:var(--xgf-muted)}
+.yk-xmas-giftframe .xgf-image{position:relative;width:100%;height:270px;margin:18px auto 20px;overflow:hidden;border:5px solid var(--xgf-color);background:color-mix(in srgb,var(--xgf-color),transparent 92%)}
+.yk-xmas-giftframe .xgf-image img{display:block;width:100%;height:100%;object-fit:cover}
+.yk-xmas-giftframe .xgf-copy{padding:2px 8px;font:14px/1.85 Georgia,serif;text-align:justify}
+.yk-xmas-giftframe .xgf-copy p{margin:0 0 12px}
+.yk-xmas-giftframe .xgf-tofrom{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin:20px 0 4px;padding-top:13px;border-top:1px solid color-mix(in srgb,var(--xgf-color),transparent 55%);font:10px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--xgf-muted)}
+.yk-xmas-giftframe .xgf-tofrom b{font-weight:normal;color:var(--xgf-ink);letter-spacing:.5px}
+.yk-xmas-giftframe .xgf-bottom{margin-top:17px;text-align:center;font-size:16px;color:var(--xgf-color);letter-spacing:7px}
+@media(max-width:480px){.yk-xmas-giftframe .xgf-inner{padding:22px 15px}.yk-xmas-giftframe .xgf-title{font-size:29px}.yk-xmas-giftframe .xgf-image{height:220px}}
+@media(prefers-reduced-motion:reduce){.yk-xmas-giftframe .xgf-snow i{animation:none;display:none}}
