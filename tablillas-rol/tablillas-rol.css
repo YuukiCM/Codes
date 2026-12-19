@@ -1302,3 +1302,20 @@
 .yk-fold-xmas.xfc-textphoto .xfc-right img{display:block;width:100%;max-height:190px;object-fit:cover;border:4px solid var(--xfc-color);margin-bottom:10px}
 .yk-fold-xmas.xfc-textphoto .xfc-right .xfc-caption{font:italic 11px/1.5 Georgia,serif;color:var(--xfc-muted);text-align:center}
 @media(max-width:560px){.yk-fold-xmas.xfc-textphoto .xfc-left .xfc-message{font-size:10px;line-height:1.55}.yk-fold-xmas.xfc-textphoto .xfc-left .xfc-message-title{font-size:16px}.yk-fold-xmas.xfc-textphoto .xfc-right img{max-height:145px}}
+
+
+/* YK Fold-out Christmas Card - two clean interior variants */
+.yk-fold-xmas.xfc-textonly .xfc-inside{grid-template-columns:1fr 1fr}
+.yk-fold-xmas.xfc-textonly .xfc-left{grid-column:1 / -1;align-items:stretch;text-align:left;padding:28px 34px}
+.yk-fold-xmas.xfc-textonly .xfc-left .xfc-message-title{margin:0 0 16px;text-align:center;font:normal 20px Georgia,serif;color:var(--xfc-color)}
+.yk-fold-xmas.xfc-textonly .xfc-left .xfc-message{font:13px/1.9 Georgia,serif;text-align:justify}
+.yk-fold-xmas.xfc-textonly .xfc-left .xfc-message p{margin:0 0 12px}
+.yk-fold-xmas.xfc-textonly .xfc-left .xfc-message p:last-child{margin-bottom:0}
+.yk-fold-xmas.xfc-textonly .xfc-left .xfc-message{column-count:2;column-gap:30px}
+.yk-fold-xmas.xfc-polaroid .xfc-left{align-items:center;text-align:center;justify-content:center}
+.yk-fold-xmas.xfc-polaroid .xfc-left img{width:min(100%,170px);max-height:190px;object-fit:cover;padding:7px 7px 25px;background:#fff;border:1px solid #ddd;box-shadow:0 3px 9px rgba(0,0,0,.16);transform:rotate(-3deg)}
+.yk-fold-xmas.xfc-polaroid .xfc-left .xfc-polaroid-caption{margin-top:12px;font:italic 11px/1.5 Georgia,serif;color:var(--xfc-muted);text-align:center}
+.yk-fold-xmas.xfc-polaroid .xfc-right{justify-content:center;text-align:center;font:13px/1.8 Georgia,serif}
+.yk-fold-xmas.xfc-polaroid .xfc-right p{margin:0}
+.yk-fold-xmas.xfc-polaroid .xfc-right .xfc-small{margin-top:14px}
+@media(max-width:560px){.yk-fold-xmas.xfc-textonly .xfc-left{padding:18px 15px}.yk-fold-xmas.xfc-textonly .xfc-left .xfc-message{font-size:10px;line-height:1.6;column-gap:15px}.yk-fold-xmas.xfc-polaroid .xfc-left img{width:min(100%,125px);max-height:145px}.yk-fold-xmas.xfc-polaroid .xfc-right{font-size:10px;line-height:1.55}}
