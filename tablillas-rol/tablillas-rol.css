@@ -1290,3 +1290,15 @@
 .yk-fold-xmas .xfc-hint{margin:13px 0 0;text-align:center;font:9px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--xfc-muted)}
 @media(max-width:560px){.yk-fold-xmas .xfc-card{height:260px}.yk-fold-xmas .xfc-panel{padding:13px 10px}.yk-fold-xmas .xfc-left img{max-height:170px}.yk-fold-xmas .xfc-right{font-size:11px;line-height:1.55}.yk-fold-xmas .xfc-cover-front span{font-size:21px}.yk-fold-xmas:hover .xfc-card,.yk-fold-xmas:focus-within .xfc-card{transform:translateX(16%)}}
 @media(prefers-reduced-motion:reduce){.yk-fold-xmas .xfc-card,.yk-fold-xmas .xfc-cover{transition:none}.yk-fold-xmas .xfc-snow i{animation:none;display:none}}
+
+
+/* YK Fold-out Christmas Card - text and photo interior */
+.yk-fold-xmas.xfc-textphoto .xfc-left{align-items:stretch;text-align:left;justify-content:center}
+.yk-fold-xmas.xfc-textphoto .xfc-left .xfc-message-title{margin:0 0 12px;font:normal 20px/1.2 Georgia,serif;color:var(--xfc-color);text-align:center}
+.yk-fold-xmas.xfc-textphoto .xfc-left .xfc-message{font:13px/1.8 Georgia,serif;text-align:justify}
+.yk-fold-xmas.xfc-textphoto .xfc-left .xfc-message p{margin:0 0 10px}
+.yk-fold-xmas.xfc-textphoto .xfc-left .xfc-message p:last-child{margin-bottom:0}
+.yk-fold-xmas.xfc-textphoto .xfc-right{justify-content:center;align-items:center;text-align:center}
+.yk-fold-xmas.xfc-textphoto .xfc-right img{display:block;width:100%;max-height:190px;object-fit:cover;border:4px solid var(--xfc-color);margin-bottom:10px}
+.yk-fold-xmas.xfc-textphoto .xfc-right .xfc-caption{font:italic 11px/1.5 Georgia,serif;color:var(--xfc-muted);text-align:center}
+@media(max-width:560px){.yk-fold-xmas.xfc-textphoto .xfc-left .xfc-message{font-size:10px;line-height:1.55}.yk-fold-xmas.xfc-textphoto .xfc-left .xfc-message-title{font-size:16px}.yk-fold-xmas.xfc-textphoto .xfc-right img{max-height:145px}}
