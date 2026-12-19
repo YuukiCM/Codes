@@ -1243,3 +1243,15 @@
 .yk-xmas-giftframe .xgf-bottom{margin-top:17px;text-align:center;font-size:16px;color:var(--xgf-color);letter-spacing:7px}
 @media(max-width:480px){.yk-xmas-giftframe .xgf-inner{padding:22px 15px}.yk-xmas-giftframe .xgf-title{font-size:29px}.yk-xmas-giftframe .xgf-image{height:220px}}
 @media(prefers-reduced-motion:reduce){.yk-xmas-giftframe .xgf-snow i{animation:none;display:none}}
+
+
+/* YK Christmas Gift - compact image formats */
+.yk-xmas-giftframe.xgf-postal{width:min(100%,500px);padding:9px;border-width:7px}
+.yk-xmas-giftframe.xgf-portrait{width:min(100%,340px);padding:8px;border-width:7px}
+.yk-xmas-giftframe.xgf-postal .xgf-inner,.yk-xmas-giftframe.xgf-portrait .xgf-inner{padding:12px;border:0}
+.yk-xmas-giftframe.xgf-postal .xgf-image,.yk-xmas-giftframe.xgf-portrait .xgf-image{height:auto;aspect-ratio:auto;margin:0 auto 15px;border-width:4px;background:transparent;overflow:hidden}
+.yk-xmas-giftframe.xgf-postal .xgf-image img,.yk-xmas-giftframe.xgf-portrait .xgf-image img{display:block;width:100%;height:auto;object-fit:contain}
+.yk-xmas-giftframe.xgf-postal .xgf-copy,.yk-xmas-giftframe.xgf-portrait .xgf-copy{padding:0 5px;font-size:13px;line-height:1.75}
+.yk-xmas-giftframe.xgf-postal .xgf-copy p:last-child,.yk-xmas-giftframe.xgf-portrait .xgf-copy p:last-child{margin-bottom:0}
+.yk-xmas-giftframe.xgf-portrait .xgf-inner{padding:9px}
+.yk-xmas-giftframe.xgf-portrait .xgf-image{margin-bottom:13px}
