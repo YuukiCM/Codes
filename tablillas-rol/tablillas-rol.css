@@ -1412,3 +1412,14 @@
 .yk-fold-xmas.xfc-single .xfc-cover-back{transform:rotateY(180deg)}
 .yk-fold-xmas.xfc-single:hover .xfc-cover,.yk-fold-xmas.xfc-single:focus-within .xfc-cover{transform:rotateY(-180deg)}
 @media(max-width:560px){.yk-fold-xmas.xfc-single .xfc-card{width:230px;height:310px;min-height:310px}}
+
+
+/* YK Fold-out Christmas Card - clean photographic front */
+.yk-fold-xmas.xfc-single .xfc-cover-front:after{display:none!important;content:none!important}
+.yk-fold-xmas.xfc-single .xfc-cover-front:before{display:none!important;content:none!important}
+.yk-fold-xmas.xfc-single .xfc-cover-front .xfc-cover-stars,
+.yk-fold-xmas.xfc-single .xfc-cover-front .xfc-cover-decoration,
+.yk-fold-xmas.xfc-single .xfc-cover-front span:not(.xfc-cover-decoration),
+.yk-fold-xmas.xfc-single .xfc-cover-front small{display:none!important}
+.yk-fold-xmas.xfc-single .xfc-cover-front{padding:0!important;background:transparent!important}
+.yk-fold-xmas.xfc-single .xfc-cover-front .xfc-cover-image{opacity:1!important;filter:none!important}
