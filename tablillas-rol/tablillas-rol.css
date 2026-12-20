@@ -1395,3 +1395,20 @@
 .yk-fold-xmas.xfc-single.xfc-polaroid .xfc-polaroid-caption{margin-top:0}
 .yk-fold-xmas.xfc-single .xfc-hint{margin-top:12px}
 @media(max-width:560px){.yk-fold-xmas.xfc-single{width:min(100%,285px)}.yk-fold-xmas.xfc-single .xfc-card{height:310px}.yk-fold-xmas.xfc-single .xfc-panel{padding:19px 16px}.yk-fold-xmas.xfc-single.xfc-polaroid .xfc-panel img{width:115px;height:140px;padding:5px 5px 19px}}
+
+
+/* YK Fold-out Christmas Card - layout repair */
+.yk-fold-xmas.xfc-single .xfc-card{position:relative;display:block;width:250px;max-width:100%;height:340px;min-height:340px;overflow:visible;transform:translateX(0);transform-style:preserve-3d}
+.yk-fold-xmas.xfc-single:hover .xfc-card,.yk-fold-xmas.xfc-single:focus-within .xfc-card{transform:translateX(0)}
+.yk-fold-xmas.xfc-single .xfc-inside{position:absolute!important;display:block!important;inset:0!important;width:100%;height:100%;overflow:hidden}
+.yk-fold-xmas.xfc-single .xfc-panel{position:absolute!important;display:flex!important;inset:0!important;width:100%;height:100%;min-height:0}
+.yk-fold-xmas.xfc-single .xfc-cover{position:absolute!important;display:block!important;inset:0!important;width:100%!important;height:100%!important;z-index:4;transform-origin:left center;transform-style:preserve-3d}
+.yk-fold-xmas.xfc-single .xfc-cover-front,.yk-fold-xmas.xfc-single .xfc-cover-back{position:absolute!important;display:flex!important;inset:0!important;width:100%;height:100%;overflow:hidden;backface-visibility:hidden}
+.yk-fold-xmas.xfc-single .xfc-cover-front{transform:rotateY(0deg)}
+.yk-fold-xmas.xfc-single .xfc-cover-front .xfc-cover-image{position:absolute!important;display:block!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;opacity:1!important;margin:0!important;padding:0!important;border:0!important;z-index:0}
+.yk-fold-xmas.xfc-single .xfc-cover-front:before{z-index:2}
+.yk-fold-xmas.xfc-single .xfc-cover-front:after{z-index:1}
+.yk-fold-xmas.xfc-single .xfc-cover-front .xfc-cover-stars,.yk-fold-xmas.xfc-single .xfc-cover-front .xfc-cover-decoration,.yk-fold-xmas.xfc-single .xfc-cover-front span:not(.xfc-cover-decoration),.yk-fold-xmas.xfc-single .xfc-cover-front small{position:relative;z-index:3}
+.yk-fold-xmas.xfc-single .xfc-cover-back{transform:rotateY(180deg)}
+.yk-fold-xmas.xfc-single:hover .xfc-cover,.yk-fold-xmas.xfc-single:focus-within .xfc-cover{transform:rotateY(-180deg)}
+@media(max-width:560px){.yk-fold-xmas.xfc-single .xfc-card{width:230px;height:310px;min-height:310px}}
