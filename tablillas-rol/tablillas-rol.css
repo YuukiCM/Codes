@@ -1430,3 +1430,25 @@
 .yk-simple-polaroid:hover{transform:rotate(0deg) translateY(-3px);box-shadow:0 9px 22px rgba(0,0,0,.2)}
 .yk-simple-polaroid img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;margin:0;padding:0;border:0}
 .yk-simple-polaroid .ysp-caption{margin:13px 2px 0;text-align:center;font:italic 12px/1.2 Georgia,serif;color:#777}
+
+
+/* YK Mistletoe Kiss */
+.yk-mistletoe{--mist-color:#42634d;--mist-ink:#514a43;--mist-muted:#8b8175;--mistletoe-font:Georgia,serif;position:relative;width:min(100%,430px);margin:28px auto;padding:18px 17px 20px;border:2px solid var(--mist-color);color:var(--mist-ink);font-family:Georgia,serif;overflow:hidden;box-sizing:border-box}
+.yk-mistletoe *{box-sizing:border-box}
+.yk-mistletoe .ym-inner{position:relative;z-index:2;padding:19px 20px;border:1px solid color-mix(in srgb,var(--mist-color),transparent 62%);background:color-mix(in srgb,var(--mist-color),transparent 94%)}
+.yk-mistletoe .ym-decoration{position:absolute;top:0;left:50%;transform:translateX(-50%);width:118px;height:38px;display:flex;justify-content:center;align-items:flex-start;gap:4px;color:var(--mist-color);font-size:19px;line-height:1}
+.yk-mistletoe .ym-decoration:before,.yk-mistletoe .ym-decoration:after{content:"";position:absolute;top:0;width:34px;height:15px;border-bottom:2px solid var(--mist-color);border-radius:0 0 50% 50%}
+.yk-mistletoe .ym-decoration:before{left:8px;transform:rotate(22deg)}.yk-mistletoe .ym-decoration:after{right:8px;transform:rotate(-22deg)}
+.yk-mistletoe .ym-title{margin:12px 0 5px;text-align:center;font:normal 27px/1.15 var(--mistletoe-font);letter-spacing:.2px;color:var(--mist-color)}
+.yk-mistletoe .ym-subtitle{margin:0 0 18px;text-align:center;font:9px/1.5 Arial,sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:var(--mist-muted)}
+.yk-mistletoe .ym-copy{font:12px/1.85 Georgia,serif;text-align:justify}
+.yk-mistletoe .ym-copy p{margin:0 0 11px}.yk-mistletoe .ym-copy p:last-child{margin-bottom:0}
+.yk-mistletoe .ym-meta{display:flex;justify-content:center;flex-wrap:wrap;gap:7px 18px;margin-top:17px;padding-top:11px;border-top:1px solid color-mix(in srgb,var(--mist-color),transparent 65%);font:9px Arial,sans-serif;letter-spacing:1.3px;text-transform:uppercase;color:var(--mist-muted)}
+.yk-mistletoe .ym-fall{position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden}
+.yk-mistletoe .ym-fall i{position:absolute;top:-24px;font-style:normal;animation:ym-drift 9s linear infinite;color:var(--mist-color);opacity:.75}
+.yk-mistletoe .ym-fall i:nth-child(1){left:8%;animation-delay:-2s;font-size:12px}.yk-mistletoe .ym-fall i:nth-child(2){left:22%;animation-delay:-6s;font-size:9px}.yk-mistletoe .ym-fall i:nth-child(3){left:42%;animation-delay:-3s;font-size:12px}.yk-mistletoe .ym-fall i:nth-child(4){left:63%;animation-delay:-8s;font-size:10px}.yk-mistletoe .ym-fall i:nth-child(5){left:81%;animation-delay:-4s;font-size:13px}.yk-mistletoe .ym-fall i:nth-child(6){left:94%;animation-delay:-1s;font-size:9px}
+@keyframes ym-drift{0%{transform:translate(0,-10px) rotate(0);opacity:0}12%{opacity:.75}85%{opacity:.7}100%{transform:translate(17px,440px) rotate(220deg);opacity:0}}
+.yk-mistletoe .ym-berry{color:#a33b46}
+.yk-mistletoe .ym-kiss{margin:15px 0 0;text-align:center;font-size:17px;color:var(--mist-color);letter-spacing:5px}
+@media(max-width:480px){.yk-mistletoe{width:min(100%,390px);padding:13px}.yk-mistletoe .ym-inner{padding:17px 15px}.yk-mistletoe .ym-title{font-size:24px}}
+@media(prefers-reduced-motion:reduce){.yk-mistletoe .ym-fall i{animation:none;display:none}}
