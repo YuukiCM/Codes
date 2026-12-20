@@ -1423,3 +1423,10 @@
 .yk-fold-xmas.xfc-single .xfc-cover-front small{display:none!important}
 .yk-fold-xmas.xfc-single .xfc-cover-front{padding:0!important;background:transparent!important}
 .yk-fold-xmas.xfc-single .xfc-cover-front .xfc-cover-image{opacity:1!important;filter:none!important}
+
+
+/* YK Simple Polaroid */
+.yk-simple-polaroid{width:min(100%,250px);margin:22px auto;padding:12px 12px 35px;background:#fff;border:1px solid #e5e1dc;box-shadow:0 5px 16px rgba(0,0,0,.18);transform:rotate(-2deg);box-sizing:border-box;transition:transform .25s ease,box-shadow .25s ease}
+.yk-simple-polaroid:hover{transform:rotate(0deg) translateY(-3px);box-shadow:0 9px 22px rgba(0,0,0,.2)}
+.yk-simple-polaroid img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;margin:0;padding:0;border:0}
+.yk-simple-polaroid .ysp-caption{margin:13px 2px 0;text-align:center;font:italic 12px/1.2 Georgia,serif;color:#777}
