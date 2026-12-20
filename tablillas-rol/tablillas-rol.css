@@ -1452,3 +1452,10 @@
 .yk-mistletoe .ym-kiss{margin:15px 0 0;text-align:center;font-size:17px;color:var(--mist-color);letter-spacing:5px}
 @media(max-width:480px){.yk-mistletoe{width:min(100%,390px);padding:13px}.yk-mistletoe .ym-inner{padding:17px 15px}.yk-mistletoe .ym-title{font-size:24px}}
 @media(prefers-reduced-motion:reduce){.yk-mistletoe .ym-fall i{animation:none;display:none}}
+
+
+/* YK Mistletoe - IcoFont leaves and red berries */
+.yk-mistletoe .ym-fall i.icofont-leaf{font-style:normal;color:var(--mist-color);font-size:17px}
+.yk-mistletoe .ym-fall i.ym-berry{display:block;width:7px;height:7px;border-radius:50%;background:#b52f42;color:#b52f42;font-size:0;box-shadow:5px 3px 0 -1px #d34a55}
+.yk-mistletoe .ym-decoration i.icofont-leaf{font-size:22px;color:var(--mist-color)}
+.yk-mistletoe .ym-decoration .ym-berry{display:inline-block;width:8px;height:8px;border-radius:50%;background:#b52f42;color:#b52f42;font-size:0;vertical-align:middle;box-shadow:5px 3px 0 -1px #d34a55}
