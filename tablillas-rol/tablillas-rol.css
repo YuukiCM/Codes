@@ -1499,3 +1499,32 @@
 
 /* Keep the full second photograph visible in two-photo postal layouts */
 .yk-xmas-giftframe.xgf-postal .xgf-image.xgf-gallery img:nth-child(2):last-child{object-fit:contain;background:transparent}
+
+
+/* ==========================================================
+   YK MINHO & SIAN — romantic roleplay card
+   ========================================================== */
+.yk-minsian{--ms-rose:#a86c78;--ms-soft:#d8b7bb;--ms-ink:#57464b;--ms-line:#c9a5aa;position:relative;isolation:isolate;overflow:hidden;width:min(100%,510px);margin:30px auto;padding:13px;color:inherit;background:transparent;border:1px solid var(--ms-line);font-family:Georgia,serif;box-sizing:border-box}
+.yk-minsian *{box-sizing:border-box}
+.yk-minsian:before{content:"";position:absolute;inset:5px;border:1px solid color-mix(in srgb,var(--ms-line) 65%,transparent);pointer-events:none}
+.yk-minsian .ms-sparkles{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.yk-minsian .ms-sparkles i{position:absolute;top:-18px;color:var(--ms-rose);font-style:normal;opacity:0;animation:ms-drift 10s linear infinite}
+.yk-minsian .ms-sparkles i:nth-child(1){left:9%;animation-delay:-2s;font-size:11px}.yk-minsian .ms-sparkles i:nth-child(2){left:28%;animation-delay:-7s;font-size:8px}.yk-minsian .ms-sparkles i:nth-child(3){left:53%;animation-delay:-4s;font-size:12px}.yk-minsian .ms-sparkles i:nth-child(4){left:76%;animation-delay:-8s;font-size:9px}.yk-minsian .ms-sparkles i:nth-child(5){left:91%;animation-delay:-1s;font-size:11px}
+@keyframes ms-drift{0%{transform:translateY(-10px) rotate(0);opacity:0}15%{opacity:.55}85%{opacity:.5}100%{transform:translate(12px,480px) rotate(100deg);opacity:0}}
+.yk-minsian .ms-inner{position:relative;z-index:2;padding:23px 24px 19px}
+.yk-minsian .ms-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:17px;color:var(--ms-rose);font:8px Arial,sans-serif;letter-spacing:2.5px;text-transform:uppercase}
+.yk-minsian .ms-top span:last-child{font-family:Georgia,serif;font-size:14px;letter-spacing:2px}
+.yk-minsian .ms-photo{position:relative;width:100%;height:235px;margin:0 auto 23px;overflow:hidden;border:5px solid color-mix(in srgb,var(--ms-line) 70%,transparent);outline:1px solid var(--ms-line);outline-offset:3px}
+.yk-minsian .ms-photo img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.82)}
+.yk-minsian .ms-heading{text-align:center;margin:0 0 18px}
+.yk-minsian .ms-title{margin:0;color:var(--ms-rose);font-size:clamp(28px,7vw,39px);font-weight:400;line-height:1.08}
+.yk-minsian .ms-subtitle{display:block;margin-top:8px;color:var(--ms-ink);font-size:11px;font-style:italic;letter-spacing:.5px}
+.yk-minsian .ms-divider{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 auto 19px;color:var(--ms-rose);font-size:12px}
+.yk-minsian .ms-divider:before,.yk-minsian .ms-divider:after{content:"";width:48px;height:1px;background:var(--ms-line)}
+.yk-minsian .ms-copy{padding:0 7px;color:var(--ms-ink);font:12px/1.9 Arial,sans-serif;text-align:justify}
+.yk-minsian .ms-copy p{margin:0 0 13px}
+.yk-minsian .ms-copy p:last-child{margin-bottom:0}
+.yk-minsian .ms-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:21px;padding-top:12px;border-top:1px solid color-mix(in srgb,var(--ms-line) 75%,transparent);color:var(--ms-rose);font:8px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase}
+.yk-minsian .ms-footer span:last-child{text-align:right}
+@media(max-width:420px){.yk-minsian .ms-inner{padding:19px 13px 15px}.yk-minsian .ms-photo{height:190px}.yk-minsian .ms-copy{padding:0 3px}}
+@media(prefers-reduced-motion:reduce){.yk-minsian .ms-sparkles i{animation:none;display:none}}
