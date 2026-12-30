@@ -1605,3 +1605,15 @@
 .yk-iphone-chat .yic-voice-meta{display:flex;justify-content:space-between;margin-top:4px;color:var(--yic-muted);font-size:7px}
 .yk-iphone-chat .yic-me .yic-voice-play{background:color-mix(in srgb,var(--yic-accent) 25%,transparent)}
 .yk-iphone-chat.yic-dual .yic-voice{width:min(86%,220px);padding:8px 9px}
+
+
+/* YK iPhone chat — inherit the forum theme instead of forcing white */
+.yk-iphone-chat:not(.yic-dark){--yic-screen:transparent;--yic-ink:inherit;--yic-muted:color-mix(in srgb,currentColor 58%,transparent);--yic-in:color-mix(in srgb,currentColor 11%,transparent);--yic-out:color-mix(in srgb,var(--yic-accent) 22%,transparent);border-color:color-mix(in srgb,currentColor 48%,transparent);background:color-mix(in srgb,currentColor 8%,transparent);color:inherit}
+.yk-iphone-chat:not(.yic-dark) .yic-screen,.yk-iphone-chat:not(.yic-dark) .yic-header,.yk-iphone-chat:not(.yic-dark) .yic-compose{background:transparent;color:inherit}
+.yk-iphone-chat:not(.yic-dark) .yic-header,.yk-iphone-chat:not(.yic-dark) .yic-compose{border-color:color-mix(in srgb,currentColor 16%,transparent)}
+.yk-iphone-chat:not(.yic-dark) .yic-contact small,.yk-iphone-chat:not(.yic-dark) .yic-date,.yk-iphone-chat:not(.yic-dark) .yic-message small,.yk-iphone-chat:not(.yic-dark) .yic-voice-meta{color:color-mix(in srgb,currentColor 58%,transparent)}
+.yk-iphone-chat:not(.yic-dark) .yic-bubble,.yk-iphone-chat:not(.yic-dark) .yic-voice{color:inherit}
+.yk-iphone-chat:not(.yic-dark) .yic-input{background:color-mix(in srgb,currentColor 5%,transparent);border-color:color-mix(in srgb,currentColor 20%,transparent);color:color-mix(in srgb,currentColor 48%,transparent)}
+.yk-iphone-chat:not(.yic-dark) .yic-plus{background:color-mix(in srgb,currentColor 10%,transparent);color:inherit}
+.yk-iphone-chat:not(.yic-dark) .yic-home{background:currentColor}
+.yk-iphone-chat.yic-dual:not(.yic-dark) .yic-messages{background-color:transparent}
