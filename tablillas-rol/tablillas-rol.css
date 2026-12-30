@@ -1687,3 +1687,15 @@
   cursor:pointer;
   user-select:none;
 }
+
+
+/* YK iPhone chat — relock through the back arrow */
+.yk-iphone-chat.yic-dual .yic-relock{
+  display:block;
+  width:32px;
+  color:var(--yic-accent);
+  font:26px/1 Arial,sans-serif;
+  text-align:left;
+  cursor:pointer;
+  user-select:none;
+}
