@@ -1528,3 +1528,44 @@
 .yk-minsian .ms-footer span:last-child{text-align:right}
 @media(max-width:420px){.yk-minsian .ms-inner{padding:19px 13px 15px}.yk-minsian .ms-photo{height:190px}.yk-minsian .ms-copy{padding:0 3px}}
 @media(prefers-reduced-motion:reduce){.yk-minsian .ms-sparkles i{animation:none;display:none}}
+
+
+/* ==========================================================
+   YK IPHONE CHAT — roleplay message conversation
+   ========================================================== */
+.yk-iphone-chat{--yic-accent:#8d718d;--yic-screen:#f7f6f8;--yic-ink:#29272b;--yic-muted:#929096;--yic-in:#e9e8ed;--yic-out:#d9c8df;position:relative;width:min(100%,370px);margin:30px auto;padding:9px;border:2px solid #aaa8ad;border-radius:39px;background:linear-gradient(135deg,#d7d5d9,#8f8d93 48%,#c9c7cb);box-shadow:0 12px 30px rgba(0,0,0,.14);box-sizing:border-box;color:var(--yic-ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.yk-iphone-chat *{box-sizing:border-box}
+.yk-iphone-chat .yic-screen{position:relative;overflow:hidden;min-height:540px;border-radius:30px;background:var(--yic-screen)}
+.yk-iphone-chat .yic-status{height:31px;display:flex;align-items:center;justify-content:space-between;padding:0 19px;font-size:10px;font-weight:650;letter-spacing:.1px}
+.yk-iphone-chat .yic-island{position:absolute;z-index:3;top:7px;left:50%;width:92px;height:23px;border-radius:20px;background:#171719;transform:translateX(-50%)}
+.yk-iphone-chat .yic-status-icons{display:flex;align-items:center;gap:5px}
+.yk-iphone-chat .yic-signal{font-size:9px;letter-spacing:-1px}
+.yk-iphone-chat .yic-battery{width:17px;height:8px;border:1px solid currentColor;border-radius:2px;position:relative}
+.yk-iphone-chat .yic-battery:before{content:"";position:absolute;inset:1px 3px 1px 1px;background:currentColor;border-radius:1px}
+.yk-iphone-chat .yic-battery:after{content:"";position:absolute;right:-3px;top:2px;width:2px;height:3px;background:currentColor;border-radius:0 2px 2px 0}
+.yk-iphone-chat .yic-header{display:grid;grid-template-columns:42px 1fr 42px;align-items:center;gap:8px;padding:8px 14px 12px;border-bottom:1px solid #e8e6e9;background:color-mix(in srgb,var(--yic-screen) 94%,white)}
+.yk-iphone-chat .yic-back{color:var(--yic-accent);font-size:23px;line-height:1;text-align:left}
+.yk-iphone-chat .yic-contact{text-align:center;min-width:0}
+.yk-iphone-chat .yic-contact img{display:block;width:43px;height:43px;margin:0 auto 5px;border-radius:50%;object-fit:cover}
+.yk-iphone-chat .yic-contact strong{display:block;font-size:11px;font-weight:650}
+.yk-iphone-chat .yic-contact small{display:block;margin-top:2px;color:var(--yic-muted);font-size:8px}
+.yk-iphone-chat .yic-video{color:var(--yic-accent);font-size:18px;text-align:right}
+.yk-iphone-chat .yic-messages{padding:18px 12px 20px}
+.yk-iphone-chat .yic-date{margin:0 0 17px;text-align:center;color:var(--yic-muted);font-size:8px;font-weight:600;letter-spacing:.3px}
+.yk-iphone-chat .yic-message{display:flex;flex-direction:column;align-items:flex-start;margin:0 0 10px}
+.yk-iphone-chat .yic-message.yic-me{align-items:flex-end}
+.yk-iphone-chat .yic-bubble{max-width:82%;padding:9px 12px;border-radius:17px 17px 17px 5px;background:var(--yic-in);font-size:11px;line-height:1.55;overflow-wrap:anywhere}
+.yk-iphone-chat .yic-me .yic-bubble{border-radius:17px 17px 5px 17px;background:var(--yic-out)}
+.yk-iphone-chat .yic-message small{margin:3px 5px 0;color:var(--yic-muted);font-size:7px}
+.yk-iphone-chat .yic-photo{display:block;width:min(82%,220px);height:145px;object-fit:cover;border-radius:15px;margin:2px 0 3px}
+.yk-iphone-chat .yic-me .yic-photo{align-self:flex-end}
+.yk-iphone-chat .yic-compose{display:flex;align-items:center;gap:8px;padding:10px 12px 13px;border-top:1px solid #e8e6e9;background:var(--yic-screen)}
+.yk-iphone-chat .yic-plus{display:grid;place-items:center;width:23px;height:23px;border-radius:50%;background:#e8e6e9;color:var(--yic-muted);font-size:17px}
+.yk-iphone-chat .yic-input{flex:1;padding:7px 11px;border:1px solid #e4e1e5;border-radius:20px;color:#aaa6ad;font-size:9px}
+.yk-iphone-chat .yic-mic{color:var(--yic-accent);font-size:14px}
+.yk-iphone-chat .yic-home{width:95px;height:4px;margin:9px auto 1px;border-radius:5px;background:#29272b}
+.yk-iphone-chat.yic-dark{--yic-screen:#242329;--yic-ink:#f1eff3;--yic-muted:#aaa5af;--yic-in:#3a3841;--yic-out:#59465f;border-color:#55535a;background:linear-gradient(135deg,#77747b,#333137 48%,#68656c)}
+.yk-iphone-chat.yic-dark .yic-header,.yk-iphone-chat.yic-dark .yic-compose{background:var(--yic-screen);border-color:#3a3841}
+.yk-iphone-chat.yic-dark .yic-input{border-color:#45424b;background:#2e2c34;color:#aaa6ad}
+.yk-iphone-chat.yic-dark .yic-plus{background:#3a3841}
+@media(max-width:400px){.yk-iphone-chat{width:min(100%,350px)}.yk-iphone-chat .yic-screen{min-height:510px}}
