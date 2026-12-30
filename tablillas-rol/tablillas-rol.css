@@ -1675,3 +1675,15 @@
 .yk-iphone-chat.yic-minho .yic-voice-meta{
   color:#526a78;
 }
+
+
+/* YK iPhone chat — relock control */
+.yk-iphone-chat.yic-dual .yic-relock{
+  display:inline-block;
+  color:var(--yic-accent);
+  font-size:17px;
+  line-height:1;
+  text-align:right;
+  cursor:pointer;
+  user-select:none;
+}
