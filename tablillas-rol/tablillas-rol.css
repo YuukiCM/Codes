@@ -1717,3 +1717,16 @@
   border-radius:0!important;
   box-shadow:none!important;
 }
+
+
+/* YK iPhone chat — keep wallpaper behind long conversations */
+.yk-iphone-chat.yic-minho.yic-dual .yic-messages{
+  background-image:linear-gradient(rgba(232,241,246,.90),rgba(232,241,246,.90)),var(--yic-chat-wallpaper)!important;
+  background-size:100% 100%,cover!important;
+  background-position:center top!important;
+  background-repeat:no-repeat!important;
+  background-attachment:local!important;
+}
+.yk-iphone-chat.yic-minho.yic-dual .yic-messages:before{
+  content:none!important;
+}
