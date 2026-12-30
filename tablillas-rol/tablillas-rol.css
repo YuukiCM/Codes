@@ -1632,3 +1632,46 @@
 .yk-iphone-chat.yic-minho:not(.yic-dark) .yic-bubble,.yk-iphone-chat.yic-minho:not(.yic-dark) .yic-voice{color:inherit}
 .yk-iphone-chat.yic-minho:not(.yic-dark) .yic-me .yic-bubble,.yk-iphone-chat.yic-minho:not(.yic-dark) .yic-me .yic-voice{color:#fff}
 .yk-iphone-chat.yic-minho .yic-contact strong{color:inherit}
+
+
+/* YK iPhone chat — readability refinements for Min-ho */
+.yk-iphone-chat.yic-minho.yic-dual .yic-messages{
+  background-color:rgba(238,245,249,.76);
+}
+.yk-iphone-chat.yic-minho .yic-messages:before{
+  opacity:.10;
+}
+.yk-iphone-chat.yic-minho:not(.yic-dark){
+  --yic-in:rgba(226,237,243,.96);
+}
+.yk-iphone-chat.yic-minho:not(.yic-dark) .yic-message:not(.yic-me) .yic-bubble,
+.yk-iphone-chat.yic-minho:not(.yic-dark) .yic-message:not(.yic-me) .yic-voice{
+  color:#263b49;
+  background:rgba(232,241,246,.97);
+  box-shadow:0 1px 3px rgba(25,48,62,.12);
+}
+.yk-iphone-chat.yic-minho:not(.yic-dark) .yic-message:not(.yic-me) small,
+.yk-iphone-chat.yic-minho:not(.yic-dark) .yic-date{
+  color:#334c5b;
+  text-shadow:0 1px 2px rgba(255,255,255,.9);
+}
+.yk-iphone-chat.yic-minho:not(.yic-dark) .yic-header{
+  background:rgba(232,241,246,.84);
+}
+.yk-iphone-chat.yic-minho:not(.yic-dark) .yic-contact strong{
+  color:#263b49;
+}
+.yk-iphone-chat.yic-minho:not(.yic-dark) .yic-contact small{
+  color:#526a78;
+}
+.yk-iphone-chat.yic-minho:not(.yic-dark) .yic-compose{
+  background:rgba(232,241,246,.9);
+}
+.yk-iphone-chat.yic-minho:not(.yic-dark) .yic-input{
+  color:#526a78;
+  background:rgba(255,255,255,.72);
+  border-color:rgba(48,92,119,.24);
+}
+.yk-iphone-chat.yic-minho .yic-voice-meta{
+  color:#526a78;
+}
