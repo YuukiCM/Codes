@@ -1699,3 +1699,21 @@
   cursor:pointer;
   user-select:none;
 }
+
+
+/* YK iPhone chat — fixed sticker dimensions */
+.yk-iphone-chat.yic-dual .yic-messages img.yic-sticker{
+  display:block!important;
+  width:76px!important;
+  height:76px!important;
+  min-width:76px!important;
+  min-height:76px!important;
+  max-width:76px!important;
+  max-height:76px!important;
+  object-fit:contain!important;
+  flex:0 0 76px!important;
+  margin:4px 5px!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
