@@ -1730,3 +1730,32 @@
 .yk-iphone-chat.yic-minho.yic-dual .yic-messages:before{
   content:none!important;
 }
+
+
+/* YK iPhone chat — fixed wallpaper inside the scrolling message viewport */
+.yk-iphone-chat.yic-minho.yic-dual .yic-messages{
+  position:relative!important;
+  isolation:isolate!important;
+  overflow-y:auto!important;
+  background:rgba(232,241,246,.90)!important;
+}
+.yk-iphone-chat.yic-minho.yic-dual .yic-messages:before{
+  content:""!important;
+  display:block!important;
+  position:sticky!important;
+  top:0!important;
+  z-index:0!important;
+  width:100%!important;
+  height:100%!important;
+  margin-bottom:-100%!important;
+  background-image:linear-gradient(rgba(232,241,246,.90),rgba(232,241,246,.90)),var(--yic-chat-wallpaper)!important;
+  background-size:cover!important;
+  background-position:center!important;
+  background-repeat:no-repeat!important;
+  opacity:1!important;
+  pointer-events:none!important;
+}
+.yk-iphone-chat.yic-minho.yic-dual .yic-messages>*{
+  position:relative!important;
+  z-index:1!important;
+}
