@@ -1592,3 +1592,16 @@
 .yk-iphone-chat.yic-dual .yic-lock-toggle .yic-lock-icons{position:absolute;top:42px;left:0;right:0;display:flex;justify-content:space-between;padding:0 22px;font-size:13px}
 .yk-iphone-chat.yic-dual .yic-compose{background-color:var(--yic-screen)}
 @media(max-width:360px){.yk-iphone-chat.yic-dual{width:min(100%,280px)}.yk-iphone-chat.yic-dual .yic-screen{height:515px}.yk-iphone-chat.yic-dual .yic-messages{height:366px}}
+
+
+/* YK iPhone chat — voice message bubbles */
+.yk-iphone-chat .yic-voice{display:flex;align-items:center;gap:9px;width:min(86%,235px);padding:9px 11px;border-radius:17px 17px 17px 5px;background:var(--yic-in);color:var(--yic-ink)}
+.yk-iphone-chat .yic-me .yic-voice{border-radius:17px 17px 5px 17px;background:var(--yic-out)}
+.yk-iphone-chat .yic-voice-play{flex:0 0 25px;width:25px;height:25px;display:grid;place-items:center;border-radius:50%;background:color-mix(in srgb,var(--yic-accent) 18%,transparent);color:var(--yic-accent);font-size:12px}
+.yk-iphone-chat .yic-voice-track{flex:1;min-width:0}
+.yk-iphone-chat .yic-wave{display:flex;align-items:center;justify-content:space-between;gap:2px;height:23px}
+.yk-iphone-chat .yic-wave i{display:block;width:2px;min-height:4px;border-radius:3px;background:var(--yic-accent);opacity:.75}
+.yk-iphone-chat .yic-wave i:nth-child(1){height:8px}.yk-iphone-chat .yic-wave i:nth-child(2){height:14px}.yk-iphone-chat .yic-wave i:nth-child(3){height:19px}.yk-iphone-chat .yic-wave i:nth-child(4){height:11px}.yk-iphone-chat .yic-wave i:nth-child(5){height:16px}.yk-iphone-chat .yic-wave i:nth-child(6){height:7px}.yk-iphone-chat .yic-wave i:nth-child(7){height:20px}.yk-iphone-chat .yic-wave i:nth-child(8){height:13px}.yk-iphone-chat .yic-wave i:nth-child(9){height:9px}.yk-iphone-chat .yic-wave i:nth-child(10){height:17px}.yk-iphone-chat .yic-wave i:nth-child(11){height:6px}.yk-iphone-chat .yic-wave i:nth-child(12){height:14px}.yk-iphone-chat .yic-wave i:nth-child(13){height:19px}.yk-iphone-chat .yic-wave i:nth-child(14){height:10px}.yk-iphone-chat .yic-wave i:nth-child(15){height:15px}.yk-iphone-chat .yic-wave i:nth-child(16){height:7px}.yk-iphone-chat .yic-wave i:nth-child(17){height:12px}.yk-iphone-chat .yic-wave i:nth-child(18){height:18px}
+.yk-iphone-chat .yic-voice-meta{display:flex;justify-content:space-between;margin-top:4px;color:var(--yic-muted);font-size:7px}
+.yk-iphone-chat .yic-me .yic-voice-play{background:color-mix(in srgb,var(--yic-accent) 25%,transparent)}
+.yk-iphone-chat.yic-dual .yic-voice{width:min(86%,220px);padding:8px 9px}
