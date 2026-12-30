@@ -1759,3 +1759,25 @@
   position:relative!important;
   z-index:1!important;
 }
+
+
+/* YK iPhone chat — stationary wallpaper without adding layout space */
+.yk-iphone-chat.yic-minho.yic-dual .yic-messages{
+  position:relative!important;
+  isolation:isolate!important;
+  overflow-y:auto!important;
+  background-color:rgba(232,241,246,.90)!important;
+  background-image:linear-gradient(rgba(232,241,246,.90),rgba(232,241,246,.90)),var(--yic-chat-wallpaper)!important;
+  background-size:100% 100%,cover!important;
+  background-position:center!important;
+  background-repeat:no-repeat!important;
+  background-attachment:scroll!important;
+}
+.yk-iphone-chat.yic-minho.yic-dual .yic-messages:before{
+  content:none!important;
+  display:none!important;
+}
+.yk-iphone-chat.yic-minho.yic-dual .yic-messages>*{
+  position:relative!important;
+  z-index:1!important;
+}
