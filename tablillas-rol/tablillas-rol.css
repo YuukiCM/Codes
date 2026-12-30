@@ -1569,3 +1569,26 @@
 .yk-iphone-chat.yic-dark .yic-input{border-color:#45424b;background:#2e2c34;color:#aaa6ad}
 .yk-iphone-chat.yic-dark .yic-plus{background:#3a3841}
 @media(max-width:400px){.yk-iphone-chat{width:min(100%,350px)}.yk-iphone-chat .yic-screen{min-height:510px}}
+
+
+/* YK iPhone chat — compact lock screen and customizable wallpapers */
+.yk-iphone-chat.yic-dual{width:min(100%,300px);padding:7px;border-radius:34px}
+.yk-iphone-chat.yic-dual .yic-screen{min-height:0;height:535px;border-radius:27px}
+.yk-iphone-chat.yic-dual .yic-status{height:27px;padding:0 15px;font-size:9px}
+.yk-iphone-chat.yic-dual .yic-island{top:5px;width:78px;height:19px}
+.yk-iphone-chat.yic-dual .yic-header{padding:6px 10px 9px;grid-template-columns:32px 1fr 32px}
+.yk-iphone-chat.yic-dual .yic-contact img{width:36px;height:36px}
+.yk-iphone-chat.yic-dual .yic-messages{height:386px;overflow:auto;padding:14px 10px 18px;background-color:var(--yic-screen);background-image:var(--yic-chat-wallpaper,none);background-size:cover;background-position:center}
+.yk-iphone-chat.yic-dual .yic-compose{padding:8px 10px}
+.yk-iphone-chat.yic-dual .yic-home{margin-top:7px}
+.yk-iphone-chat.yic-dual .yic-lock-toggle{position:absolute;z-index:8;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:0 18px 58px;border-radius:27px;color:#fff;text-align:center;background-image:linear-gradient(to bottom,rgba(0,0,0,.13),rgba(0,0,0,.08) 42%,rgba(0,0,0,.56)),var(--yic-lock-wallpaper,linear-gradient(145deg,#b9a9bd,#6e6479));background-size:cover;background-position:center;transition:opacity .35s ease,visibility .35s ease}
+.yk-iphone-chat.yic-dual .yic-lock-toggle:before{content:"";position:absolute;top:0;left:50%;width:78px;height:19px;margin-top:5px;border-radius:20px;background:#171719;transform:translateX(-50%)}
+.yk-iphone-chat.yic-dual .yic-lock-date{font-size:10px;letter-spacing:1px;text-transform:uppercase;text-shadow:0 1px 5px #333}
+.yk-iphone-chat.yic-dual .yic-lock-time{margin:7px 0 0;font-size:55px;font-weight:250;line-height:1;text-shadow:0 2px 8px rgba(0,0,0,.25)}
+.yk-iphone-chat.yic-dual .yic-lock-bottom{margin-top:auto;font-size:9px;letter-spacing:1.4px;text-transform:uppercase}
+.yk-iphone-chat.yic-dual .yic-unlock{display:inline-block;margin-top:12px;padding:9px 18px;border:1px solid rgba(255,255,255,.75);border-radius:22px;background:rgba(255,255,255,.16);color:#fff;font:9px Arial,sans-serif;letter-spacing:1.4px;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(5px)}
+.yk-iphone-chat.yic-dual .yic-unlock-check{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.yk-iphone-chat.yic-dual .yic-unlock-check:checked~.yic-lock-toggle{opacity:0;visibility:hidden;pointer-events:none}
+.yk-iphone-chat.yic-dual .yic-lock-toggle .yic-lock-icons{position:absolute;top:42px;left:0;right:0;display:flex;justify-content:space-between;padding:0 22px;font-size:13px}
+.yk-iphone-chat.yic-dual .yic-compose{background-color:var(--yic-screen)}
+@media(max-width:360px){.yk-iphone-chat.yic-dual{width:min(100%,280px)}.yk-iphone-chat.yic-dual .yic-screen{height:515px}.yk-iphone-chat.yic-dual .yic-messages{height:366px}}
