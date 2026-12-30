@@ -1617,3 +1617,18 @@
 .yk-iphone-chat:not(.yic-dark) .yic-plus{background:color-mix(in srgb,currentColor 10%,transparent);color:inherit}
 .yk-iphone-chat:not(.yic-dark) .yic-home{background:currentColor}
 .yk-iphone-chat.yic-dual:not(.yic-dark) .yic-messages{background-color:transparent}
+
+
+/* YK iPhone chat — Min-ho palette and photo wallpaper treatment */
+.yk-iphone-chat.yic-minho{--yic-accent:#305c77;--yic-out:#305c77;--yic-in:color-mix(in srgb,#8ba9ba 24%,transparent);border-color:#7894a5;background:linear-gradient(135deg,#dce5ea,#718b9b 48%,#c5d3db);box-shadow:0 12px 30px rgba(22,48,65,.2)}
+.yk-iphone-chat.yic-minho .yic-me .yic-bubble,.yk-iphone-chat.yic-minho .yic-me .yic-voice{background:#305c77;color:#fff}
+.yk-iphone-chat.yic-minho .yic-me .yic-voice-play{background:rgba(255,255,255,.2);color:#fff}
+.yk-iphone-chat.yic-minho .yic-me .yic-wave i{background:#fff}
+.yk-iphone-chat.yic-minho .yic-lock-toggle{background-image:linear-gradient(to bottom,rgba(16,31,43,.12),rgba(16,31,43,.06) 42%,rgba(16,31,43,.58)),var(--yic-lock-wallpaper)}
+.yk-iphone-chat.yic-minho .yic-messages{position:relative;isolation:isolate;background:transparent}
+.yk-iphone-chat.yic-minho .yic-messages:before{content:"";position:absolute;z-index:-1;inset:0;background-image:var(--yic-chat-wallpaper);background-size:cover;background-position:center;opacity:.19;pointer-events:none}
+.yk-iphone-chat.yic-minho .yic-messages>*{position:relative}
+.yk-iphone-chat.yic-minho:not(.yic-dark){--yic-ink:inherit;--yic-muted:color-mix(in srgb,currentColor 58%,transparent)}
+.yk-iphone-chat.yic-minho:not(.yic-dark) .yic-bubble,.yk-iphone-chat.yic-minho:not(.yic-dark) .yic-voice{color:inherit}
+.yk-iphone-chat.yic-minho:not(.yic-dark) .yic-me .yic-bubble,.yk-iphone-chat.yic-minho:not(.yic-dark) .yic-me .yic-voice{color:#fff}
+.yk-iphone-chat.yic-minho .yic-contact strong{color:inherit}
