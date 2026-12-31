@@ -2205,3 +2205,53 @@
     cursor:pointer;
     background:transparent;
 }
+
+
+/* YK Z FLIP — gallery with image preview */
+.ykflip .yk-gallery{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:7px;
+    margin-top:12px;
+}
+.ykflip .yk-gallery a{
+    display:block;
+    aspect-ratio:1/1;
+    overflow:hidden;
+    border-radius:9px;
+    background:#ffffff12;
+}
+.ykflip .yk-gallery img{
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+.ykflip .yk-photo-view{
+    display:none;
+    position:absolute;
+    z-index:20;
+    inset:0;
+    padding:18px;
+    background:rgba(10,10,15,.96);
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    gap:12px;
+}
+.ykflip .yk-photo-view:target{display:flex}
+.ykflip .yk-photo-view img{
+    display:block;
+    max-width:100%;
+    max-height:78%;
+    object-fit:contain;
+    border-radius:10px;
+}
+.ykflip .yk-photo-view a{
+    color:#fff;
+    font-size:10px;
+    text-decoration:none;
+    border-radius:18px;
+    padding:7px 12px;
+    background:#ffffff20;
+}
