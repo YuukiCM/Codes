@@ -2410,3 +2410,8 @@
 .ykflip .yk-open .yk-upper .yk-apps{padding-bottom:8px!important}
 .ykflip .yk-open .yk-lower .yk-apps{padding-top:8px!important}
 .ykflip .yk-open .yk-widget .yk-video-link{display:block;color:inherit;text-decoration:none;font-size:9px;overflow-wrap:anywhere}
+
+/* YK FLIP — separate the two app rows so the upper labels remain visible */
+.ykflip .yk-open .yk-lower .yk-apps{transform:translateY(22px)!important}
+.ykflip .yk-open .yk-upper .yk-apps{position:relative;z-index:4}
+.ykflip .yk-open .yk-lower .yk-apps{position:relative;z-index:3}
