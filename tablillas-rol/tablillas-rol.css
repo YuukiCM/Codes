@@ -1967,3 +1967,76 @@
 .ykflip .yk-open .yk-upper .yk-apps{margin-top:10px}
 .ykflip .yk-open .yk-lower .yk-apps{margin-top:12px}
 .ykflip .yk-open .yk-panel{position:absolute;inset:0;border-radius:0;background:linear-gradient(160deg,#292638,#11131b);padding:22px 18px}
+
+
+/* YK Z FLIP — closed exterior face */
+.ykflip .yk-closed{
+    height:300px;
+    border-radius:27px;
+    position:absolute;
+    top:77px;
+    bottom:auto;
+    left:0;
+    right:0;
+    display:block;
+    background:var(--yk-shell);
+}
+.ykflip .yk-closed .yk-back{
+    position:absolute;
+    z-index:3;
+    left:auto;
+    right:15px;
+    bottom:13px;
+    top:auto;
+    height:43px;
+    padding:0;
+    border:0;
+    background:transparent;
+    display:flex;
+    align-items:center;
+    gap:5px;
+}
+.ykflip .yk-closed .yk-lens{
+    width:31px;
+    height:31px;
+    flex:0 0 31px;
+}
+.ykflip .yk-closed .yk-flash{
+    width:9px;
+    height:9px;
+    margin:0 0 0 1px;
+}
+.ykflip .yk-closed .yk-cover-side{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    padding:0;
+    display:block;
+    background:linear-gradient(145deg,#c9c4ca,#8d8992);
+}
+.ykflip .yk-closed .yk-cover{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    border:0;
+    border-radius:0;
+    padding:18px 18px 60px;
+    align-items:flex-start;
+    justify-content:flex-start;
+    background:radial-gradient(circle at 80% 12%,#514363,#171722 72%);
+    gap:9px;
+}
+.ykflip .yk-closed .yk-time{font-size:44px}
+.ykflip .yk-closed .yk-date{font-size:8px}
+.ykflip .yk-closed .yk-alert{font-size:9px}
+.ykflip .yk-closed .yk-hinge-closed{
+    top:auto;
+    bottom:0;
+    left:0;
+    right:0;
+    height:7px;
+    transform:none;
+    z-index:4;
+}
