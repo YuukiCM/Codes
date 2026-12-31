@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YK · Z Flip</title>
+<style>
+:root{color-scheme:dark;--bg:#101114;--shell:#d8d3ce;--ink:#18191d;--muted:#8d9099;--accent:#b8a4e8;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:32px 14px;background:radial-gradient(ellipse at 50% 30%,#34313c 0,#19191f 42%,#0c0d10 100%);font-family:Arial,Helvetica,sans-serif;color:#fff}
+button{font:inherit}
+.stage{width:min(100%,410px);display:flex;flex-direction:column;align-items:center;gap:18px}
+.brand{font-size:12px;letter-spacing:5px;color:#d5cbe9;text-transform:uppercase}
+.flip{width:292px;height:590px;position:relative;perspective:1400px;filter:drop-shadow(0 28px 30px #0009)}
+.phone{position:absolute;inset:0;border:5px solid #292a30;border-radius:34px;background:#24252b;overflow:hidden;box-shadow:inset 0 0 0 1px #ffffff20}
+.screen{position:absolute;inset:7px;border-radius:25px;overflow:hidden;background:linear-gradient(145deg,#252331,#11131b 70%);display:flex;flex-direction:column}
+.outer-screen{position:absolute;inset:0;background:linear-gradient(145deg,#252331,#11131b);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;text-align:center;padding:24px}
+.outer-clock{font-size:52px;font-weight:300;letter-spacing:-3px}
+.outer-date{font-size:11px;letter-spacing:2px;color:#c6c1d0}
+.outer-note{width:100%;padding:13px 14px;border-radius:16px;background:#ffffff12;text-align:left;font-size:11px;line-height:1.6;color:#e6e1ed}
+.outer-note b{display:block;font-size:10px;letter-spacing:1px;margin-bottom:3px;color:#c6b3f0}
+.camera{width:9px;height:9px;border-radius:50%;background:#08090d;border:2px solid #4b4c55;position:absolute;top:16px;right:17px}
+.hinge{height:8px;position:absolute;left:10px;right:10px;top:50%;z-index:5;border-radius:8px;background:linear-gradient(#07080a,#56565d,#111216);box-shadow:0 1px 3px #000}
+.inner-ui{height:100%;display:flex;flex-direction:column;padding:22px 15px 14px;background:radial-gradient(circle at 80% 10%,#4a3b5d 0,transparent 37%),linear-gradient(160deg,#252333,#10131b 70%)}
+.status{display:flex;justify-content:space-between;font-size:10px;color:#e4e0e9;padding:0 3px 15px}
+.greeting{padding:12px 5px 17px}
+.greeting small{color:#bcb4c9;letter-spacing:1.6px;font-size:9px}
+.greeting h1{font-size:26px;font-weight:500;margin:7px 0 0;letter-spacing:-.8px}
+.widget{padding:13px;border:1px solid #ffffff18;background:#ffffff0d;border-radius:17px;margin-bottom:13px}
+.widget-head{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#d7d0e2}
+.widget-head span:last-child{color:#a99ac8;font-size:9px}
+.widget p{font-size:11px;color:#aaa7b4;line-height:1.5;margin:9px 0 0}
+.apps{display:grid;grid-template-columns:repeat(4,1fr);gap:15px 7px;margin:4px 0 auto}
+.app{border:0;background:none;color:#eee;display:flex;flex-direction:column;align-items:center;gap:6px;padding:0;cursor:pointer;font-size:9px}
+.app-icon{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#5b526a,#302b3a);font-size:19px;box-shadow:inset 0 1px #ffffff25}
+.app:nth-child(2) .app-icon{background:linear-gradient(145deg,#8c6b82,#49384d)}
+.app:nth-child(3) .app-icon{background:linear-gradient(145deg,#607b7a,#35484c)}
+.app:nth-child(4) .app-icon{background:linear-gradient(145deg,#9a8060,#4f4235)}
+.app:nth-child(5) .app-icon{background:linear-gradient(145deg,#7b719b,#39334f)}
+.app:nth-child(6) .app-icon{background:linear-gradient(145deg,#8a6a6a,#4a3438)}
+.app:nth-child(7) .app-icon{background:linear-gradient(145deg,#66819b,#34495d)}
+.app:nth-child(8) .app-icon{background:linear-gradient(145deg,#7c8b68,#3e4b36)}
+.nav{display:flex;justify-content:space-around;padding:12px 0 2px;border-top:1px solid #ffffff15;color:#aaa;font-size:9px}
+.nav button{border:0;background:none;color:inherit;font-size:9px;cursor:pointer}
+.panel{display:none;flex:1;min-height:0;padding:4px 2px 12px}
+.panel.active{display:flex;flex-direction:column}
+.panel-title{font-size:20px;font-weight:500;margin:8px 0 14px}
+.back{align-self:flex-start;border:0;background:#ffffff12;color:#ddd;border-radius:20px;padding:7px 12px;font-size:10px;margin-bottom:12px;cursor:pointer}
+.entry{display:flex;align-items:center;gap:10px;padding:11px 9px;border-bottom:1px solid #ffffff12;font-size:11px;color:#e5e1eb}
+.entry small{display:block;color:#9d99a7;margin-top:4px;font-size:9px}
+.entry-icon{width:35px;height:35px;border-radius:12px;background:#ffffff14;display:grid;place-items:center}
+.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.photo{aspect-ratio:1;border-radius:11px;background:linear-gradient(135deg,#9d879f,#474158 60%,#252431)}
+.photo:nth-child(2n){background:linear-gradient(135deg,#b4a1a1,#5c4a5a 60%,#282431)}
+.photo:nth-child(3n){background:linear-gradient(135deg,#82999a,#42575c 60%,#222c32)}
+.music-art{height:145px;border-radius:17px;background:linear-gradient(145deg,#8b789e,#3a344b 65%,#171923);display:grid;place-items:center;font-size:45px;margin-bottom:14px}
+.music-name{font-size:14px}.music-artist{font-size:10px;color:#a9a4b3;margin-top:5px}
+.play{margin-top:18px;border:0;border-radius:24px;padding:10px 22px;background:#c2addf;color:#211b2b;font-weight:bold;font-size:11px;cursor:pointer}
+.fold-control{border:1px solid #ffffff30;border-radius:25px;padding:10px 18px;background:#ffffff12;color:#f4effa;font-size:11px;letter-spacing:.4px;cursor:pointer}
+.hint{font-size:10px;color:#9b98a3;text-align:center;line-height:1.5}
+#fold{position:absolute;opacity:0;pointer-events:none}
+.closed-view{display:block}
+.open-view{display:none}
+#fold:checked~.flip .closed-view{display:none}
+#fold:checked~.flip .open-view{display:flex}
+#fold:checked~.flip .phone{border-radius:29px}
+#fold:checked~.flip .hinge{display:none}
+#fold:checked~.flip{height:590px}
+#fold:checked~.flip .screen{inset:7px}
+@media(max-width:360px){.flip{transform:scale(.92);transform-origin:top center;margin-bottom:-45px}}
+</style>
+</head>
+<body>
+<main class="stage">
+<div class="brand">YK · personal device</div>
+<input type="checkbox" id="fold">
+<div class="flip">
+<div class="phone">
+<div class="closed-view outer-screen"><div class="camera"></div><div class="outer-clock">09:28</div><div class="outer-date">MIÉRCOLES · 30 DIC</div><div class="outer-note"><b>YK NOTIFICACIONES</b>Tienes nuevos mensajes.</div><div style="font-size:9px;color:#aaa4b4;letter-spacing:1px">TOCA ABRIR PARA CONTINUAR</div></div>
+<div class="open-view screen">
+<div class="inner-ui">
+<div class="status"><span>09:28 · MIÉ 30 DIC</span><span>5G ▰ ▰</span></div>
+<section class="home panel active" id="home">
+<div class="greeting"><small>MIÉRCOLES, 30 DE DICIEMBRE</small><h1>Hola, YK.</h1></div>
+<div class="widget"><div class="widget-head"><span>Tu teléfono</span><span>DISPOSITIVO</span></div><p>Todo está en orden. Elige una aplicación para explorar.</p></div>
+<div class="apps">
+<button class="app" data-panel="calls"><span class="app-icon">☎</span>Llamadas</button>
+<button class="app" data-panel="messages"><span class="app-icon">✉</span>Mensajes</button>
+<button class="app" data-panel="gallery"><span class="app-icon">▧</span>Galería</button>
+<button class="app" data-panel="contacts"><span class="app-icon">♙</span>Contactos</button>
+<button class="app" data-panel="music"><span class="app-icon">♫</span>Música</button>
+<button class="app" data-panel="notes"><span class="app-icon">▤</span>Notas</button>
+<button class="app" data-panel="calendar"><span class="app-icon">▦</span>Calendario</button>
+<button class="app" data-panel="settings"><span class="app-icon">⚙</span>Ajustes</button>
+</div>
+</section>
+<section class="panel" id="calls"><button class="back" data-home>← Inicio</button><h2 class="panel-title">Llamadas</h2><div class="entry"><span class="entry-icon">↗</span><div>Nombre del contacto<small>Saliente · 10:42 AM</small></div></div><div class="entry"><span class="entry-icon">↙</span><div>Nombre del contacto<small>Entrante · Ayer</small></div></div><div class="entry"><span class="entry-icon">×</span><div>Nombre del contacto<small>Perdida · Lunes</small></div></div></section>
+<section class="panel" id="messages"><button class="back" data-home>← Inicio</button><h2 class="panel-title">Mensajes</h2><div class="entry"><span class="entry-icon">✉</span><div>Contacto uno<small>Tenemos que hablar pronto.</small></div></div><div class="entry"><span class="entry-icon">✉</span><div>Contacto dos<small>Te envío las fotos más tarde.</small></div></div><div class="entry"><span class="entry-icon">✉</span><div>Contacto tres<small>¡Perfecto! Nos vemos.</small></div></div></section>
+<section class="panel" id="gallery"><button class="back" data-home>← Inicio</button><h2 class="panel-title">Galería</h2><div class="photo-grid"><div class="photo"></div><div class="photo"></div><div class="photo"></div><div class="photo"></div><div class="photo"></div><div class="photo"></div><div class="photo"></div><div class="photo"></div><div class="photo"></div></div></section>
+<section class="panel" id="contacts"><button class="back" data-home>← Inicio</button><h2 class="panel-title">Contactos</h2><div class="entry"><span class="entry-icon">♙</span><div>Nombre del contacto<small>Móvil</small></div></div><div class="entry"><span class="entry-icon">♙</span><div>Nombre del contacto<small>Trabajo</small></div></div><div class="entry"><span class="entry-icon">♙</span><div>Nombre del contacto<small>Favorito</small></div></div></section>
+<section class="panel" id="music"><button class="back" data-home>← Inicio</button><h2 class="panel-title">Música</h2><div class="music-art">♫</div><div class="music-name">Título de la canción</div><div class="music-artist">Artista</div><button class="play" type="button">▶ REPRODUCIR</button></section>
+<section class="panel" id="notes"><button class="back" data-home>← Inicio</button><h2 class="panel-title">Notas</h2><div class="entry"><span class="entry-icon">▤</span><div>Lista de pendientes<small>Recordatorios y apuntes</small></div></div><div class="entry"><span class="entry-icon">▤</span><div>Ideas<small>Una nota nueva</small></div></div></section>
+<section class="panel" id="calendar"><button class="back" data-home>← Inicio</button><h2 class="panel-title">Calendario</h2><div class="widget"><div class="widget-head"><span>DICIEMBRE 2026</span><span>MIÉRCOLES</span></div><p style="font-size:28px;color:#e7dff4">30</p><p>Hoy · Sin eventos añadidos</p></div></section>
+<section class="panel" id="settings"><button class="back" data-home>← Inicio</button><h2 class="panel-title">Ajustes</h2><div class="entry"><span class="entry-icon">◐</span><div>Pantalla<small>Brillo y apariencia</small></div></div><div class="entry"><span class="entry-icon">⌁</span><div>Conexiones<small>Wi-Fi, Bluetooth y datos</small></div></div><div class="entry"><span class="entry-icon">♧</span><div>Información del dispositivo<small>YK Flip</small></div></div></section>
+<div class="nav"><button data-home>⌂ Inicio</button><button data-panel="gallery">▧ Galería</button><button data-panel="settings">⚙ Ajustes</button></div>
+</div></div>
+<div class="hinge"></div>
+</div>
+<label class="fold-control" for="fold"><span class="closed-view">⌄ Abrir teléfono</span><span class="open-view">⌃ Cerrar teléfono</span></label>
+<p class="hint">YK · Interfaz de demostración<br>Los nombres, imágenes y contenidos son editables.</p>
+</main>
+<script>
+const panels=[...document.querySelectorAll('.panel')];
+function showPanel(id){panels.forEach(p=>p.classList.toggle('active',p.id===id));}
+document.querySelectorAll('[data-panel]').forEach(btn=>btn.addEventListener('click',()=>showPanel(btn.dataset.panel)));
+document.querySelectorAll('[data-home]').forEach(btn=>btn.addEventListener('click',()=>showPanel('home')));
+document.querySelector('label.fold-control').addEventListener('click',()=>{if(!document.getElementById('fold').checked)showPanel('home');});
+</script>
+</body>
+</html>
