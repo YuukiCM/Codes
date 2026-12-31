@@ -1849,3 +1849,16 @@
 .duo-track-select{display:inline-block;color:#1db954;font-size:9px;font-weight:700;cursor:pointer;margin-top:3px}
 .duo-track-select:hover{text-decoration:underline}
 .duo-track audio{max-width:100%;display:block}
+
+/* DUO PHONE — playlist audio layout and active song */
+.duo-sp-meta .duo-song-choice{display:none}
+#trk-1:checked~.duo-device .duo-sp-meta .song-choice-1,
+#trk-2:checked~.duo-device .duo-sp-meta .song-choice-2,
+#trk-3:checked~.duo-device .duo-sp-meta .song-choice-3,
+#trk-4:checked~.duo-device .duo-sp-meta .song-choice-4,
+#trk-5:checked~.duo-device .duo-sp-meta .song-choice-5{display:block}
+.duo-playlist .duo-track{display:flex;flex-direction:column;align-items:stretch;gap:7px}
+.duo-playlist .duo-track audio{display:block;width:100%;max-width:100%;height:32px;min-width:0}
+.duo-playlist .duo-track-info{display:block;width:100%}
+.duo-playlist .duo-track-dur{align-self:flex-end;margin-top:-19px}
+.duo-playlist .duo-track-select{cursor:pointer}
