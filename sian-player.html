@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;font-family:Arial,sans-serif;background:#17191c;color:#f5f5f7}
+.player{height:100%;min-height:300px;padding:12px;background:linear-gradient(180deg,#24262a 0%,#191b1f 52%,#111214 100%);display:flex;flex-direction:column;gap:9px}
+.now{display:flex;align-items:center;gap:10px;background:#202327;border:1px solid #ffffff12;border-radius:16px;padding:10px}
+.cover{width:58px;height:58px;object-fit:cover;border-radius:9px;flex-shrink:0}
+.meta{min-width:0}.badge{font-size:9px;font-weight:700;color:#b8a4e8;letter-spacing:.6px}.title{font-size:14px;font-weight:700;color:#fff;margin:4px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.artist{font-size:11px;color:#b7b7bd}
+audio{width:100%;height:34px;display:block;accent-color:#b8a4e8}
+.times{display:flex;justify-content:space-between;font-size:9px;color:#aaaab2}
+.list{overflow-y:auto;min-height:0;display:flex;flex-direction:column;gap:6px}
+.track{display:flex;align-items:center;gap:9px;padding:9px;border-radius:10px;background:#202327;border:1px solid #ffffff0d;cursor:pointer}
+.track.active{background:#b8a4e825;border-color:#b8a4e8}
+.num{font-size:10px;color:#b8a4e8;width:14px;flex-shrink:0}.tracktext{min-width:0;flex:1}.tracktitle{font-size:11px;font-weight:700;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.trackartist{font-size:9px;color:#999;margin-top:3px}.trackdur{font-size:9px;color:#b8a4e8}
+</style>
+</head>
+<body>
+<div class="player">
+ <div class="now"><img class="cover" src="https://i.pinimg.com/736x/17/98/28/17982818c4f8dbf83d42ada489951eb1.jpg" alt="Sian"><div class="meta"><div class="badge">PLAYING NOW</div><div class="title" id="song-title">number one girl</div><div class="artist" id="song-artist">Sian</div></div></div>
+ <audio id="audio" controls preload="metadata"></audio>
+ <div class="times"><span id="elapsed">0:00</span><span id="total">0:00</span></div>
+ <div class="list" id="playlist">
+  <div class="track active" data-index="0"><span class="num">01</span><div class="tracktext"><div class="tracktitle">number one girl</div><div class="trackartist">Sian</div></div><span class="trackdur">3:36</span></div>
+  <div class="track" data-index="1"><span class="num">02</span><div class="tracktext"><div class="tracktitle">toxic till the end</div><div class="trackartist">Sian</div></div><span class="trackdur">2:36</span></div>
+  <div class="track" data-index="2"><span class="num">03</span><div class="tracktext"><div class="tracktitle">On The Ground</div><div class="trackartist">Sian</div></div><span class="trackdur">2:50</span></div>
+  <div class="track" data-index="3"><span class="num">04</span><div class="tracktext"><div class="tracktitle">Gone</div><div class="trackartist">Sian</div></div><span class="trackdur">3:27</span></div>
+ </div>
+</div>
+<script>
+(function(){
+ const songs=[
+  {title:'number one girl',artist:'Sian',src:'https://raw.githubusercontent.com/YuukiCM/Codes/main/musica/Sian-Numberonegirl.mp3'},
+  {title:'toxic till the end',artist:'Sian',src:'https://raw.githubusercontent.com/YuukiCM/Codes/main/musica/Sian-Toxictilltheend.mp3'},
+  {title:'On The Ground',artist:'Sian',src:'https://raw.githubusercontent.com/YuukiCM/Codes/main/musica/Sian-OnTheGround.mp3'},
+  {title:'Gone',artist:'Sian',src:'https://raw.githubusercontent.com/YuukiCM/Codes/main/musica/Sian-Gone.mp3'}
+ ];
+ const audio=document.getElementById('audio'),title=document.getElementById('song-title'),artist=document.getElementById('song-artist'),elapsed=document.getElementById('elapsed'),total=document.getElementById('total'),rows=[...document.querySelectorAll('.track')];
+ let current=0;
+ const fmt=n=>{if(!Number.isFinite(n))return'0:00';return Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0')};
+ function choose(i,play){current=i;const s=songs[i];title.textContent=s.title;artist.textContent=s.artist;audio.src=s.src;audio.load();rows.forEach((r,j)=>r.classList.toggle('active',j===i));elapsed.textContent='0:00';total.textContent='0:00';if(play)audio.play().catch(()=>{});}
+ rows.forEach((r,i)=>r.addEventListener('click',()=>choose(i,true)));
+ audio.addEventListener('loadedmetadata',()=>total.textContent=fmt(audio.duration));
+ audio.addEventListener('timeupdate',()=>elapsed.textContent=fmt(audio.currentTime));
+ audio.addEventListener('ended',()=>choose((current+1)%songs.length,true));
+ choose(0,false);
+})();
+</script>
+</body></html>
