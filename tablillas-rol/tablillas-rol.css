@@ -2386,3 +2386,19 @@
 .ykflip .yk-switch input:checked+i{background:#9a82b8}
 .ykflip .yk-switch input:checked+i:after{transform:translateX(15px)}
 .ykflip .yk-setting-value{font-size:9px;color:#bdb4c5}
+
+/* YK FLIP — calendar month controls and day selection */
+.ykflip .yk-calendar-month-input,.ykflip .yk-calendar-day-input{position:absolute!important;opacity:0!important;pointer-events:none!important;width:1px!important;height:1px!important}
+.ykflip .yk-calendar-content .yk-month{display:none}
+.ykflip #yk-month-jan:checked~.yk-calendar-content #ykcal-jan,.ykflip #yk-month-feb:checked~.yk-calendar-content #ykcal-feb,.ykflip #yk-month-mar:checked~.yk-calendar-content #ykcal-mar,.ykflip #yk-month-apr:checked~.yk-calendar-content #ykcal-apr,.ykflip #yk-month-may:checked~.yk-calendar-content #ykcal-may,.ykflip #yk-month-jun:checked~.yk-calendar-content #ykcal-jun,.ykflip #yk-month-jul:checked~.yk-calendar-content #ykcal-jul,.ykflip #yk-month-aug:checked~.yk-calendar-content #ykcal-aug,.ykflip #yk-month-sep:checked~.yk-calendar-content #ykcal-sep,.ykflip #yk-month-oct:checked~.yk-calendar-content #ykcal-oct,.ykflip #yk-month-nov:checked~.yk-calendar-content #ykcal-nov,.ykflip #yk-month-dec:checked~.yk-calendar-content #ykcal-dec{display:block}
+.ykflip .yk-calendar-grid label{display:grid;place-items:center;min-height:25px;border-radius:7px;cursor:pointer}
+.ykflip .yk-calendar-grid label:hover{background:#ffffff20}
+.ykflip .yk-calendar-grid label.event-day{background:#a98bc944;color:#fff}
+.ykflip .yk-calendar-grid .day{display:grid;place-items:center}
+.ykflip .yk-calendar-grid label:has(input:checked){background:#a98bc9;color:#fff}
+.ykflip .yk-calendar-content .yk-day-events{display:none;margin-top:10px}
+.ykflip .yk-calendar-content .yk-month:has(.yk-calendar-grid label input:checked) .yk-day-events{display:block}
+.ykflip .yk-calendar-content .yk-day-events .yk-event{display:none}
+.ykflip .yk-calendar-content .yk-day-events .yk-event:target{display:block}
+.ykflip .yk-settings-toggle{accent-color:#9a82b8}
+.ykflip .yk-setting-row:has(.yk-settings-toggle:checked) .yk-setting-value{color:#c9b2e4}
