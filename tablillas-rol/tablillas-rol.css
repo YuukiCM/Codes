@@ -2426,3 +2426,7 @@
 .ykflip .yk-open .yk-lower .yk-display{padding:8px 18px 20px!important}
 .ykflip .yk-open .yk-upper .yk-apps{margin-top:10px!important}
 .ykflip .yk-open .yk-lower .yk-apps{margin-top:12px!important;transform:none!important}
+
+/* YK FLIP — place the first app group above the second app group */
+.ykflip .yk-open .yk-upper{top:50%!important;z-index:3!important}
+.ykflip .yk-open .yk-lower{top:0!important;z-index:2!important}
