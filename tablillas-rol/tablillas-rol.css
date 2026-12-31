@@ -2353,3 +2353,10 @@
 .ykflip .yk-event span{display:block;font-size:8px;color:#bcb5c7;margin-top:4px}
 .ykflip .yk-setting-row{display:flex;align-items:center;justify-content:space-between;padding:12px 2px;border-bottom:1px solid #ffffff16;color:#f5f1f8;font-size:9px}
 .ykflip .yk-setting-row span:last-child{color:#aaa4b5}
+
+
+/* YK Z FLIP — personalized YouTube home widget */
+.ykflip .yk-open .yk-widget{display:block;position:relative;text-decoration:none;cursor:pointer;color:#302538!important}
+.ykflip .yk-open .yk-widget:after{display:none}
+.ykflip .yk-open .yk-widget .yk-video-thumb{position:absolute;top:8px;right:8px;bottom:8px;width:42%;border-radius:14px;background:center/cover no-repeat}
+.ykflip .yk-open .yk-widget .yk-video-thumb:after{content:"▶";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#0009;color:#fff;border-radius:50%;padding:9px 12px;font-size:13px}
