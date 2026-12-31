@@ -2166,3 +2166,25 @@
     pointer-events:none;
 }
 .ykflip .yk-open .yk-panel{z-index:8}
+
+
+/* YK Z FLIP — cover screen widgets */
+.ykflip .yk-closed .yk-cover{
+    padding:16px 15px 58px;
+    align-items:stretch;
+    justify-content:flex-start;
+    gap:9px;
+    text-align:left;
+}
+.ykflip .yk-cover-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.ykflip .yk-cover-clock{font-size:39px;line-height:1;font-weight:300;letter-spacing:-2px;color:#fff}
+.ykflip .yk-cover-weather{font-size:9px;color:#e7e0ed;text-align:right;padding-top:4px;white-space:nowrap}
+.ykflip .yk-cover-date{font-size:7px;letter-spacing:1px;color:#c8c1d1;margin-top:4px}
+.ykflip .yk-cover-notice{padding:9px 10px;border-radius:12px;background:#ffffff17;color:#f6f1fa;font-size:8px;line-height:1.4;box-shadow:inset 0 1px #ffffff10}
+.ykflip .yk-cover-notice b{display:block;font-size:8px;letter-spacing:.5px;margin-bottom:3px;color:#d9c8f0}
+.ykflip .yk-cover-tools{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:1px;max-width:190px}
+.ykflip .yk-cover-tool{height:27px;border-radius:9px;background:#ffffff18;display:grid;place-items:center;color:#f6f1fa;font-size:12px;border:1px solid #ffffff12}
+.ykflip .yk-cover-music{display:flex;align-items:center;gap:7px;padding:7px 8px;border-radius:10px;background:#ffffff12;color:#eee;font-size:7px;max-width:190px}
+.ykflip .yk-cover-music .disc{width:20px;height:20px;flex:0 0 20px;border-radius:6px;background:linear-gradient(135deg,#9a83b7,#44384f);display:grid;place-items:center;font-size:10px}
+.ykflip .yk-cover-music strong{display:block;font-size:8px;margin-bottom:2px}
+.ykflip .yk-cover-music span{color:#c7bfce}
