@@ -2415,3 +2415,14 @@
 .ykflip .yk-open .yk-lower .yk-apps{transform:translateY(22px)!important}
 .ykflip .yk-open .yk-upper .yk-apps{position:relative;z-index:4}
 .ykflip .yk-open .yk-lower .yk-apps{position:relative;z-index:3}
+
+/* YK FLIP — restore correct upper/lower screen halves */
+.ykflip .yk-open{position:relative!important;overflow:hidden!important}
+.ykflip .yk-open .yk-half{position:absolute!important;left:0!important;width:100%!important;height:50%!important;min-height:0!important;transform:none!important;overflow:visible!important}
+.ykflip .yk-open .yk-upper{top:0!important;bottom:auto!important;z-index:2!important}
+.ykflip .yk-open .yk-lower{top:50%!important;bottom:auto!important;z-index:3!important;pointer-events:auto!important}
+.ykflip .yk-open .yk-half .yk-display{position:relative!important;inset:auto!important;width:100%!important;height:100%!important;min-height:0!important;overflow:visible!important}
+.ykflip .yk-open .yk-upper .yk-display{padding:23px 18px 8px!important}
+.ykflip .yk-open .yk-lower .yk-display{padding:8px 18px 20px!important}
+.ykflip .yk-open .yk-upper .yk-apps{margin-top:10px!important}
+.ykflip .yk-open .yk-lower .yk-apps{margin-top:12px!important;transform:none!important}
