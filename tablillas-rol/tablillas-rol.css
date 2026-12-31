@@ -2040,3 +2040,12 @@
     transform:none;
     z-index:4;
 }
+
+
+/* YK Z FLIP — tap device to fold/unfold */
+.ykflip .yk-controls{display:none!important}
+.ykflip .yk-closed,.ykflip .yk-open{cursor:pointer}
+.ykflip .yk-tap-open{position:absolute;inset:0;z-index:8;display:block;cursor:pointer}
+.ykflip .yk-tap-close{position:absolute;top:0;left:0;right:0;height:12px;z-index:10;display:block;cursor:pointer}
+.ykflip #ykfold:checked~.yk-stage .yk-closed .yk-tap-open{display:none}
+.ykflip #ykfold:not(:checked)~.yk-stage .yk-open .yk-tap-close{display:none}
