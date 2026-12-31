@@ -2365,3 +2365,24 @@
 .ykflip .yk-open .yk-widget{padding:0!important;height:112px;min-height:112px!important;background:transparent!important;overflow:hidden;border-radius:19px}
 .ykflip .yk-open .yk-widget iframe{display:block;width:100%;height:112px;border:0;border-radius:19px}
 .ykflip .yk-open .yk-widget .yk-video-thumb{display:none!important}
+
+/* YK FLIP — interactive calendar and settings */
+.ykflip .yk-calendar-nav{display:flex;align-items:center;justify-content:space-between;gap:5px;margin:8px 0}
+.ykflip .yk-calendar-nav label{cursor:pointer;padding:5px 8px;border-radius:8px;background:#ffffff16;color:inherit;font-size:11px}
+.ykflip .yk-month{display:none}
+.ykflip #yk-month-jan:checked~.yk-calendar-content #ykcal-jan,.ykflip #yk-month-feb:checked~.yk-calendar-content #ykcal-feb,.ykflip #yk-month-mar:checked~.yk-calendar-content #ykcal-mar,.ykflip #yk-month-apr:checked~.yk-calendar-content #ykcal-apr,.ykflip #yk-month-may:checked~.yk-calendar-content #ykcal-may,.ykflip #yk-month-jun:checked~.yk-calendar-content #ykcal-jun,.ykflip #yk-month-jul:checked~.yk-calendar-content #ykcal-jul,.ykflip #yk-month-aug:checked~.yk-calendar-content #ykcal-aug,.ykflip #yk-month-sep:checked~.yk-calendar-content #ykcal-sep,.ykflip #yk-month-oct:checked~.yk-calendar-content #ykcal-oct,.ykflip #yk-month-nov:checked~.yk-calendar-content #ykcal-nov,.ykflip #yk-month-dec:checked~.yk-calendar-content #ykcal-dec{display:block}
+.ykflip .yk-month-pick{display:none}
+.ykflip .yk-calendar-grid label{display:grid;place-items:center;min-height:25px;border-radius:7px;cursor:pointer}
+.ykflip .yk-calendar-grid label:hover{background:#ffffff20}
+.ykflip .yk-calendar-grid label.event-day{background:#a98bc944;color:#fff}
+.ykflip .yk-day-events{display:none;margin-top:10px}
+.ykflip .yk-day-events:target{display:block}
+.ykflip .yk-event-link{display:block;padding:7px 9px;margin:5px 0;border-radius:9px;background:#ffffff12;color:inherit;text-decoration:none;font-size:10px}
+.ykflip .yk-setting-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 2px;border-bottom:1px solid #ffffff18;font-size:11px}
+.ykflip .yk-switch{position:relative;display:inline-block;width:34px;height:19px;flex:0 0 34px}
+.ykflip .yk-switch input{position:absolute;opacity:0;width:1px;height:1px}
+.ykflip .yk-switch i{display:block;width:34px;height:19px;border-radius:20px;background:#777;transition:.2s}
+.ykflip .yk-switch i:after{content:"";display:block;width:15px;height:15px;margin:2px;border-radius:50%;background:#fff;transition:.2s}
+.ykflip .yk-switch input:checked+i{background:#9a82b8}
+.ykflip .yk-switch input:checked+i:after{transform:translateX(15px)}
+.ykflip .yk-setting-value{font-size:9px;color:#bdb4c5}
