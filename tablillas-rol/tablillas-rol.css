@@ -1862,3 +1862,18 @@
 .duo-playlist .duo-track-info{display:block;width:100%}
 .duo-playlist .duo-track-dur{align-self:flex-end;margin-top:-19px}
 .duo-playlist .duo-track-select{cursor:pointer}
+
+/* DUO PHONE — square gallery images */
+.duo-wrapper .gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:6px;
+}
+.duo-wrapper .gallery-grid img{
+    width:100%;
+    aspect-ratio:1 / 1;
+    height:auto;
+    object-fit:cover;
+    display:block;
+    border-radius:5px;
+}
