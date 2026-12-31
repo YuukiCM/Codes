@@ -2188,3 +2188,20 @@
 .ykflip .yk-cover-music .disc{width:20px;height:20px;flex:0 0 20px;border-radius:6px;background:linear-gradient(135deg,#9a83b7,#44384f);display:grid;place-items:center;font-size:10px}
 .ykflip .yk-cover-music strong{display:block;font-size:8px;margin-bottom:2px}
 .ykflip .yk-cover-music span{color:#c7bfce}
+
+
+/* YK Z FLIP — close by tapping the home-circle area */
+.ykflip .yk-open .yk-tap-close{
+    position:absolute;
+    z-index:12;
+    left:50%;
+    top:auto;
+    right:auto;
+    bottom:5px;
+    transform:translateX(-50%);
+    width:38px;
+    height:38px;
+    border-radius:50%;
+    cursor:pointer;
+    background:transparent;
+}
