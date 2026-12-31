@@ -2255,3 +2255,20 @@
     padding:7px 12px;
     background:#ffffff20;
 }
+
+
+/* YK Z FLIP — contacts directory and contact cards */
+.ykflip .yk-contact-search{width:100%;border:1px solid #ffffff20;border-radius:12px;background:#ffffff12;color:#fff;padding:9px 11px;font-size:9px;margin:5px 0 12px}
+.ykflip .yk-contact-row{display:flex;align-items:center;gap:10px;padding:9px 2px;border-bottom:1px solid #ffffff14;color:#f5f1f8;text-decoration:none;cursor:pointer}
+.ykflip .yk-contact-avatar{width:36px;height:36px;flex:0 0 36px;border-radius:50%;overflow:hidden;background:linear-gradient(145deg,#a58fb6,#51435e);display:grid;place-items:center;font-size:13px;color:#fff}
+.ykflip .yk-contact-avatar img{width:100%;height:100%;object-fit:cover}
+.ykflip .yk-contact-name{font-size:10px;font-weight:600}
+.ykflip .yk-contact-sub{font-size:8px;color:#aaa4b5;margin-top:3px}
+.ykflip .yk-contact-detail{display:none;position:absolute;z-index:22;inset:0;background:linear-gradient(155deg,#332c40,#11131b);padding:20px 16px;text-align:center}
+.ykflip .yk-contact-detail:target{display:block}
+.ykflip .yk-detail-avatar{width:82px;height:82px;border-radius:50%;overflow:hidden;margin:25px auto 12px;background:linear-gradient(145deg,#a58fb6,#51435e);display:grid;place-items:center;font-size:26px}
+.ykflip .yk-detail-avatar img{width:100%;height:100%;object-fit:cover}
+.ykflip .yk-detail-name{font-size:17px;margin:8px 0 4px}
+.ykflip .yk-detail-number{font-size:9px;color:#bcb5c7;margin-bottom:20px}
+.ykflip .yk-detail-actions{display:flex;justify-content:center;gap:10px}
+.ykflip .yk-detail-actions a{padding:9px 13px;border-radius:20px;background:#ffffff16;color:#fff;text-decoration:none;font-size:9px}
