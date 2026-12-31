@@ -2075,3 +2075,94 @@
 .ykflip .yk-open .yk-app{font-size:9px;gap:6px}
 .ykflip .yk-open .yk-welcome{font-size:25px;margin:13px 0}
 .ykflip .yk-open .yk-widget{padding:12px;font-size:10px;margin:12px 0}
+
+
+/* YK Z FLIP — One UI inspired inner home */
+.ykflip .yk-open{
+    height:455px;
+    border-radius:29px;
+    background:
+      radial-gradient(ellipse at 75% 5%,rgba(173,126,185,.32),transparent 40%),
+      linear-gradient(160deg,#292438 0%,#171722 58%,#101116 100%);
+}
+.ykflip .yk-open .yk-half{
+    top:0!important;
+    height:100%!important;
+    width:100%;
+    border:0!important;
+    border-radius:0!important;
+    background:transparent!important;
+    box-shadow:none!important;
+    overflow:visible;
+}
+.ykflip .yk-open .yk-upper{z-index:2}
+.ykflip .yk-open .yk-lower{z-index:3;pointer-events:none}
+.ykflip .yk-open .yk-display{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    padding:20px 18px 18px;
+    border-radius:0;
+    background:transparent!important;
+    overflow:visible;
+}
+.ykflip .yk-open .yk-upper .yk-display{padding-top:23px}
+.ykflip .yk-open .yk-lower .yk-display{padding:0}
+.ykflip .yk-open .yk-upper .yk-status{font-size:9px;padding:2px 2px 17px}
+.ykflip .yk-open .yk-small{font-size:8px;letter-spacing:1.2px;color:#d2c9d9}
+.ykflip .yk-open .yk-welcome{font-size:25px;font-weight:500;margin:14px 0 13px}
+.ykflip .yk-open .yk-widget{
+    position:relative;
+    min-height:112px;
+    padding:17px 46% 16px 14px;
+    border-radius:19px;
+    background:linear-gradient(135deg,#f1ddec,#d8c9e7);
+    color:#302538;
+    font-size:10px;
+    line-height:1.5;
+    margin:0 0 19px;
+    overflow:hidden;
+}
+.ykflip .yk-open .yk-widget:after{
+    content:"";
+    position:absolute;
+    top:8px;
+    right:8px;
+    bottom:8px;
+    width:42%;
+    border-radius:14px;
+    background:
+      linear-gradient(145deg,rgba(36,47,60,.05),rgba(15,19,30,.18)),
+      url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500&h=500&fit=crop") center/cover;
+}
+.ykflip .yk-open .yk-apps{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 7px}
+.ykflip .yk-open .yk-upper .yk-apps{margin-top:0}
+.ykflip .yk-open .yk-upper .yk-icon,
+.ykflip .yk-open .yk-lower .yk-icon{
+    width:43px;height:43px;border-radius:14px;
+    background:linear-gradient(145deg,#81718f,#44374f);
+    box-shadow:0 4px 9px #0003,inset 0 1px #ffffff30;
+    font-size:19px;
+}
+.ykflip .yk-open .yk-app{font-size:9px;gap:6px;color:#f5f1f8;pointer-events:auto}
+.ykflip .yk-open .yk-lower .yk-apps{
+    position:absolute;
+    left:18px;right:18px;
+    bottom:57px;
+    margin:0;
+}
+.ykflip .yk-open .yk-lower .yk-icon{background:linear-gradient(145deg,#6f8d8b,#344c50)}
+.ykflip .yk-open:after{
+    content:"☰       ◯       ‹";
+    position:absolute;
+    bottom:13px;left:0;right:0;
+    text-align:center;
+    color:#d7d0dc;
+    font-size:13px;
+    letter-spacing:25px;
+    padding-left:25px;
+    z-index:5;
+    pointer-events:none;
+}
+.ykflip .yk-open .yk-panel{z-index:8}
