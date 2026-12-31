@@ -1817,3 +1817,9 @@
 .call-row{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#ffffff0d;padding:9px 10px;border-radius:12px;margin-bottom:8px}.call-main{display:flex;align-items:center;gap:10px;min-width:0}.avatar-icon{width:38px;height:38px;border-radius:50%;background:#ffffff1a;border:1.5px solid #ffffff29;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}.call-meta{min-width:0}.call-meta strong{display:block;font-size:12px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.call-type{font-size:10px;display:block}.call-in{color:#30d158}.call-out{color:#64d2ff}.call-missed{color:#ff453a}.call-time{font-size:10px;color:#9a9aa3;white-space:nowrap;text-align:right}
 .gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start}.gallery-grid img{width:100%;height:auto;object-fit:contain;border-radius:10px;display:block;background:#ffffff0a}
 .contact-card{display:flex;align-items:center;gap:10px;background:#ffffff0d;padding:8px 10px;border-radius:12px;margin-bottom:8px}.contact-info{font-size:11px}.contact-info strong{display:block;font-size:12px;color:#fff}.contact-info span{color:#8e8e93;font-size:10px}
+
+
+/* DUO PHONE — cover image configurable from HTML */
+.duo-device .duo-cover{
+  background-image:linear-gradient(180deg,rgba(14,16,24,.35),rgba(14,16,24,.18) 48%,rgba(10,12,18,.86)),var(--duo-cover,url('URL_PORTADA'));
+}
