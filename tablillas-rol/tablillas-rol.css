@@ -1823,3 +1823,6 @@
 .duo-device .duo-cover{
   background-image:linear-gradient(180deg,rgba(14,16,24,.35),rgba(14,16,24,.18) 48%,rgba(10,12,18,.86)),var(--duo-cover,url('URL_PORTADA'));
 }
+
+/* DUO PHONE — contact and call avatar photos */
+.duo-wrapper .avatar-icon img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%;}
