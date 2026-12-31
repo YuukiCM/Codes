@@ -2435,3 +2435,8 @@
 .ykflip .yk-open .yk-lower .yk-display{height:100%!important}
 .ykflip .yk-open .yk-upper .yk-apps{margin-top:10px!important}
 .ykflip .yk-open .yk-lower .yk-apps{margin-top:8px!important}
+
+/* YK FLIP — anchor app rows inside their own screen sections */
+.ykflip .yk-open .yk-upper .yk-display,.ykflip .yk-open .yk-lower .yk-display{position:relative!important}
+.ykflip .yk-open .yk-upper .yk-apps{position:absolute!important;left:18px!important;right:18px!important;bottom:14px!important;margin:0!important;padding:0!important;transform:none!important}
+.ykflip .yk-open .yk-lower .yk-apps{position:absolute!important;left:18px!important;right:18px!important;top:14px!important;margin:0!important;padding:0!important;transform:none!important}
