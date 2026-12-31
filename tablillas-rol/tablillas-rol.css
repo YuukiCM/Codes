@@ -2049,3 +2049,29 @@
 .ykflip .yk-tap-close{position:absolute;top:0;left:0;right:0;height:12px;z-index:10;display:block;cursor:pointer}
 .ykflip #ykfold:checked~.yk-stage .yk-closed .yk-tap-open{display:none}
 .ykflip #ykfold:not(:checked)~.yk-stage .yk-open .yk-tap-close{display:none}
+
+
+/* YK Z FLIP — unified home screen layout */
+.ykflip .yk-open{
+    background:radial-gradient(circle at 78% 8%,#4a3b5d 0,transparent 34%),linear-gradient(160deg,#252333,#10131b 72%);
+}
+.ykflip .yk-open .yk-half{
+    background:transparent!important;
+    border:0!important;
+    box-shadow:none!important;
+}
+.ykflip .yk-open .yk-upper,
+.ykflip .yk-open .yk-lower{
+    border-radius:0!important;
+}
+.ykflip .yk-open .yk-display{
+    background:transparent!important;
+}
+.ykflip .yk-open .yk-lower .yk-status{display:none}
+.ykflip .yk-open .yk-upper .yk-display{padding:23px 18px 8px}
+.ykflip .yk-open .yk-lower .yk-display{padding:8px 18px 20px}
+.ykflip .yk-open .yk-apps{gap:17px 8px}
+.ykflip .yk-open .yk-icon{width:42px;height:42px;border-radius:14px;font-size:19px}
+.ykflip .yk-open .yk-app{font-size:9px;gap:6px}
+.ykflip .yk-open .yk-welcome{font-size:25px;margin:13px 0}
+.ykflip .yk-open .yk-widget{padding:12px;font-size:10px;margin:12px 0}
