@@ -2272,3 +2272,22 @@
 .ykflip .yk-detail-number{font-size:9px;color:#bcb5c7;margin-bottom:20px}
 .ykflip .yk-detail-actions{display:flex;justify-content:center;gap:10px}
 .ykflip .yk-detail-actions a{padding:9px 13px;border-radius:20px;background:#ffffff16;color:#fff;text-decoration:none;font-size:9px}
+
+
+/* YK Z FLIP — keep labels visible on both app rows */
+.ykflip .yk-open .yk-apps{align-items:start}
+.ykflip .yk-open .yk-upper .yk-app,
+.ykflip .yk-open .yk-lower .yk-app{
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:center!important;
+    justify-content:flex-start!important;
+    min-width:0;
+    min-height:66px;
+    line-height:1.2;
+    white-space:nowrap;
+    overflow:visible;
+}
+.ykflip .yk-open .yk-upper .yk-app{color:#f5f1f8!important}
+.ykflip .yk-open .yk-upper .yk-app .yk-icon,
+.ykflip .yk-open .yk-lower .yk-app .yk-icon{flex:0 0 43px}
