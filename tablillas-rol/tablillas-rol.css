@@ -2402,3 +2402,11 @@
 .ykflip .yk-calendar-content .yk-day-events .yk-event:target{display:block}
 .ykflip .yk-settings-toggle{accent-color:#9a82b8}
 .ykflip .yk-setting-row:has(.yk-settings-toggle:checked) .yk-setting-value{color:#c9b2e4}
+
+/* YK FLIP — prevent app labels from colliding across the fold */
+.ykflip .yk-open .yk-apps{row-gap:16px!important;column-gap:5px!important;align-items:start!important}
+.ykflip .yk-open .yk-app{position:relative;z-index:2;display:flex!important;min-height:70px!important;height:auto!important;line-height:1.25!important;gap:5px!important;white-space:normal!important;text-align:center!important;overflow:visible!important;font-size:8px!important}
+.ykflip .yk-open .yk-app .yk-icon{display:grid;flex:0 0 43px!important;width:43px!important;height:43px!important;margin:0 auto 1px!important}
+.ykflip .yk-open .yk-upper .yk-apps{padding-bottom:8px!important}
+.ykflip .yk-open .yk-lower .yk-apps{padding-top:8px!important}
+.ykflip .yk-open .yk-widget .yk-video-link{display:block;color:inherit;text-decoration:none;font-size:9px;overflow-wrap:anywhere}
