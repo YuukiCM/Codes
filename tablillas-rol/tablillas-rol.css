@@ -2291,3 +2291,38 @@
 .ykflip .yk-open .yk-upper .yk-app{color:#f5f1f8!important}
 .ykflip .yk-open .yk-upper .yk-app .yk-icon,
 .ykflip .yk-open .yk-lower .yk-app .yk-icon{flex:0 0 43px}
+
+
+/* YK Z FLIP — connected contacts, messages and call history */
+.ykflip .yk-panel h3{margin:8px 0 12px;font-size:17px;font-weight:500;color:#fff}
+.ykflip .yk-panel .yk-back-home{display:inline-block;color:#d9cde2;text-decoration:none;font-size:9px;margin-bottom:8px}
+.ykflip .yk-panel .yk-contact-row{width:100%;box-sizing:border-box}
+.ykflip .yk-contact-row>span:last-child{display:flex;flex-direction:column;gap:3px;text-align:left}
+.ykflip .yk-contact-detail .yk-back-home{position:absolute;top:20px;left:18px}
+.ykflip .yk-panel .yk-search-wrap{position:relative}
+.ykflip .yk-panel .yk-contact-search{box-sizing:border-box;outline:0;color:#fff}
+.ykflip .yk-panel .yk-contact-search::placeholder{color:#bcb5c7}
+.ykflip .yk-call-row,.ykflip .yk-message-row{display:flex;align-items:center;gap:9px;padding:9px 2px;border-bottom:1px solid #ffffff14;text-decoration:none;color:#f5f1f8}
+.ykflip .yk-call-row .yk-contact-avatar,.ykflip .yk-message-row .yk-contact-avatar{width:35px;height:35px;flex-basis:35px}
+.ykflip .yk-call-info,.ykflip .yk-message-info{min-width:0;flex:1;text-align:left}
+.ykflip .yk-call-name,.ykflip .yk-message-name{font-size:10px;font-weight:600;display:block}
+.ykflip .yk-call-meta,.ykflip .yk-message-preview{font-size:8px;color:#aaa4b5;display:block;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ykflip .yk-call-type{font-size:8px;color:#c9b8d7;white-space:nowrap}
+.ykflip .yk-call-type.missed{color:#ef929c}
+.ykflip .yk-message-time{font-size:7px;color:#aaa4b5;white-space:nowrap;align-self:flex-start;padding-top:3px}
+.ykflip .yk-chat-screen{display:none;position:absolute;z-index:21;inset:0;padding:18px 14px 16px;background:linear-gradient(160deg,#292638,#11131b);text-align:left}
+.ykflip .yk-chat-screen:target{display:flex;flex-direction:column}
+.ykflip .yk-chat-head{display:flex;align-items:center;gap:9px;padding-bottom:12px;border-bottom:1px solid #ffffff18}
+.ykflip .yk-chat-head a{color:#ddd;text-decoration:none;font-size:9px}
+.ykflip .yk-chat-head .yk-contact-avatar{width:34px;height:34px;flex-basis:34px}
+.ykflip .yk-chat-head strong{font-size:11px;color:#fff}
+.ykflip .yk-chat-body{display:flex;flex-direction:column;gap:8px;padding:14px 2px;overflow:auto;flex:1}
+.ykflip .yk-bubble{max-width:78%;padding:9px 11px;border-radius:13px;font-size:9px;line-height:1.45;color:#2d2632;background:#e8dced;align-self:flex-start}
+.ykflip .yk-bubble.mine{background:#78648d;color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.ykflip .yk-bubble:not(.mine){border-bottom-left-radius:4px}
+.ykflip .yk-chat-stamp{font-size:7px;color:#b8afc1;margin-top:3px;text-align:right}
+.ykflip .yk-chat-compose{display:flex;gap:7px;align-items:center;border:1px solid #ffffff20;border-radius:18px;padding:8px 10px;color:#aaa4b5;font-size:8px}
+.ykflip .yk-chat-compose span{flex:1}
+.ykflip .yk-chat-compose b{color:#d9c5e9;font-size:12px}
+.ykflip .yk-detail-actions a{display:inline-block}
+.ykflip .yk-call-row:active,.ykflip .yk-message-row:active,.ykflip .yk-contact-row:active{background:#ffffff0c}
