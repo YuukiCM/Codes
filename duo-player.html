@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;font-family:Arial,sans-serif;background:#101116;color:#f5f5f7}
+.player{height:100%;min-height:300px;padding:12px;background:linear-gradient(180deg,#12241a,#121318 42%,#101116);display:flex;flex-direction:column;gap:9px}
+.now{display:flex;align-items:center;gap:10px;background:#0f1116;border:1px solid #ffffff14;border-radius:16px;padding:10px}
+.cover{width:58px;height:58px;object-fit:cover;border-radius:9px;flex-shrink:0}
+.meta{min-width:0}.badge{font-size:9px;font-weight:700;color:#1db954;letter-spacing:.6px}.title{font-size:14px;font-weight:700;color:#fff;margin:4px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.artist{font-size:11px;color:#a1a1aa}
+audio{width:100%;height:34px;display:block;accent-color:#1db954}
+.times{display:flex;justify-content:space-between;font-size:9px;color:#999}
+.list{overflow-y:auto;min-height:0;display:flex;flex-direction:column;gap:6px}
+.track{display:flex;align-items:center;gap:9px;padding:9px;border-radius:10px;background:#ffffff0b;border:1px solid transparent;cursor:pointer}
+.track.active{background:#1db95425;border-color:#1db95470}
+.num{font-size:10px;color:#1db954;width:14px;flex-shrink:0}.tracktext{min-width:0;flex:1}.tracktitle{font-size:11px;font-weight:700;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.trackartist{font-size:9px;color:#999;margin-top:3px}.trackdur{font-size:9px;color:#1db954}
+</style>
+</head>
+<body>
+<div class="player">
+ <div class="now"><img class="cover" src="https://2img.net/i.imgur.com/EQ6i2Z8.png" alt="Portada"><div class="meta"><div class="badge">PLAYING NOW</div><div class="title" id="song-title">Be Mine</div><div class="artist" id="song-artist">Min-ho</div></div></div>
+ <audio id="audio" controls preload="metadata" src="https://raw.githubusercontent.com/YuukiCM/Codes/main/musica/Bemine.mp3"></audio>
+ <div class="times"><span id="elapsed">0:00</span><span id="total">0:00</span></div>
+ <div class="list" id="playlist">
+  <div class="track" data-index="0"><span class="num">01</span><div class="tracktext"><div class="tracktitle">Who</div><div class="trackartist">Min-ho</div></div><span class="trackdur">2:50</span></div>
+  <div class="track" data-index="1"><span class="num">02</span><div class="tracktext"><div class="tracktitle">Number one girl</div><div class="trackartist">Sian</div></div><span class="trackdur">3:36</span></div>
+  <div class="track" data-index="2"><span class="num">03</span><div class="tracktext"><div class="tracktitle">Too Sad to Dance</div><div class="trackartist">Jang SeoJun</div></div><span class="trackdur">2:55</span></div>
+  <div class="track" data-index="3"><span class="num">04</span><div class="tracktext"><div class="tracktitle">Friends</div><div class="trackartist">Neon Velvet</div></div><span class="trackdur">3:19</span></div>
+  <div class="track active" data-index="4"><span class="num">05</span><div class="tracktext"><div class="tracktitle">Be Mine</div><div class="trackartist">Min-ho</div></div><span class="trackdur">3:27</span></div>
+ </div>
+</div>
+<script>
+(function(){
+ const songs=[
+  {title:'Who',artist:'Min-ho',src:'https://raw.githubusercontent.com/YuukiCM/Codes/main/musica/Who.mp3'},
+  {title:'Number one girl',artist:'Sian',src:'https://raw.githubusercontent.com/YuukiCM/Codes/main/musica/Numberonegirl.mp3'},
+  {title:'Too Sad to Dance',artist:'Jang SeoJun',src:'https://raw.githubusercontent.com/YuukiCM/Codes/main/musica/Toosadtodance.mp3'},
+  {title:'Friends',artist:'Neon Velvet',src:'https://raw.githubusercontent.com/YuukiCM/Codes/main/musica/Friends.mp3'},
+  {title:'Be Mine',artist:'Min-ho',src:'https://raw.githubusercontent.com/YuukiCM/Codes/main/musica/Bemine.mp3'}
+ ];
+ const audio=document.getElementById('audio'),title=document.getElementById('song-title'),artist=document.getElementById('song-artist'),elapsed=document.getElementById('elapsed'),total=document.getElementById('total'),rows=[...document.querySelectorAll('.track')];
+ let current=4;
+ const fmt=n=>{if(!Number.isFinite(n))return'0:00';return Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0')};
+ function choose(i,play){current=i;const s=songs[i];title.textContent=s.title;artist.textContent=s.artist;audio.src=s.src;audio.load();rows.forEach((r,j)=>r.classList.toggle('active',j===i));elapsed.textContent='0:00';total.textContent='0:00';if(play)audio.play().catch(()=>{});}
+ rows.forEach((r,i)=>r.addEventListener('click',()=>choose(i,true)));
+ audio.addEventListener('loadedmetadata',()=>total.textContent=fmt(audio.duration));
+ audio.addEventListener('timeupdate',()=>elapsed.textContent=fmt(audio.currentTime));
+ audio.addEventListener('ended',()=>choose((current+1)%songs.length,true));
+})();
+</script>
+</body></html>
