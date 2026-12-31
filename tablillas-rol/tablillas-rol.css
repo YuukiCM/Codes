@@ -2326,3 +2326,30 @@
 .ykflip .yk-chat-compose b{color:#d9c5e9;font-size:12px}
 .ykflip .yk-detail-actions a{display:inline-block}
 .ykflip .yk-call-row:active,.ykflip .yk-message-row:active,.ykflip .yk-contact-row:active{background:#ffffff0c}
+
+
+/* YK Z FLIP — music, notes, calendar and settings screens */
+.ykflip .yk-music-card{margin:12px auto 0;padding:14px;border-radius:17px;background:#ffffff10;text-align:center}
+.ykflip .yk-album-art{width:112px;height:112px;margin:5px auto 14px;border-radius:13px;overflow:hidden;background:linear-gradient(145deg,#927ca7,#393044);display:grid;place-items:center;color:#fff;font-size:32px}
+.ykflip .yk-album-art img{width:100%;height:100%;object-fit:cover}
+.ykflip .yk-track-title{font-size:12px;color:#fff;font-weight:600}
+.ykflip .yk-track-artist{font-size:9px;color:#bcb5c7;margin-top:4px}
+.ykflip .yk-progress{height:3px;background:#ffffff25;border-radius:4px;margin:16px 0 6px;overflow:hidden}
+.ykflip .yk-progress span{display:block;width:42%;height:100%;background:#d9c5e9}
+.ykflip .yk-track-times{display:flex;justify-content:space-between;font-size:7px;color:#aaa4b5}
+.ykflip .yk-music-controls{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:12px;color:#fff;font-size:17px}
+.ykflip .yk-music-controls b{width:35px;height:35px;border-radius:50%;display:grid;place-items:center;background:#ffffff20;font-size:15px}
+.ykflip .yk-note{padding:11px 12px;margin:8px 0;border-radius:12px;background:#ffffff10;text-align:left;color:#eee}
+.ykflip .yk-note strong{display:block;font-size:10px;margin-bottom:5px}
+.ykflip .yk-note span{display:block;font-size:8px;line-height:1.5;color:#bcb5c7}
+.ykflip .yk-calendar-head{display:flex;justify-content:space-between;align-items:center;margin:12px 0;color:#fff;font-size:11px}
+.ykflip .yk-calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.ykflip .yk-calendar-grid span{font-size:8px;padding:6px 0;color:#d7d0dc;border-radius:8px}
+.ykflip .yk-calendar-grid .day{color:#a9a0b2;font-size:7px}
+.ykflip .yk-calendar-grid .today{background:#a88ebc;color:#201927;font-weight:700}
+.ykflip .yk-calendar-grid .event{border:1px solid #c9a9df}
+.ykflip .yk-event{margin-top:12px;padding:10px;border-radius:12px;background:#ffffff12;text-align:left}
+.ykflip .yk-event strong{display:block;font-size:9px;color:#fff}
+.ykflip .yk-event span{display:block;font-size:8px;color:#bcb5c7;margin-top:4px}
+.ykflip .yk-setting-row{display:flex;align-items:center;justify-content:space-between;padding:12px 2px;border-bottom:1px solid #ffffff16;color:#f5f1f8;font-size:9px}
+.ykflip .yk-setting-row span:last-child{color:#aaa4b5}
