@@ -1838,3 +1838,14 @@
 .duo-track.is-playing{background:#1db95433;border:1px solid #1db95473}
 
 #trk-5:checked~.duo-device .trk-lbl-5{background:#1db95433;border:1px solid #1db95473}
+
+/* DUO PHONE — selected song details without JavaScript */
+.duo-song-choice{display:none}
+#trk-1:checked~.duo-device .duo-song-choice.song-choice-1,
+#trk-2:checked~.duo-device .duo-song-choice.song-choice-2,
+#trk-3:checked~.duo-device .duo-song-choice.song-choice-3,
+#trk-4:checked~.duo-device .duo-song-choice.song-choice-4,
+#trk-5:checked~.duo-device .duo-song-choice.song-choice-5{display:block}
+.duo-track-select{display:inline-block;color:#1db954;font-size:9px;font-weight:700;cursor:pointer;margin-top:3px}
+.duo-track-select:hover{text-decoration:underline}
+.duo-track audio{max-width:100%;display:block}
