@@ -2444,3 +2444,8 @@
 /* YK RELATIONSHIP ALBUM 04 — transparent background */
 .yk-rel-album.yk-rel-04{background:transparent!important;background-color:transparent!important;box-shadow:none!important}
 .yk-rel-album.yk-rel-04 .yk-rel-card{background:transparent!important;box-shadow:none!important}
+
+/* YK SIGNATURE 12 — keep the hover name fully visible */
+.yk-signature.yk-sig-12 .yk-sig-panel{overflow:hidden!important;isolation:isolate}
+.yk-signature.yk-sig-12 .yk-sig-panel .yk-sig-name{z-index:5!important;bottom:0!important;left:0!important;right:0!important;width:100%!important;padding:8px 3px 10px!important;font-size:clamp(13px,3vw,17px)!important;line-height:1.15!important;white-space:normal!important;overflow-wrap:anywhere!important;transform:translateY(110%)!important}
+.yk-signature.yk-sig-12:hover .yk-sig-panel .yk-sig-name{transform:translateY(0)!important}
