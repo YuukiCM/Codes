@@ -2440,3 +2440,7 @@
 .ykflip .yk-open .yk-upper .yk-display,.ykflip .yk-open .yk-lower .yk-display{position:relative!important}
 .ykflip .yk-open .yk-upper .yk-apps{position:absolute!important;left:18px!important;right:18px!important;bottom:14px!important;margin:0!important;padding:0!important;transform:none!important}
 .ykflip .yk-open .yk-lower .yk-apps{position:absolute!important;left:18px!important;right:18px!important;top:14px!important;margin:0!important;padding:0!important;transform:none!important}
+
+/* YK RELATIONSHIP ALBUM 04 — transparent background */
+.yk-rel-album.yk-rel-04{background:transparent!important;background-color:transparent!important;box-shadow:none!important}
+.yk-rel-album.yk-rel-04 .yk-rel-card{background:transparent!important;box-shadow:none!important}
